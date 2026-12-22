@@ -920,66 +920,6 @@
     },
     {
       "properties": {
-        "status": "Request For Assistance",
-        "estaId": 127139471,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627141,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252643,
-        "id": "ESTA:261252643",
-        "suppress": false,
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-22T23:26:22.000Z",
-        "updated": "2026-12-22T23:29:26.000Z",
-        "resources": 0,
-        "location": "Altona",
-        "sesId": 627141
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.82250232132554,
-          -37.85607570765039
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
-        "estaId": 127139444,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627140,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252642,
-        "id": "ESTA:261252642",
-        "suppress": false,
-        "category1": "Building Damage",
-        "category2": "Building Damage",
-        "created": "2026-12-22T23:24:36.000Z",
-        "updated": "2026-12-22T23:28:52.000Z",
-        "resources": 0,
-        "location": "Leaghur",
-        "sesId": 627140
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.77835389643278,
-          -35.96934677683472
-        ]
-      }
-    },
-    {
-      "properties": {
         "status": "Complete",
         "estaId": 127138630,
         "feedType": "incident",
@@ -1130,36 +1070,6 @@
     {
       "properties": {
         "status": "Request For Assistance",
-        "estaId": 127139597,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627143,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252645,
-        "id": "ESTA:261252645",
-        "suppress": false,
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-22T23:35:26.000Z",
-        "updated": "2026-12-22T23:35:48.000Z",
-        "resources": 0,
-        "location": "Alfredton",
-        "sesId": 627143
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.807752688469,
-          -37.55351303927553
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
         "estaId": 127139617,
         "feedType": "incident",
         "source": "STATION",
@@ -1203,7 +1113,7 @@
         "category1": "Tree Down",
         "category2": "Tree Down",
         "created": "2026-12-22T23:36:47.000Z",
-        "updated": "2026-12-22T23:37:21.000Z",
+        "updated": "2026-12-22T23:39:55.000Z",
         "resources": 0,
         "location": "Boronia",
         "sesId": 627146
@@ -1370,36 +1280,6 @@
     },
     {
       "properties": {
-        "status": "Request For Assistance",
-        "estaId": 127139649,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627149,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252651,
-        "id": "ESTA:261252651",
-        "suppress": false,
-        "category1": "Building Damage",
-        "category2": "Building Damage",
-        "created": "2026-12-22T23:38:37.000Z",
-        "updated": "2026-12-22T23:39:33.000Z",
-        "resources": 0,
-        "location": "Ringwood",
-        "sesId": 627149
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.23433554453422,
-          -37.8175802458211
-        ]
-      }
-    },
-    {
-      "properties": {
         "status": "Complete",
         "estaId": 127139091,
         "feedType": "incident",
@@ -1444,7 +1324,7 @@
         "category1": "Tree Down",
         "category2": "Tree Down",
         "created": "2026-12-22T23:37:46.000Z",
-        "updated": "2026-12-22T23:39:14.000Z",
+        "updated": "2026-12-22T23:41:43.000Z",
         "resources": 0,
         "location": "Glenaire",
         "sesId": 627148
@@ -1484,6 +1364,66 @@
         "coordinates": [
           145.07625171319935,
           -37.75117760469206
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127139649,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627149,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252651,
+        "id": "ESTA:261252651",
+        "suppress": false,
+        "category1": "Building Damage",
+        "category2": "Building Damage",
+        "created": "2026-12-22T23:38:37.000Z",
+        "updated": "2026-12-22T23:42:17.000Z",
+        "resources": 0,
+        "location": "Ringwood",
+        "sesId": 627149
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.23433554453422,
+          -37.8175802458211
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127139597,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627143,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252645,
+        "id": "ESTA:261252645",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-22T23:35:26.000Z",
+        "updated": "2026-12-22T23:42:00.000Z",
+        "resources": 0,
+        "location": "Alfredton",
+        "sesId": 627143
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.807752688469,
+          -37.55351303927553
         ]
       }
     },
@@ -6795,33 +6735,6 @@
     {
       "properties": {
         "status": "Request For Assistance",
-        "sesId": 627123,
-        "feedType": "incident",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627123,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252625,
-        "id": "ESTA:261252625",
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-22T23:01:12.000Z",
-        "updated": "2026-12-22T23:20:41.000Z",
-        "resources": 2,
-        "location": "Flemington"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.93233686032005,
-          -37.78253835566836
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
         "sesId": 627124,
         "feedType": "incident",
         "sourceOrg": "VIC/SES",
@@ -6843,33 +6756,6 @@
         "coordinates": [
           147.25405641891294,
           -36.19507157494741
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
-        "sesId": 627131,
-        "feedType": "incident",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627131,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252634,
-        "id": "ESTA:261252634",
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-22T23:19:09.000Z",
-        "updated": "2026-12-22T23:21:53.000Z",
-        "resources": 0,
-        "location": "Toolangi"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.5156463968916,
-          -37.59129883402374
         ]
       }
     },
@@ -6984,27 +6870,54 @@
     {
       "properties": {
         "status": "Request For Assistance",
-        "sesId": 627111,
+        "sesId": 627140,
         "feedType": "incident",
         "sourceOrg": "VIC/SES",
-        "sourceId": 627111,
+        "sourceId": 627140,
         "sourceFeed": "ses-incident",
         "sourceTitle": "Undefined",
-        "eventId": 261252614,
-        "id": "ESTA:261252614",
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-22T22:50:59.000Z",
-        "updated": "2026-12-22T23:31:25.000Z",
-        "resources": 1,
-        "location": "Hawthorn"
+        "eventId": 261252642,
+        "id": "ESTA:261252642",
+        "category1": "Building Damage",
+        "category2": "Building Damage",
+        "created": "2026-12-22T23:24:36.000Z",
+        "updated": "2026-12-22T23:28:52.000Z",
+        "resources": 0,
+        "location": "Leaghur"
       },
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.04028850442106,
-          -37.8185209984505
+          143.77835389643278,
+          -35.96934677683472
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "sesId": 627141,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627141,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252643,
+        "id": "ESTA:261252643",
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-22T23:26:22.000Z",
+        "updated": "2026-12-22T23:29:26.000Z",
+        "resources": 0,
+        "location": "Altona"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.82250232132554,
+          -37.85607570765039
         ]
       }
     },
@@ -7086,6 +6999,87 @@
         "coordinates": [
           142.46899870063936,
           -38.3579525856026
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "sesId": 627131,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627131,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252634,
+        "id": "ESTA:261252634",
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-22T23:19:09.000Z",
+        "updated": "2026-12-22T23:40:35.000Z",
+        "resources": 1,
+        "location": "Toolangi"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.5156463968916,
+          -37.59129883402374
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "On Scene",
+        "sesId": 627123,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627123,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252625,
+        "id": "ESTA:261252625",
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-22T23:01:12.000Z",
+        "updated": "2026-12-22T23:41:28.000Z",
+        "resources": 2,
+        "location": "Flemington"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.93233686032005,
+          -37.78253835566836
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "On Scene",
+        "sesId": 627111,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627111,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252614,
+        "id": "ESTA:261252614",
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-22T22:50:59.000Z",
+        "updated": "2026-12-22T23:41:57.000Z",
+        "resources": 2,
+        "location": "Hawthorn"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.04028850442106,
+          -37.8185209984505
         ]
       }
     },
@@ -7344,7 +7338,7 @@
       }
     },
     "notices": [],
-    "lastUpdated": "2026-12-22T23:41:00.745Z",
+    "lastUpdated": "2026-12-22T23:43:40.739Z",
     "featureCount": 241
   }
 }
