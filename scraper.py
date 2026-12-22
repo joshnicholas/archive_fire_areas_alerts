@@ -35,7 +35,18 @@ def check_if_there(pathos, to_check):
 
     if to_check not in folds:
         os.mkdir(f"{pathos}{to_check}")
-    
+
+##
+def save_feed(state, fetch_fn, date_stamp):
+    try:
+        r = fetch_fn()
+        r.raise_for_status()
+        with open(f'data/raw/{state}/{date_stamp}.geojson', "w", encoding="utf-8") as f:
+            json.dump(r.json(), f, indent=2)
+
+    except Exception as e:
+        print(f"::error::{state} scrape failed: {e}")
+
 
 # %%
 
@@ -113,20 +124,60 @@ params = {
     '_': '1797916265438',
 }
 
-r = requests.get(
+save_feed('vic', lambda: requests.get(
     'https://www.emergency.vic.gov.au/public/events-geojson.json',
     params=params,
     cookies=cookies,
     headers=headers,
-)
+), scrape_date_stemmo)
 
+# %%
 
-with open(f'data/raw/{scrape_date_stemmo}.geojson', "w", encoding="utf-8") as f:
-    json.dump(r.json(), f, indent=2)
+save_feed('nsw', lambda: requests.get(
+    'https://www.rfs.nsw.gov.au/feeds/majorIncidents.json'
+), scrape_date_stemmo)
 
+# %%
 
-#%%
+save_feed('qld', lambda: requests.get(
+    'https://publiccontent-gis-psba-qld-gov-au.s3.amazonaws.com/content/Feeds/BushfireCurrentIncidents/bushfireAlert.json'
+), scrape_date_stemmo)
 
-print(r.text)
-print(r.status_code)
+# %%
+
+save_feed('tas', lambda: requests.get(
+    'https://services.thelist.tas.gov.au/arcgis/rest/services/Public/EmergencyManagementPublic/MapServer/81/query',
+    params={'where': '1=1', 'outFields': '*', 'f': 'geojson'},
+), scrape_date_stemmo)
+
+# %%
+
+save_feed('sa', lambda: requests.get(
+    'https://cfsdata.geohub.sa.gov.au/server/rest/services/IMS_Read/SACFS_and_SAMFS_Incidents_and_Incident_Updates/FeatureServer/1/query',
+    params={'where': '1=1', 'outFields': '*', 'f': 'geojson'},
+), scrape_date_stemmo)
+
+# %%
+
+save_feed('wa', lambda: requests.get(
+    'https://api.emergency.wa.gov.au/v1/incidents',
+    headers={
+        'accept': 'application/json, text/plain, */*',
+        'accept-language': 'en-GB,en-US;q=0.9,en;q=0.8',
+        'referer': 'https://www.emergency.wa.gov.au/',
+    },
+), scrape_date_stemmo)
+
+# %%
+
+# save_feed('nt', lambda: requests.get(
+#     'https://www.pfes.nt.gov.au/incidentmap/json/incidents.json',
+#     headers={
+#         'accept': 'application/json, text/javascript, */*; q=0.01',
+#         'accept-language': 'en-GB,en-US;q=0.9,en;q=0.8',
+#         'referer': 'https://www.pfes.nt.gov.au/incidentmap',
+#         'x-requested-with': 'XMLHttpRequest',
+#     },
+# ), scrape_date_stemmo)
+
 # %%
