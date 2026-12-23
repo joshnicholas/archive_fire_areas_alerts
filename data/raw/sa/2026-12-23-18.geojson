@@ -3,7 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1024018,
+      "id": 1024083,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -12,7 +12,7 @@
         ]
       },
       "properties": {
-        "objectid": 1024018,
+        "objectid": 1024083,
         "ident": "F2612230141",
         "atom_id": "F2612230141-2026-12-23T17:52:37+10:30",
         "title": "GRASS FIRE : LYNTON",
@@ -38,52 +38,12 @@
         "web": "https://www.cfs.sa.gov.au/incidents",
         "lat": -34.998755,
         "long": 138.606071,
-        "incs": "F-261223-0141 Lynton, Beagle Tce (Grass Fire)"
+        "incs": "F-261223-0141 LYNTON, BEAGLE TCE (GRASS FIRE)"
       }
     },
     {
       "type": "Feature",
-      "id": 1024019,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.60114499999997,
-          -34.52319799999998
-        ]
-      },
-      "properties": {
-        "objectid": 1024019,
-        "ident": "F2612230111",
-        "atom_id": "F2612230111-2026-12-23T15:52:02+10:30",
-        "title": "GRASS FIRE : WANGARY",
-        "sent": 1798003322000,
-        "updated": 1798003322000,
-        "effective": 1798003322000,
-        "expires": null,
-        "inc_name": "WANGARY",
-        "location": "SETTLERS, WANGARY",
-        "inc_level": 1,
-        "inc_status": "Going",
-        "warn_level": "Incident",
-        "event": "Grass Fire",
-        "cat": "Fire",
-        "sub_cat": "Grass Fire",
-        "authority": "South Australian Country Fire Service",
-        "fbd": "LOWER EYRE",
-        "cta": null,
-        "headline": "WANGARY : GRASS FIRE",
-        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
-        "sender_name": "South Australian Country Fire Service",
-        "response_type": "Monitor",
-        "web": "https://www.cfs.sa.gov.au/incidents",
-        "lat": -34.523198,
-        "long": 135.601145,
-        "incs": "F-261223-0111 WANGARY, SETTLERS RD (GRASS FIRE)"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1024020,
+      "id": 1024084,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -92,7 +52,7 @@
         ]
       },
       "properties": {
-        "objectid": 1024020,
+        "objectid": 1024084,
         "ident": "F2612230120",
         "atom_id": "F2612230120-2026-12-23T16:16:55+10:30",
         "title": "STRUCTURE FIRE : PARA VISTA",
@@ -123,7 +83,47 @@
     },
     {
       "type": "Feature",
-      "id": 1024021,
+      "id": 1024085,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.60114499999997,
+          -34.52319799999998
+        ]
+      },
+      "properties": {
+        "objectid": 1024085,
+        "ident": "F2612230111",
+        "atom_id": "F2612230111-2026-12-23T15:52:02+10:30",
+        "title": "GRASS FIRE : WANGARY",
+        "sent": 1798003322000,
+        "updated": 1798003322000,
+        "effective": 1798003322000,
+        "expires": null,
+        "inc_name": "WANGARY",
+        "location": "SETTLERS, WANGARY",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "LOWER EYRE",
+        "cta": null,
+        "headline": "WANGARY : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.523198,
+        "long": 135.601145,
+        "incs": "F-261223-0111 WANGARY, SETTLERS RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1024086,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -132,7 +132,7 @@
         ]
       },
       "properties": {
-        "objectid": 1024021,
+        "objectid": 1024086,
         "ident": "F2612230107",
         "atom_id": "F2612230107-2026-12-23T15:33:39+10:30",
         "title": "GRASS FIRE : DE ROSE HILL",
@@ -163,7 +163,7 @@
     },
     {
       "type": "Feature",
-      "id": 1024022,
+      "id": 1024087,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -172,7 +172,7 @@
         ]
       },
       "properties": {
-        "objectid": 1024022,
+        "objectid": 1024087,
         "ident": "F2612220129",
         "atom_id": "F2612220129-2026-12-22T12:41:12+10:30",
         "title": "GRASS FIRE : PATA",
@@ -203,47 +203,7 @@
     },
     {
       "type": "Feature",
-      "id": 1024023,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.60114499999997,
-          -34.52319799999998
-        ]
-      },
-      "properties": {
-        "objectid": 1024023,
-        "ident": "F2612230111",
-        "atom_id": "F2612230111-2026-12-23T16:34:08+10:30-20261223163634",
-        "title": "GRASS FIRE : WANGARY",
-        "sent": 1798006058000,
-        "updated": 1798006058000,
-        "effective": 1798006058000,
-        "expires": 1798027560000,
-        "inc_name": "WANGARY",
-        "location": "SETTLERS, WANGARY",
-        "inc_level": 1,
-        "inc_status": "Going",
-        "warn_level": "Advice",
-        "event": "crop fire",
-        "cat": "Fire",
-        "sub_cat": "crop fire",
-        "authority": "South Australian Country Fire Service",
-        "fbd": "LOWER EYRE",
-        "cta": "Return with Caution",
-        "headline": "Advice:Bushfire WANGARY - Return with Caution",
-        "instruct": "Return with Caution",
-        "sender_name": "South Australian Country Fire Service",
-        "response_type": "Prepare",
-        "web": "https://data.eso.sa.gov.au/notifications/prod/CFS-Bushfire-Advice-Return-with-Caution-Wangary-20261223163634.html",
-        "lat": -34.523198,
-        "long": 135.601145,
-        "incs": "F-261223-0111 Wangary, Settlers Rd (Grass Fire)"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1024024,
+      "id": 1024088,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -252,7 +212,7 @@
         ]
       },
       "properties": {
-        "objectid": 1024024,
+        "objectid": 1024088,
         "ident": "F2612180079",
         "atom_id": "F2612180079-2026-12-18T13:10:58+10:30",
         "title": "GRASS FIRE : WOOMERA",
@@ -283,7 +243,7 @@
     },
     {
       "type": "Feature",
-      "id": 1024025,
+      "id": 1024089,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -292,7 +252,7 @@
         ]
       },
       "properties": {
-        "objectid": 1024025,
+        "objectid": 1024089,
         "ident": "F2612220016",
         "atom_id": "F2612220016-2026-12-22T03:42:41+10:30",
         "title": "GRASS FIRE : BLEWITT SPRINGS",
@@ -323,7 +283,7 @@
     },
     {
       "type": "Feature",
-      "id": 1024026,
+      "id": 1024090,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -332,7 +292,7 @@
         ]
       },
       "properties": {
-        "objectid": 1024026,
+        "objectid": 1024090,
         "ident": "F2612190085",
         "atom_id": "F2612190085-2026-12-19T14:58:30+10:30",
         "title": "GRASS FIRE : BRIMBAGO",
@@ -363,7 +323,7 @@
     },
     {
       "type": "Feature",
-      "id": 1024027,
+      "id": 1024091,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -372,7 +332,7 @@
         ]
       },
       "properties": {
-        "objectid": 1024027,
+        "objectid": 1024091,
         "ident": "F2612180078",
         "atom_id": "F2612180078-2026-12-18T13:09:08+10:30",
         "title": "GRASS FIRE : BUCKLEBOO",
@@ -403,7 +363,7 @@
     },
     {
       "type": "Feature",
-      "id": 1024028,
+      "id": 1024092,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -412,7 +372,7 @@
         ]
       },
       "properties": {
-        "objectid": 1024028,
+        "objectid": 1024092,
         "ident": "F2612110115",
         "atom_id": "F2612110115-2026-12-11T16:28:45+10:30",
         "title": "GRASS FIRE : BLACKFELLOWS CAVES",
@@ -443,7 +403,7 @@
     },
     {
       "type": "Feature",
-      "id": 1024029,
+      "id": 1024093,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -452,7 +412,7 @@
         ]
       },
       "properties": {
-        "objectid": 1024029,
+        "objectid": 1024093,
         "ident": "F2612160173",
         "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
         "title": "GRASS FIRE : OOLDEA",
@@ -483,7 +443,7 @@
     },
     {
       "type": "Feature",
-      "id": 1024030,
+      "id": 1024094,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -492,7 +452,7 @@
         ]
       },
       "properties": {
-        "objectid": 1024030,
+        "objectid": 1024094,
         "ident": "F2612160172",
         "atom_id": "F2612160172-2026-12-16T20:56:48+10:30",
         "title": "GRASS FIRE : OOLDEA RANGE",

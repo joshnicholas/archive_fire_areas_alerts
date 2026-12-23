@@ -3,7 +3,84 @@
   "features": [
     {
       "type": "Feature",
-      "id": 125344,
+      "id": 125366,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              147.76483100023242,
+              -39.891306999907094
+            ],
+            [
+              147.77122199964256,
+              -39.892825000080876
+            ],
+            [
+              147.77705800010727,
+              -39.89664500025694
+            ],
+            [
+              147.78838600018184,
+              -39.90020199976359
+            ],
+            [
+              147.80400499994192,
+              -39.91640100009661
+            ],
+            [
+              147.80949699955173,
+              -39.91640100009661
+            ],
+            [
+              147.8309309998602,
+              -39.90446899982176
+            ],
+            [
+              147.8304000003059,
+              -39.90117699984836
+            ],
+            [
+              147.80267699979618,
+              -39.896106999952046
+            ],
+            [
+              147.79855699981476,
+              -39.89057499999773
+            ],
+            [
+              147.77392399996486,
+              -39.88583300030088
+            ],
+            [
+              147.76483100023242,
+              -39.891306999907094
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 125366,
+        "NAME": "Bushfire Watch and Act - West End, Pine Scrub and Leeka - Monitor conditions as they are changing Bushfire",
+        "ISSUED": 1797953264000,
+        "UPDATED": 1798049966000,
+        "PUBLISHED": 1797954053000,
+        "TITLE": "Bushfire Watch and Act - West End, Pine Scrub and Leeka - Monitor conditions as they are changing",
+        "INCIDENT_NUMBER": null,
+        "TYPE": "Bushfire",
+        "STATUS": null,
+        "ADDRESS": null,
+        "FEED_TYPE": "warning",
+        "URL": "https://alert.tas.gov.au/?list=warnings&id=26a7812b-7471-41cb-8793-6deed615f4f9",
+        "INCIDENT_LEVEL": "watch_and_act",
+        "AGENCY": null,
+        "INCIDENT_AREA": "West End, Pine Scrub and Leeka and surrounds",
+        "REPLICATED_DATE": 1798054203000
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 125360,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -88,7 +165,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 125344,
+        "OBJECTID": 125360,
         "NAME": "Bushfire Watch and Act - Five Mile Jim Road, Markana Park, and surrounds - Not safe to return Bushfire",
         "ISSUED": 1798038419000,
         "UPDATED": 1798049913000,
@@ -103,12 +180,12 @@
         "INCIDENT_LEVEL": "watch_and_act",
         "AGENCY": null,
         "INCIDENT_AREA": "Five Mile Jim Road, Markana Park, and surrounds",
-        "REPLICATED_DATE": 1798053603000
+        "REPLICATED_DATE": 1798054203000
       }
     },
     {
       "type": "Feature",
-      "id": 125345,
+      "id": 125361,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -209,7 +286,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 125345,
+        "OBJECTID": 125361,
         "NAME": "Bushfire Advice - Emita, Wybalenna, Sawyers Bay and surrounds - Stay informed Bushfire",
         "ISSUED": 1798039802000,
         "UPDATED": 1798049941000,
@@ -224,12 +301,12 @@
         "INCIDENT_LEVEL": "advice",
         "AGENCY": null,
         "INCIDENT_AREA": "Emita, Wybalenna, Sawyers Bay and surrounds",
-        "REPLICATED_DATE": 1798053603000
+        "REPLICATED_DATE": 1798054203000
       }
     },
     {
       "type": "Feature",
-      "id": 125346,
+      "id": 125362,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -278,7 +355,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 125346,
+        "OBJECTID": 125362,
         "NAME": "Bushfire Advice - Wingaroo, Foochow, and surrounds - Stay informed Bushfire",
         "ISSUED": 1798040256000,
         "UPDATED": 1798049927000,
@@ -293,12 +370,12 @@
         "INCIDENT_LEVEL": "advice",
         "AGENCY": null,
         "INCIDENT_AREA": "Wingaroo, Foochow, and surrounds",
-        "REPLICATED_DATE": 1798053603000
+        "REPLICATED_DATE": 1798054203000
       }
     },
     {
       "type": "Feature",
-      "id": 125347,
+      "id": 125363,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -359,7 +436,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 125347,
+        "OBJECTID": 125363,
         "NAME": "Bushfire Watch and Act - Five Mile Jim Road, Lughrata and surrounds  - Not safe to return Bushfire",
         "ISSUED": 1798038968000,
         "UPDATED": 1798049902000,
@@ -374,12 +451,12 @@
         "INCIDENT_LEVEL": "watch_and_act",
         "AGENCY": null,
         "INCIDENT_AREA": "Five Mile Jim Road, Lughrata and surrounds ",
-        "REPLICATED_DATE": 1798053603000
+        "REPLICATED_DATE": 1798054203000
       }
     },
     {
       "type": "Feature",
-      "id": 125348,
+      "id": 125364,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -448,7 +525,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 125348,
+        "OBJECTID": 125364,
         "NAME": "Bushfire Advice - Underwood, Russells Plains Rd, Rocherlea, Ravenswood, Waverley & Drivers Run - Threat is reduced Bushfire",
         "ISSUED": 1798036311000,
         "UPDATED": 1798036648000,
@@ -463,12 +540,12 @@
         "INCIDENT_LEVEL": "advice",
         "AGENCY": null,
         "INCIDENT_AREA": "Underwood, Russells Plains Rd, Rocherlea, Ravenswood, Waverley & Drivers Run",
-        "REPLICATED_DATE": 1798053603000
+        "REPLICATED_DATE": 1798054203000
       }
     },
     {
       "type": "Feature",
-      "id": 125349,
+      "id": 125365,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -677,7 +754,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 125349,
+        "OBJECTID": 125365,
         "NAME": "Bushfire Advice - North Flinders Island - Monitor conditions Bushfire",
         "ISSUED": 1797950480000,
         "UPDATED": 1798049955000,
@@ -692,89 +769,12 @@
         "INCIDENT_LEVEL": "advice",
         "AGENCY": null,
         "INCIDENT_AREA": "North Flinders Island",
-        "REPLICATED_DATE": 1798053603000
+        "REPLICATED_DATE": 1798054203000
       }
     },
     {
       "type": "Feature",
-      "id": 125350,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              147.76483100023242,
-              -39.891306999907094
-            ],
-            [
-              147.77122199964256,
-              -39.892825000080876
-            ],
-            [
-              147.77705800010727,
-              -39.89664500025694
-            ],
-            [
-              147.78838600018184,
-              -39.90020199976359
-            ],
-            [
-              147.80400499994192,
-              -39.91640100009661
-            ],
-            [
-              147.80949699955173,
-              -39.91640100009661
-            ],
-            [
-              147.8309309998602,
-              -39.90446899982176
-            ],
-            [
-              147.8304000003059,
-              -39.90117699984836
-            ],
-            [
-              147.80267699979618,
-              -39.896106999952046
-            ],
-            [
-              147.79855699981476,
-              -39.89057499999773
-            ],
-            [
-              147.77392399996486,
-              -39.88583300030088
-            ],
-            [
-              147.76483100023242,
-              -39.891306999907094
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "OBJECTID": 125350,
-        "NAME": "Bushfire Watch and Act - West End, Pine Scrub and Leeka - Monitor conditions as they are changing Bushfire",
-        "ISSUED": 1797953264000,
-        "UPDATED": 1798049966000,
-        "PUBLISHED": 1797954053000,
-        "TITLE": "Bushfire Watch and Act - West End, Pine Scrub and Leeka - Monitor conditions as they are changing",
-        "INCIDENT_NUMBER": null,
-        "TYPE": "Bushfire",
-        "STATUS": null,
-        "ADDRESS": null,
-        "FEED_TYPE": "warning",
-        "URL": "https://alert.tas.gov.au/?list=warnings&id=26a7812b-7471-41cb-8793-6deed615f4f9",
-        "INCIDENT_LEVEL": "watch_and_act",
-        "AGENCY": null,
-        "INCIDENT_AREA": "West End, Pine Scrub and Leeka and surrounds",
-        "REPLICATED_DATE": 1798053603000
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 125351,
+      "id": 125367,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -803,7 +803,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 125351,
+        "OBJECTID": 125367,
         "NAME": "Bushfire Advice - Calculation Hill and Retakunna Hut, Tasman National Park - Monitor conditions Bushfire",
         "ISSUED": 1798031821000,
         "UPDATED": 1798048672000,
@@ -818,7 +818,7 @@
         "INCIDENT_LEVEL": "advice",
         "AGENCY": null,
         "INCIDENT_AREA": "Calculation Hill and Retakunna Hut, Tasman National Park",
-        "REPLICATED_DATE": 1798053603000
+        "REPLICATED_DATE": 1798054203000
       }
     }
   ]
