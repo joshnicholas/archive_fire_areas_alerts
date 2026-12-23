@@ -3,56 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": 125607,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              147.93398399999748,
-              -43.17115400030131
-            ],
-            [
-              147.92668899986577,
-              -43.18637399968395
-            ],
-            [
-              147.95475200013405,
-              -43.188001999872824
-            ],
-            [
-              147.96745299966184,
-              -43.17259499991109
-            ],
-            [
-              147.93398399999748,
-              -43.17115400030131
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "OBJECTID": 125607,
-        "NAME": "Bushfire Advice - Calculation Hill and Retakunna Hut, Tasman National Park - Monitor conditions Bushfire",
-        "ISSUED": 1798031821000,
-        "UPDATED": 1798058717000,
-        "PUBLISHED": 1798032085000,
-        "TITLE": "Bushfire Advice - Calculation Hill and Retakunna Hut, Tasman National Park - Monitor conditions",
-        "INCIDENT_NUMBER": null,
-        "TYPE": "Bushfire",
-        "STATUS": null,
-        "ADDRESS": null,
-        "FEED_TYPE": "warning",
-        "URL": "https://alert.tas.gov.au/?list=warnings&id=07cfaa14-7435-4deb-b3ef-a5293d4cae19",
-        "INCIDENT_LEVEL": "advice",
-        "AGENCY": null,
-        "INCIDENT_AREA": "Calculation Hill and Retakunna Hut, Tasman National Park",
-        "REPLICATED_DATE": 1798063203000
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 125606,
+      "id": 125638,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -121,7 +72,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 125606,
+        "OBJECTID": 125638,
         "NAME": "Bushfire Advice - Underwood, Russells Plains Rd, Rocherlea, Ravenswood, Waverley & Drivers Run - Threat is reduced Bushfire",
         "ISSUED": 1798036311000,
         "UPDATED": 1798058748000,
@@ -136,12 +87,12 @@
         "INCIDENT_LEVEL": "advice",
         "AGENCY": null,
         "INCIDENT_AREA": "Underwood, Russells Plains Rd, Rocherlea, Ravenswood, Waverley & Drivers Run",
-        "REPLICATED_DATE": 1798063203000
+        "REPLICATED_DATE": 1798064403000
       }
     },
     {
       "type": "Feature",
-      "id": 125600,
+      "id": 125632,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -198,7 +149,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 125600,
+        "OBJECTID": 125632,
         "NAME": "Bushfire Watch and Act - West End, Pine Scrub and Leeka - Monitor conditions as they are changing Bushfire",
         "ISSUED": 1797953264000,
         "UPDATED": 1798062786000,
@@ -213,12 +164,12 @@
         "INCIDENT_LEVEL": "watch_and_act",
         "AGENCY": null,
         "INCIDENT_AREA": "West End, Pine Scrub and Leeka and surrounds",
-        "REPLICATED_DATE": 1798063203000
+        "REPLICATED_DATE": 1798064403000
       }
     },
     {
       "type": "Feature",
-      "id": 125601,
+      "id": 125633,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -303,7 +254,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 125601,
+        "OBJECTID": 125633,
         "NAME": "Bushfire Watch and Act - Five Mile Jim Road, Markana Park, and surrounds - Not safe to return Bushfire",
         "ISSUED": 1798038419000,
         "UPDATED": 1798062780000,
@@ -318,12 +269,12 @@
         "INCIDENT_LEVEL": "watch_and_act",
         "AGENCY": null,
         "INCIDENT_AREA": "Five Mile Jim Road, Markana Park, and surrounds",
-        "REPLICATED_DATE": 1798063203000
+        "REPLICATED_DATE": 1798064403000
       }
     },
     {
       "type": "Feature",
-      "id": 125602,
+      "id": 125634,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -424,7 +375,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 125602,
+        "OBJECTID": 125634,
         "NAME": "Bushfire Advice - Emita, Wybalenna, Sawyers Bay and surrounds - Stay informed Bushfire",
         "ISSUED": 1798039802000,
         "UPDATED": 1798058672000,
@@ -439,12 +390,12 @@
         "INCIDENT_LEVEL": "advice",
         "AGENCY": null,
         "INCIDENT_AREA": "Emita, Wybalenna, Sawyers Bay and surrounds",
-        "REPLICATED_DATE": 1798063203000
+        "REPLICATED_DATE": 1798064403000
       }
     },
     {
       "type": "Feature",
-      "id": 125603,
+      "id": 125635,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -493,7 +444,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 125603,
+        "OBJECTID": 125635,
         "NAME": "Bushfire Advice - Wingaroo, Foochow, and surrounds - Stay informed Bushfire",
         "ISSUED": 1798040256000,
         "UPDATED": 1798058680000,
@@ -508,12 +459,12 @@
         "INCIDENT_LEVEL": "advice",
         "AGENCY": null,
         "INCIDENT_AREA": "Wingaroo, Foochow, and surrounds",
-        "REPLICATED_DATE": 1798063203000
+        "REPLICATED_DATE": 1798064403000
       }
     },
     {
       "type": "Feature",
-      "id": 125604,
+      "id": 125636,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -574,7 +525,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 125604,
+        "OBJECTID": 125636,
         "NAME": "Bushfire Watch and Act - Five Mile Jim Road, Lughrata and surrounds  - Not safe to return Bushfire",
         "ISSUED": 1798038968000,
         "UPDATED": 1798062774000,
@@ -589,12 +540,12 @@
         "INCIDENT_LEVEL": "watch_and_act",
         "AGENCY": null,
         "INCIDENT_AREA": "Five Mile Jim Road, Lughrata and surrounds ",
-        "REPLICATED_DATE": 1798063203000
+        "REPLICATED_DATE": 1798064403000
       }
     },
     {
       "type": "Feature",
-      "id": 125605,
+      "id": 125637,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -803,7 +754,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 125605,
+        "OBJECTID": 125637,
         "NAME": "Bushfire Advice - North Flinders Island - Monitor conditions Bushfire",
         "ISSUED": 1797950480000,
         "UPDATED": 1798058667000,
@@ -818,7 +769,56 @@
         "INCIDENT_LEVEL": "advice",
         "AGENCY": null,
         "INCIDENT_AREA": "North Flinders Island",
-        "REPLICATED_DATE": 1798063203000
+        "REPLICATED_DATE": 1798064403000
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 125639,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              147.93398399999748,
+              -43.17115400030131
+            ],
+            [
+              147.92668899986577,
+              -43.18637399968395
+            ],
+            [
+              147.95475200013405,
+              -43.188001999872824
+            ],
+            [
+              147.96745299966184,
+              -43.17259499991109
+            ],
+            [
+              147.93398399999748,
+              -43.17115400030131
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 125639,
+        "NAME": "Bushfire Advice - Calculation Hill and Retakunna Hut, Tasman National Park - Monitor conditions Bushfire",
+        "ISSUED": 1798031821000,
+        "UPDATED": 1798058717000,
+        "PUBLISHED": 1798032085000,
+        "TITLE": "Bushfire Advice - Calculation Hill and Retakunna Hut, Tasman National Park - Monitor conditions",
+        "INCIDENT_NUMBER": null,
+        "TYPE": "Bushfire",
+        "STATUS": null,
+        "ADDRESS": null,
+        "FEED_TYPE": "warning",
+        "URL": "https://alert.tas.gov.au/?list=warnings&id=07cfaa14-7435-4deb-b3ef-a5293d4cae19",
+        "INCIDENT_LEVEL": "advice",
+        "AGENCY": null,
+        "INCIDENT_AREA": "Calculation Hill and Retakunna Hut, Tasman National Park",
+        "REPLICATED_DATE": 1798064403000
       }
     }
   ]

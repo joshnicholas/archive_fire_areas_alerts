@@ -3957,25 +3957,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          152.6414947510001,
-          -31.80265235899998
-        ]
-      },
-      "properties": {
-        "title": "PACIFIC HWY, COOPERNOOK",
-        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
-        "category": "Not Applicable",
-        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691415",
-        "guid_isPermaLink": "true",
-        "pubDate": "23/12/2026 9:59:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: PACIFIC HWY, COOPERNOOK 2426 <br />COUNCIL AREA: Mid-Coast <br />STATUS: Under control <br />TYPE: MVA/Transport <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 20:59"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           150.87828064000007,
           -33.52877044699994
         ]
@@ -4062,29 +4043,6 @@
           {
             "type": "GeometryCollection",
             "geometries": [
-              {
-                "type": "Polygon",
-                "coordinates": [
-                  [
-                    [
-                      150.808326688,
-                      -34.106152983
-                    ],
-                    [
-                      150.80832483,
-                      -34.106157648
-                    ],
-                    [
-                      150.80832483,
-                      -34.1061481309999
-                    ],
-                    [
-                      150.808326688,
-                      -34.106152983
-                    ]
-                  ]
-                ]
-              },
               {
                 "type": "Polygon",
                 "coordinates": [
@@ -4768,6 +4726,29 @@
                     [
                       150.829130309,
                       -34.095163957
+                    ]
+                  ]
+                ]
+              },
+              {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      150.808326688,
+                      -34.106152983
+                    ],
+                    [
+                      150.80832483,
+                      -34.106157648
+                    ],
+                    [
+                      150.80832483,
+                      -34.1061481309999
+                    ],
+                    [
+                      150.808326688,
+                      -34.106152983
                     ]
                   ]
                 ]

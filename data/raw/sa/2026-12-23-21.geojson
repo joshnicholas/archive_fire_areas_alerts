@@ -3,47 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1025006,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          137.77964499999996,
-          -32.48046499999998
-        ]
-      },
-      "properties": {
-        "objectid": 1025006,
-        "ident": "F2612230172",
-        "atom_id": "F2612230172-2026-12-23T20:29:42+10:30",
-        "title": "GRASS FIRE : PORT AUGUSTA",
-        "sent": 1798019982000,
-        "updated": 1798019982000,
-        "effective": 1798019982000,
-        "expires": null,
-        "inc_name": "PORT AUGUSTA",
-        "location": "ROGERS, PORT AUGUSTA",
-        "inc_level": 1,
-        "inc_status": "Going",
-        "warn_level": "Incident",
-        "event": "Grass Fire",
-        "cat": "Fire",
-        "sub_cat": "Grass Fire",
-        "authority": "South Australian Metropolitan Fire Service",
-        "fbd": "FLINDERS",
-        "cta": null,
-        "headline": "PORT AUGUSTA : GRASS FIRE",
-        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
-        "sender_name": "South Australian Metropolitan Fire Service",
-        "response_type": "Monitor",
-        "web": "https://www.cfs.sa.gov.au/incidents",
-        "lat": -32.480465,
-        "long": 137.779645,
-        "incs": "F-261223-0172 PORT AUGUSTA, ROGERS ST (GRASS FIRE)"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1025007,
+      "id": 1025114,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -52,7 +12,7 @@
         ]
       },
       "properties": {
-        "objectid": 1025007,
+        "objectid": 1025114,
         "ident": "F2612230168",
         "atom_id": "F2612230168-2026-12-23T20:13:06+10:30",
         "title": "GRASS FIRE : GERMEIN BAY",
@@ -83,7 +43,7 @@
     },
     {
       "type": "Feature",
-      "id": 1025008,
+      "id": 1025115,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -92,7 +52,7 @@
         ]
       },
       "properties": {
-        "objectid": 1025008,
+        "objectid": 1025115,
         "ident": "F2612180079",
         "atom_id": "F2612180079-2026-12-18T13:10:58+10:30",
         "title": "GRASS FIRE : WOOMERA",
@@ -123,7 +83,7 @@
     },
     {
       "type": "Feature",
-      "id": 1025009,
+      "id": 1025116,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -132,7 +92,7 @@
         ]
       },
       "properties": {
-        "objectid": 1025009,
+        "objectid": 1025116,
         "ident": "F2612230107",
         "atom_id": "F2612230107-2026-12-23T15:33:39+10:30",
         "title": "GRASS FIRE : DE ROSE HILL",
@@ -163,7 +123,7 @@
     },
     {
       "type": "Feature",
-      "id": 1025010,
+      "id": 1025117,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -172,7 +132,7 @@
         ]
       },
       "properties": {
-        "objectid": 1025010,
+        "objectid": 1025117,
         "ident": "F2612220129",
         "atom_id": "F2612220129-2026-12-22T12:41:12+10:30",
         "title": "GRASS FIRE : PATA",
@@ -203,7 +163,7 @@
     },
     {
       "type": "Feature",
-      "id": 1025011,
+      "id": 1025118,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -212,7 +172,7 @@
         ]
       },
       "properties": {
-        "objectid": 1025011,
+        "objectid": 1025118,
         "ident": "F2612220016",
         "atom_id": "F2612220016-2026-12-22T03:42:41+10:30",
         "title": "GRASS FIRE : BLEWITT SPRINGS",
@@ -243,7 +203,7 @@
     },
     {
       "type": "Feature",
-      "id": 1025012,
+      "id": 1025119,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -252,7 +212,7 @@
         ]
       },
       "properties": {
-        "objectid": 1025012,
+        "objectid": 1025119,
         "ident": "F2612190085",
         "atom_id": "F2612190085-2026-12-19T14:58:30+10:30",
         "title": "GRASS FIRE : BRIMBAGO",
@@ -283,7 +243,7 @@
     },
     {
       "type": "Feature",
-      "id": 1025013,
+      "id": 1025120,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -292,7 +252,7 @@
         ]
       },
       "properties": {
-        "objectid": 1025013,
+        "objectid": 1025120,
         "ident": "F2612180078",
         "atom_id": "F2612180078-2026-12-18T13:09:08+10:30",
         "title": "GRASS FIRE : BUCKLEBOO",
@@ -323,7 +283,7 @@
     },
     {
       "type": "Feature",
-      "id": 1025014,
+      "id": 1025121,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -332,7 +292,7 @@
         ]
       },
       "properties": {
-        "objectid": 1025014,
+        "objectid": 1025121,
         "ident": "F2612110115",
         "atom_id": "F2612110115-2026-12-11T16:28:45+10:30",
         "title": "GRASS FIRE : BLACKFELLOWS CAVES",
@@ -363,7 +323,7 @@
     },
     {
       "type": "Feature",
-      "id": 1025015,
+      "id": 1025122,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -372,7 +332,7 @@
         ]
       },
       "properties": {
-        "objectid": 1025015,
+        "objectid": 1025122,
         "ident": "F2612160173",
         "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
         "title": "GRASS FIRE : OOLDEA",
@@ -403,7 +363,7 @@
     },
     {
       "type": "Feature",
-      "id": 1025016,
+      "id": 1025123,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -412,7 +372,7 @@
         ]
       },
       "properties": {
-        "objectid": 1025016,
+        "objectid": 1025123,
         "ident": "F2612160172",
         "atom_id": "F2612160172-2026-12-16T20:56:48+10:30",
         "title": "GRASS FIRE : OOLDEA RANGE",

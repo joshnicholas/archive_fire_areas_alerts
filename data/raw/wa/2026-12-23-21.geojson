@@ -6,6 +6,64 @@
           {
             "geometry": {
               "coordinates": [
+                115.83857,
+                -31.62619
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "PINJAR"
+      ],
+      "start-date-time": "2026-12-21T14:28:56.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF WANNEROO"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-23T19:18:16.000+08:00",
+      "published-date-time": "2026-12-23T19:18:58.737+08:00",
+      "dfes-regions": [
+        "METRO NORTH COASTAL"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836378",
+      "nearest-cross-street": {
+        "latitude": -31.62619,
+        "value": "PERSOONIA RD",
+        "longitude": 115.83857
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -31.62619,
+        "value": "DASYPOGON RD",
+        "longitude": 115.83857
+      },
+      "id": "6b28c79e4233079cc1fcc133",
+      "event": "6b28c79d4233079cc1fcc123",
+      "updatedAt": "2026-12-23T11:18:59.474Z",
+      "issued-date-time": "2026-12-23T19:18:16.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
                 115.80596,
                 -32.32289
               ],
@@ -826,63 +884,6 @@
       "event": "6b29e01cec0cdedb0b47a918",
       "updatedAt": "2026-12-23T06:23:01.826Z",
       "issued-date-time": "2026-12-23T14:22:06.000+08:00"
-    },
-    {
-      "geo-source": {
-        "features": [
-          {
-            "geometry": {
-              "coordinates": [
-                115.83857,
-                -31.62619
-              ],
-              "type": "Point"
-            },
-            "type": "Feature",
-            "properties": {
-              "icon-name": "ew-bushfire",
-              "stroke-width": 2,
-              "fill": "#000000",
-              "fill-opacity": 0.25,
-              "stroke": "#000000"
-            }
-          }
-        ],
-        "type": "FeatureCollection"
-      },
-      "suburbs": [
-        "PINJAR"
-      ],
-      "start-date-time": "2026-12-21T14:28:56.000+08:00",
-      "entityType": "incidents",
-      "entitySubType": "incidents_bushfire",
-      "lga": [
-        "CITY OF WANNEROO"
-      ],
-      "publishing-status": "Published",
-      "updated-date-time": "2026-12-23T13:59:20.000+08:00",
-      "published-date-time": "2026-12-23T13:59:56.753+08:00",
-      "dfes-regions": [
-        "METRO NORTH COASTAL"
-      ],
-      "incident-type": "Bushfire",
-      "incident-status": "Monitoring",
-      "cad-id": "836378",
-      "nearest-cross-street": {
-        "latitude": -31.62619,
-        "value": "PERSOONIA RD",
-        "longitude": 115.83857
-      },
-      "name": "Bushfire",
-      "location": {
-        "latitude": -31.62619,
-        "value": "DASYPOGON RD",
-        "longitude": 115.83857
-      },
-      "id": "6b28c79e4233079cc1fcc133",
-      "event": "6b28c79d4233079cc1fcc123",
-      "updatedAt": "2026-12-23T05:59:57.371Z",
-      "issued-date-time": "2026-12-23T13:59:20.000+08:00"
     },
     {
       "geo-source": {
