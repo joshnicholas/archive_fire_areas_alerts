@@ -6,6 +6,169 @@
           {
             "geometry": {
               "coordinates": [
+                115.744101,
+                -32.500862
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-active-alarm",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "MEADOW SPRINGS"
+      ],
+      "start-date-time": "2026-12-23T12:40:23.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_other",
+      "lga": [
+        "CITY OF MANDURAH"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-23T12:40:59.000+08:00",
+      "published-date-time": "2026-12-23T12:41:45.877+08:00",
+      "dfes-regions": [
+        "METRO SOUTH COASTAL"
+      ],
+      "incident-type": "Other Incident",
+      "incident-icon": "ew-other-active-alarm",
+      "incident-status": "Responding",
+      "cad-id": "836611",
+      "name": "Active Alarm",
+      "location": {
+        "latitude": -32.500862,
+        "value": "MEADOW SPRINGS",
+        "longitude": 115.744101
+      },
+      "id": "6b2b510945a3a4af45089a07",
+      "event": "6b2b510845a3a4af450899ff",
+      "updatedAt": "2026-12-23T04:41:46.324Z",
+      "issued-date-time": "2026-12-23T12:40:59.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                114.61541008,
+                -28.78687397
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "GERALDTON"
+      ],
+      "start-date-time": "2026-12-23T12:07:12.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF GREATER GERALDTON"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-23T12:35:17.000+08:00",
+      "published-date-time": "2026-12-23T12:35:56.558+08:00",
+      "dfes-regions": [
+        "MIDWEST GASCOYNE"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "On scene",
+      "cad-id": "836606",
+      "nearest-cross-street": {
+        "latitude": -28.78687397,
+        "value": "NORTH WEST COASTAL HWY",
+        "longitude": 114.61541008
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -28.78687397,
+        "value": "BRAND HWY",
+        "longitude": 114.61541008
+      },
+      "id": "6b2b4ba245a3a4af45089899",
+      "event": "6b2b4ba145a3a4af45089891",
+      "updatedAt": "2026-12-23T04:35:57.070Z",
+      "issued-date-time": "2026-12-23T12:35:17.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.895066,
+                -31.894472
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-active-alarm",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "MORLEY"
+      ],
+      "start-date-time": "2026-12-23T12:34:07.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_other",
+      "lga": [
+        "CITY OF BAYSWATER"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-23T12:34:30.000+08:00",
+      "published-date-time": "2026-12-23T12:35:33.286+08:00",
+      "dfes-regions": [
+        "METRO NORTH EAST"
+      ],
+      "incident-type": "Other Incident",
+      "incident-icon": "ew-other-active-alarm",
+      "incident-status": "Responding",
+      "cad-id": "836610",
+      "name": "Active Alarm",
+      "location": {
+        "latitude": -31.894472,
+        "value": "MORLEY",
+        "longitude": 115.895066
+      },
+      "id": "6b2b4f7745a3a4af45089970",
+      "event": "6b2b4f7645a3a4af45089968",
+      "updatedAt": "2026-12-23T04:35:34.031Z",
+      "issued-date-time": "2026-12-23T12:34:30.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
                 115.913935,
                 -31.961765
               ],
@@ -172,63 +335,6 @@
       "event": "6b2b1dfd85b09b87ed47475a",
       "updatedAt": "2026-12-23T04:22:11.384Z",
       "issued-date-time": "2026-12-23T12:21:24.000+08:00"
-    },
-    {
-      "geo-source": {
-        "features": [
-          {
-            "geometry": {
-              "coordinates": [
-                114.61541008,
-                -28.78687397
-              ],
-              "type": "Point"
-            },
-            "type": "Feature",
-            "properties": {
-              "icon-name": "ew-bushfire",
-              "stroke-width": 2,
-              "fill": "#000000",
-              "fill-opacity": 0.25,
-              "stroke": "#000000"
-            }
-          }
-        ],
-        "type": "FeatureCollection"
-      },
-      "suburbs": [
-        "GERALDTON"
-      ],
-      "start-date-time": "2026-12-23T12:07:12.000+08:00",
-      "entityType": "incidents",
-      "entitySubType": "incidents_bushfire",
-      "lga": [
-        "CITY OF GREATER GERALDTON"
-      ],
-      "publishing-status": "Published",
-      "updated-date-time": "2026-12-23T12:18:42.000+08:00",
-      "published-date-time": "2026-12-23T12:19:29.527+08:00",
-      "dfes-regions": [
-        "MIDWEST GASCOYNE"
-      ],
-      "incident-type": "Bushfire",
-      "incident-status": "Responding",
-      "cad-id": "836606",
-      "nearest-cross-street": {
-        "latitude": -28.78687397,
-        "value": "NORTH WEST COASTAL HWY",
-        "longitude": 114.61541008
-      },
-      "name": "Bushfire",
-      "location": {
-        "latitude": -28.78687397,
-        "value": "BRAND HWY",
-        "longitude": 114.61541008
-      },
-      "id": "6b2b4ba245a3a4af45089899",
-      "event": "6b2b4ba145a3a4af45089891",
-      "updatedAt": "2026-12-23T04:19:29.911Z",
-      "issued-date-time": "2026-12-23T12:18:42.000+08:00"
     },
     {
       "geo-source": {
@@ -1110,63 +1216,6 @@
       "updatedAt": "2026-12-22T22:14:03.502Z",
       "issued-date-time": "2026-12-23T06:13:28.000+08:00",
       "issue-status": "Updated"
-    },
-    {
-      "geo-source": {
-        "features": [
-          {
-            "geometry": {
-              "coordinates": [
-                116.49621,
-                -32.8031
-              ],
-              "type": "Point"
-            },
-            "type": "Feature",
-            "properties": {
-              "icon-name": "ew-bushfire",
-              "stroke-width": 2,
-              "fill": "#000000",
-              "fill-opacity": 0.25,
-              "stroke": "#000000"
-            }
-          }
-        ],
-        "type": "FeatureCollection"
-      },
-      "suburbs": [
-        "BODDINGTON"
-      ],
-      "start-date-time": "2026-12-22T13:59:21.000+08:00",
-      "entityType": "incidents",
-      "entitySubType": "incidents_bushfire",
-      "lga": [
-        "SHIRE OF BODDINGTON"
-      ],
-      "publishing-status": "Published",
-      "updated-date-time": "2026-12-23T06:03:35.000+08:00",
-      "published-date-time": "2026-12-23T06:04:15.048+08:00",
-      "dfes-regions": [
-        "UPPER GREAT SOUTHERN"
-      ],
-      "incident-type": "Bushfire",
-      "incident-status": "Monitoring",
-      "cad-id": "836488",
-      "nearest-cross-street": {
-        "latitude": -32.8031,
-        "value": "RIVER RD",
-        "longitude": 116.49621
-      },
-      "name": "Bushfire",
-      "location": {
-        "latitude": -32.8031,
-        "value": "FORREST ST",
-        "longitude": 116.49621
-      },
-      "id": "6b2a1257cfac4b3fa188157e",
-      "event": "6b2a1256cfac4b3fa1881576",
-      "updatedAt": "2026-12-22T22:04:15.880Z",
-      "issued-date-time": "2026-12-23T06:03:35.000+08:00"
     },
     {
       "geo-source": {

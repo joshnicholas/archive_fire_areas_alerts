@@ -944,124 +944,6 @@
     {
       "properties": {
         "status": "Safe",
-        "estaId": 127143500,
-        "feedType": "incident",
-        "source": "000",
-        "sourceOrg": "VIC/ESTA",
-        "sourceId": 127143500,
-        "sourceFeed": "esta-cad-event",
-        "sourceTitle": "Reservoir",
-        "eventId": "F261219397",
-        "id": "ESTA:261219397",
-        "suppress": false,
-        "category1": "Hazardous Material",
-        "category2": "Hazardous Material",
-        "created": "2026-12-23T03:56:56.000Z",
-        "updated": "2026-12-23T04:14:51.181Z",
-        "resources": 2,
-        "location": "High St, Reservoir"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.00954751774012,
-          -37.70552568316511
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
-        "estaId": 127143626,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627274,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252778,
-        "id": "ESTA:261252778",
-        "suppress": false,
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-23T04:15:01.000Z",
-        "updated": "2026-12-23T04:19:13.000Z",
-        "resources": 1,
-        "location": "California Gully",
-        "sesId": 627274
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.25441006278604,
-          -36.734020973036856
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Safe",
-        "estaId": 127143494,
-        "feedType": "incident",
-        "source": "000",
-        "sourceOrg": "VIC/ESTA",
-        "sourceId": 127143494,
-        "sourceFeed": "esta-cad-event",
-        "sourceTitle": "Melbourne",
-        "eventId": "F261219395",
-        "id": "ESTA:261219395",
-        "suppress": false,
-        "category1": "Fire",
-        "category2": "Structure Fire",
-        "created": "2026-12-23T04:04:07.000Z",
-        "updated": "2026-12-23T04:15:52.644Z",
-        "resources": 4,
-        "location": "Lt Bourke St, Melbourne"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.9631684036698,
-          -37.813004739153946
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
-        "estaId": 127143668,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627275,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252781,
-        "id": "ESTA:261252781",
-        "suppress": false,
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-23T04:17:43.000Z",
-        "updated": "2026-12-23T04:23:33.000Z",
-        "resources": 0,
-        "location": "Charleroi",
-        "sesId": 627275
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.14732789700346,
-          -36.310920069799195
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Safe",
         "estaId": 127143631,
         "feedType": "incident",
         "source": "SES STRM",
@@ -1093,250 +975,6 @@
     },
     {
       "properties": {
-        "status": "Complete",
-        "estaId": 127143402,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627255,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252759,
-        "id": "ESTA:261252759",
-        "suppress": false,
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-23T03:58:30.000Z",
-        "updated": "2026-12-23T04:18:41.000Z",
-        "resources": 0,
-        "location": "Wanalta",
-        "sesId": 627255
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.92219894607894,
-          -36.59597751495086
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Safe",
-        "estaId": 127143665,
-        "feedType": "incident",
-        "source": "000",
-        "sourceOrg": "VIC/ESTA",
-        "sourceId": 127143665,
-        "sourceFeed": "esta-cad-event",
-        "sourceTitle": "Southbank",
-        "eventId": "F261219403",
-        "id": "ESTA:261219403",
-        "suppress": false,
-        "category1": "Hazardous Material",
-        "category2": "Hazardous Material",
-        "created": "2026-12-23T04:16:05.000Z",
-        "updated": "2026-12-23T04:20:12.064Z",
-        "resources": 7,
-        "location": "Citylink -, Southbank"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.96644059720836,
-          -37.82621419770303
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Complete",
-        "estaId": 127142808,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627239,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252744,
-        "id": "ESTA:261252744",
-        "suppress": false,
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-23T03:14:27.000Z",
-        "updated": "2026-12-23T04:20:40.000Z",
-        "resources": 0,
-        "location": "Romsey",
-        "sesId": 627239
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.73969732133517,
-          -37.349291487467305
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
-        "estaId": 127143707,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627279,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252783,
-        "id": "ESTA:261252783",
-        "suppress": false,
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-23T04:20:56.000Z",
-        "updated": "2026-12-23T04:24:47.000Z",
-        "resources": 0,
-        "location": "Tatura",
-        "sesId": 627279
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.2228448584203,
-          -36.40177833749514
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Complete",
-        "estaId": 127143443,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627259,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252763,
-        "id": "ESTA:261252763",
-        "suppress": false,
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-23T04:01:46.000Z",
-        "updated": "2026-12-23T04:23:18.000Z",
-        "resources": 0,
-        "location": "Merricks North",
-        "sesId": 627259
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.07611944061776,
-          -38.33528466723735
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Responding",
-        "estaId": 127143761,
-        "feedType": "incident",
-        "source": "FIP",
-        "sourceOrg": "VIC/CFA",
-        "sourceId": 308748,
-        "sourceFeed": "cfa-incident",
-        "sourceTitle": "Akima Tce",
-        "eventId": 261219408,
-        "id": "ESTA:261219408",
-        "suppress": false,
-        "category1": "Fire",
-        "category2": "Building Fire",
-        "created": "2026-12-23T04:24:00.000Z",
-        "updated": "2026-12-23T04:24:00.000Z",
-        "resources": 2,
-        "location": "Akima Tce, Mooroolbark",
-        "cfaId": 308748,
-        "size": "Small",
-        "sizeFmt": "Small"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.32051706495236,
-          -37.77943040882007
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "On Scene",
-        "estaId": 127143445,
-        "feedType": "incident",
-        "source": "000",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627263,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261219389,
-        "id": "ESTA:261219389",
-        "suppress": false,
-        "category1": "Rescue",
-        "category2": "Rescue Road Trap",
-        "created": "2026-12-23T04:02:02.000Z",
-        "updated": "2026-12-23T04:16:38.000Z",
-        "resources": 2,
-        "location": "Lorne",
-        "cfaId": 308737,
-        "size": "Small",
-        "sizeFmt": "Small",
-        "sesId": 627263
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.97681900199626,
-          -38.54445536129074
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Complete",
-        "estaId": 127142634,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627231,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252736,
-        "id": "ESTA:261252736",
-        "suppress": false,
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-23T03:01:26.000Z",
-        "updated": "2026-12-23T04:25:43.000Z",
-        "resources": 0,
-        "location": "Elmore",
-        "sesId": 627231
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.49079451590526,
-          -36.48711842237569
-        ]
-      }
-    },
-    {
-      "properties": {
         "status": "Request For Assistance",
         "estaId": 127143801,
         "feedType": "incident",
@@ -1351,7 +989,7 @@
         "category1": "Tree Down",
         "category2": "Tree Down",
         "created": "2026-12-23T04:26:59.000Z",
-        "updated": "2026-12-23T04:27:53.000Z",
+        "updated": "2026-12-23T04:30:14.000Z",
         "resources": 0,
         "location": "Bailieston",
         "sesId": 627280
@@ -1396,7 +1034,7 @@
     },
     {
       "properties": {
-        "status": "Request For Assistance",
+        "status": "Complete",
         "estaId": 127143538,
         "feedType": "incident",
         "source": "SES STRM",
@@ -1410,7 +1048,7 @@
         "category1": "Tree Down",
         "category2": "Tree Down",
         "created": "2026-12-23T04:08:10.000Z",
-        "updated": "2026-12-23T04:14:08.000Z",
+        "updated": "2026-12-23T04:29:06.000Z",
         "resources": 0,
         "location": "Balwyn North",
         "sesId": 627271
@@ -1421,6 +1059,762 @@
         "coordinates": [
           145.10368994045416,
           -37.80211199493496
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Complete",
+        "estaId": 127142893,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627244,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252748,
+        "id": "ESTA:261252748",
+        "suppress": false,
+        "category1": "Building Damage",
+        "category2": "Building Damage",
+        "created": "2026-12-23T03:20:19.000Z",
+        "updated": "2026-12-23T04:29:19.000Z",
+        "resources": 0,
+        "location": "Hoppers Crossing",
+        "sesId": 627244
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.66783014596004,
+          -37.859654622427676
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127143846,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627281,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252786,
+        "id": "ESTA:261252786",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T04:29:58.000Z",
+        "updated": "2026-12-23T04:33:22.000Z",
+        "resources": 0,
+        "location": "Shepparton North",
+        "sesId": 627281
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.39575294559177,
+          -36.324485984263816
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127143861,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627282,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252787,
+        "id": "ESTA:261252787",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T04:30:59.000Z",
+        "updated": "2026-12-23T04:36:51.000Z",
+        "resources": 1,
+        "location": "Tatura",
+        "sesId": 627282
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.22286008659339,
+          -36.409431483203285
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127143867,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627283,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252788,
+        "id": "ESTA:261252788",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T04:31:32.000Z",
+        "updated": "2026-12-23T04:34:58.000Z",
+        "resources": 0,
+        "location": "Gisborne",
+        "sesId": 627283
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.5989994949775,
+          -37.503474732137626
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Complete",
+        "estaId": 127143302,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627254,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252758,
+        "id": "ESTA:261252758",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T03:51:41.000Z",
+        "updated": "2026-12-23T04:32:38.000Z",
+        "resources": 0,
+        "location": "Tooborac",
+        "sesId": 627254
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.77474099241886,
+          -36.991383098234735
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Complete",
+        "estaId": 127143668,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627275,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252781,
+        "id": "ESTA:261252781",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T04:17:43.000Z",
+        "updated": "2026-12-23T04:32:55.000Z",
+        "resources": 0,
+        "location": "Charleroi",
+        "sesId": 627275
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.14732789700346,
+          -36.310920069799195
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Complete",
+        "estaId": 127143250,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627251,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252755,
+        "id": "ESTA:261252755",
+        "suppress": false,
+        "category1": "Flooding",
+        "category2": "Flooding",
+        "created": "2026-12-23T03:47:38.000Z",
+        "updated": "2026-12-23T04:33:10.000Z",
+        "resources": 0,
+        "location": "Darley",
+        "sesId": 627251
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.4479542126467,
+          -37.65515528581353
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127143898,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627284,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252789,
+        "id": "ESTA:261252789",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T04:33:32.000Z",
+        "updated": "2026-12-23T04:34:01.000Z",
+        "resources": 0,
+        "location": "The Patch",
+        "sesId": 627284
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.40623448248095,
+          -37.883983193882464
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127143915,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627285,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252790,
+        "id": "ESTA:261252790",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T04:34:44.000Z",
+        "updated": "2026-12-23T04:35:29.000Z",
+        "resources": 0,
+        "location": "Numurkah",
+        "sesId": 627285
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.39475515184697,
+          -36.0742553315722
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127143916,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627286,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252791,
+        "id": "ESTA:261252791",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T04:34:53.000Z",
+        "updated": "2026-12-23T04:36:27.000Z",
+        "resources": 0,
+        "location": "Hamilton",
+        "sesId": 627286
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.03093494003795,
+          -37.75407516553024
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Complete",
+        "estaId": 127142376,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627222,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252725,
+        "id": "ESTA:261252725",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T02:42:33.000Z",
+        "updated": "2026-12-23T04:35:00.000Z",
+        "resources": 0,
+        "location": "Brighton East",
+        "sesId": 627222
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.00939659787127,
+          -37.929721361311444
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Complete",
+        "estaId": 127139373,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627134,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252637,
+        "id": "ESTA:261252637",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-22T23:19:47.000Z",
+        "updated": "2026-12-23T04:35:48.000Z",
+        "resources": 0,
+        "location": "Edithvale",
+        "sesId": 627134
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.10630455112883,
+          -38.03708287757104
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127143930,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627287,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252792,
+        "id": "ESTA:261252792",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T04:35:53.000Z",
+        "updated": "2026-12-23T04:36:56.000Z",
+        "resources": 0,
+        "location": "Pakenham",
+        "sesId": 627287
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.51103467399508,
+          -38.060651875853175
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Under Control",
+        "estaId": 127143317,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 308734,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Great Ocean Rd",
+        "eventId": 261219381,
+        "id": "ESTA:261219381",
+        "suppress": false,
+        "category1": "Accident / Rescue",
+        "category2": "Road Accident",
+        "created": "2026-12-23T03:53:00.000Z",
+        "updated": "2026-12-23T04:36:00.000Z",
+        "resources": 4,
+        "location": "Great Ocean Rd, Yuulong",
+        "cfaId": 308734,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.34287101367693,
+          -38.70870917812554
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127143931,
+        "feedType": "incident",
+        "source": "OFFICER",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 308750,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "South Gippsland Hwy",
+        "eventId": 261219413,
+        "id": "ESTA:261219413",
+        "suppress": false,
+        "category1": "Accident / Rescue",
+        "category2": "Washaway",
+        "created": "2026-12-23T04:36:00.000Z",
+        "updated": "2026-12-23T04:36:00.000Z",
+        "resources": 3,
+        "location": "South Gippsland Hwy, Lynbrook",
+        "cfaId": 308750,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.26093994869174,
+          -38.05567597311389
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127143941,
+        "feedType": "incident",
+        "source": "OTHER",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627289,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252794,
+        "id": "ESTA:261252794",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T04:36:31.000Z",
+        "updated": "2026-12-23T04:38:06.000Z",
+        "resources": 0,
+        "location": "Bunkers Hill",
+        "sesId": 627289
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.7827991460338,
+          -37.566665344158245
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127143917,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 308749,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Unknown -",
+        "eventId": 261219411,
+        "id": "ESTA:261219411",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Building Fire",
+        "created": "2026-12-23T04:35:00.000Z",
+        "updated": "2026-12-23T04:35:00.000Z",
+        "resources": 1,
+        "location": "Unknown -, Golden Square",
+        "cfaId": 308749,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.2504223684275,
+          -36.77953771505797
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Complete",
+        "estaId": 127143262,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627252,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252756,
+        "id": "ESTA:261252756",
+        "suppress": false,
+        "category1": "Flooding",
+        "category2": "Flooding",
+        "created": "2026-12-23T03:48:28.000Z",
+        "updated": "2026-12-23T04:37:29.000Z",
+        "resources": 0,
+        "location": "Altona",
+        "sesId": 627252
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.81812872059382,
+          -37.867177965232976
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127143963,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627292,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252797,
+        "id": "ESTA:261252797",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T04:37:46.000Z",
+        "updated": "2026-12-23T04:39:37.000Z",
+        "resources": 0,
+        "location": "Sunbury",
+        "sesId": 627292
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.71792183876164,
+          -37.580162213154765
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127143961,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627291,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252796,
+        "id": "ESTA:261252796",
+        "suppress": false,
+        "category1": "Building Damage",
+        "category2": "Building Damage",
+        "created": "2026-12-23T04:37:43.000Z",
+        "updated": "2026-12-23T04:39:55.000Z",
+        "resources": 0,
+        "location": "Wodonga",
+        "sesId": 627291
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.87211108067493,
+          -36.12575284022342
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127143952,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627290,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252795,
+        "id": "ESTA:261252795",
+        "suppress": false,
+        "category1": "Building Damage",
+        "category2": "Building Damage",
+        "created": "2026-12-23T04:37:21.000Z",
+        "updated": "2026-12-23T04:38:55.000Z",
+        "resources": 0,
+        "location": "Orrvale",
+        "sesId": 627290
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.4381398491246,
+          -36.4114864347965
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Complete",
+        "estaId": 127143933,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/ESTA",
+        "sourceId": 127143933,
+        "sourceFeed": "esta-cad-event",
+        "sourceTitle": "Nulla Vale",
+        "eventId": "S261252793",
+        "id": "ESTA:261252793",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T04:32:24.000Z",
+        "updated": "2026-12-23T04:39:25.313Z",
+        "resources": 0,
+        "location": "Nulla Vale"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7351882200715,
+          -37.12644231678712
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127143980,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627293,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252798,
+        "id": "ESTA:261252798",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T04:38:47.000Z",
+        "updated": "2026-12-23T04:40:34.000Z",
+        "resources": 0,
+        "location": "Balnarring",
+        "sesId": 627293
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.11075200156733,
+          -38.356798999116485
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127144016,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/ESTA",
+        "sourceId": 127144016,
+        "sourceFeed": "esta-cad-event",
+        "sourceTitle": "Bowenvale",
+        "eventId": "F261219415",
+        "id": "ESTA:261219415",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Other",
+        "created": "2026-12-23T04:40:09.000Z",
+        "updated": "2026-12-23T04:40:56.603Z",
+        "resources": 0,
+        "location": "Alma-Bowenvale Rd, Bowenvale"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.70886339415736,
+          -36.99698418143199
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127143976,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 308751,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Bowral Loop",
+        "eventId": 261219414,
+        "id": "ESTA:261219414",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Building Fire",
+        "created": "2026-12-23T04:39:00.000Z",
+        "updated": "2026-12-23T04:39:00.000Z",
+        "resources": 2,
+        "location": "Bowral Loop, Craigieburn",
+        "cfaId": 308751,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.934274914493,
+          -37.57706506647862
         ]
       }
     },
@@ -6522,35 +6916,6 @@
     },
     {
       "properties": {
-        "status": "Not Yet Under Control",
-        "cfaId": 308734,
-        "feedType": "incident",
-        "sourceOrg": "VIC/CFA",
-        "sourceId": 308734,
-        "sourceFeed": "cfa-incident",
-        "sourceTitle": "Great Ocean Rd",
-        "eventId": 261219381,
-        "id": "ESTA:261219381",
-        "category1": "Accident / Rescue",
-        "category2": "Road Accident",
-        "created": "2026-12-23T03:53:00.000Z",
-        "updated": "2026-12-23T03:53:00.000Z",
-        "resources": 5,
-        "location": "Great Ocean Rd, Yuulong",
-        "size": "Small",
-        "sizeFmt": "Small"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.34287101367693,
-          -38.70870917812554
-        ]
-      }
-    },
-    {
-      "properties": {
         "status": "Safe",
         "cfaId": 308733,
         "feedType": "incident",
@@ -6638,35 +7003,6 @@
     },
     {
       "properties": {
-        "status": "Responding",
-        "cfaId": 308736,
-        "feedType": "incident",
-        "sourceOrg": "VIC/CFA",
-        "sourceId": 308736,
-        "sourceFeed": "cfa-incident",
-        "sourceTitle": "Tallarook St",
-        "eventId": 261219388,
-        "id": "ESTA:261219388",
-        "category1": "Other",
-        "category2": "Other",
-        "created": "2026-12-23T04:02:00.000Z",
-        "updated": "2026-12-23T04:02:00.000Z",
-        "resources": 0,
-        "location": "Tallarook St, Seymour",
-        "size": "Small",
-        "sizeFmt": "Small"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.1333941476194,
-          -37.02408376560741
-        ]
-      }
-    },
-    {
-      "properties": {
         "status": "On Scene",
         "cfaId": 308735,
         "feedType": "incident",
@@ -6680,7 +7016,7 @@
         "category2": "Rescue Vehicle Into Structure",
         "created": "2026-12-23T04:01:42.000Z",
         "updated": "2026-12-23T04:15:24.000Z",
-        "resources": 2,
+        "resources": 3,
         "location": "Seymour",
         "size": "Small",
         "sizeFmt": "Small",
@@ -6697,7 +7033,37 @@
     },
     {
       "properties": {
-        "status": "Request For Assistance",
+        "status": "On Scene",
+        "cfaId": 308737,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627263,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261219389,
+        "id": "ESTA:261219389",
+        "category1": "Rescue",
+        "category2": "Rescue Road Trap",
+        "created": "2026-12-23T04:02:02.000Z",
+        "updated": "2026-12-23T04:16:38.000Z",
+        "resources": 1,
+        "location": "Lorne",
+        "size": "Small",
+        "sizeFmt": "Small",
+        "sesId": 627263
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.97681900199626,
+          -38.54445536129074
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "On Scene",
         "cfaId": 308746,
         "feedType": "incident",
         "sourceOrg": "VIC/SES",
@@ -6709,8 +7075,8 @@
         "category1": "Rescue",
         "category2": "Rescue Structure Collapse",
         "created": "2026-12-23T04:19:18.000Z",
-        "updated": "2026-12-23T04:26:53.000Z",
-        "resources": 4,
+        "updated": "2026-12-23T04:31:54.000Z",
+        "resources": 3,
         "location": "Mildura",
         "size": "Small",
         "sizeFmt": "Small",
@@ -6740,7 +7106,7 @@
         "category2": "Other",
         "created": "2026-12-23T04:15:00.000Z",
         "updated": "2026-12-23T04:28:00.000Z",
-        "resources": 2,
+        "resources": 0,
         "location": "Cranbourne Rd, Narre Warren",
         "size": "Small",
         "sizeFmt": "Small"
@@ -6864,33 +7230,6 @@
     },
     {
       "properties": {
-        "status": "Request For Assistance",
-        "sesId": 627134,
-        "feedType": "incident",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627134,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252637,
-        "id": "ESTA:261252637",
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-22T23:19:47.000Z",
-        "updated": "2026-12-23T03:45:47.000Z",
-        "resources": 2,
-        "location": "Edithvale"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.10630455112883,
-          -38.03708287757104
-        ]
-      }
-    },
-    {
-      "properties": {
         "status": "On Scene",
         "sesId": 627205,
         "feedType": "incident",
@@ -6904,7 +7243,7 @@
         "category2": "Tree Down",
         "created": "2026-12-23T01:47:06.000Z",
         "updated": "2026-12-23T03:48:48.000Z",
-        "resources": 2,
+        "resources": 3,
         "location": "Bangholme"
       },
       "type": "Feature",
@@ -6946,33 +7285,6 @@
     {
       "properties": {
         "status": "Request For Assistance",
-        "sesId": 627251,
-        "feedType": "incident",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627251,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252755,
-        "id": "ESTA:261252755",
-        "category1": "Flooding",
-        "category2": "Flooding",
-        "created": "2026-12-23T03:47:38.000Z",
-        "updated": "2026-12-23T04:00:07.000Z",
-        "resources": 1,
-        "location": "Darley"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.4479542126467,
-          -37.65515528581353
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
         "sesId": 627258,
         "feedType": "incident",
         "sourceOrg": "VIC/SES",
@@ -6994,60 +7306,6 @@
         "coordinates": [
           145.1333941476194,
           -37.02408376560741
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "On Scene",
-        "sesId": 627244,
-        "feedType": "incident",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627244,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252748,
-        "id": "ESTA:261252748",
-        "category1": "Building Damage",
-        "category2": "Building Damage",
-        "created": "2026-12-23T03:20:19.000Z",
-        "updated": "2026-12-23T04:05:15.000Z",
-        "resources": 1,
-        "location": "Hoppers Crossing"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.66783014596004,
-          -37.859654622427676
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
-        "sesId": 627222,
-        "feedType": "incident",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627222,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252725,
-        "id": "ESTA:261252725",
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-23T02:42:33.000Z",
-        "updated": "2026-12-23T04:05:23.000Z",
-        "resources": 1,
-        "location": "Brighton East"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.00939659787127,
-          -37.929721361311444
         ]
       }
     },
@@ -7093,7 +7351,7 @@
         "category2": "Tree Down",
         "created": "2026-12-23T04:08:27.000Z",
         "updated": "2026-12-23T04:10:42.000Z",
-        "resources": 0,
+        "resources": 1,
         "location": "Kyabram"
       },
       "type": "Feature",
@@ -7120,7 +7378,7 @@
         "category2": "Flooding",
         "created": "2026-12-23T04:04:50.000Z",
         "updated": "2026-12-23T04:12:17.000Z",
-        "resources": 1,
+        "resources": 2,
         "location": "Maddingley"
       },
       "type": "Feature",
@@ -7147,7 +7405,7 @@
         "category2": "Tree Down",
         "created": "2026-12-23T04:10:09.000Z",
         "updated": "2026-12-23T04:13:27.000Z",
-        "resources": 0,
+        "resources": 1,
         "location": "Whitfield"
       },
       "type": "Feature",
@@ -7351,33 +7609,6 @@
     {
       "properties": {
         "status": "Request For Assistance",
-        "sesId": 627257,
-        "feedType": "incident",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627257,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252761,
-        "id": "ESTA:261252761",
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-23T04:00:16.000Z",
-        "updated": "2026-12-23T04:16:03.000Z",
-        "resources": 0,
-        "location": "Sunset Strip"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.26406429578464,
-          -38.49625853701836
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
         "sesId": 627277,
         "feedType": "incident",
         "sourceOrg": "VIC/SES",
@@ -7399,33 +7630,6 @@
         "coordinates": [
           142.13357868237284,
           -34.20412384437929
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "On Scene",
-        "sesId": 627254,
-        "feedType": "incident",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627254,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252758,
-        "id": "ESTA:261252758",
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-23T03:51:41.000Z",
-        "updated": "2026-12-23T04:19:49.000Z",
-        "resources": 2,
-        "location": "Tooborac"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.77474099241886,
-          -36.991383098234735
         ]
       }
     },
@@ -7486,33 +7690,6 @@
     {
       "properties": {
         "status": "On Scene",
-        "sesId": 627252,
-        "feedType": "incident",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 627252,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261252756,
-        "id": "ESTA:261252756",
-        "category1": "Flooding",
-        "category2": "Flooding",
-        "created": "2026-12-23T03:48:28.000Z",
-        "updated": "2026-12-23T04:22:31.000Z",
-        "resources": 1,
-        "location": "Altona"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.81812872059382,
-          -37.867177965232976
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "On Scene",
         "sesId": 627270,
         "feedType": "incident",
         "sourceOrg": "VIC/SES",
@@ -7534,6 +7711,87 @@
         "coordinates": [
           144.98789436614433,
           -37.3863823603501
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "sesId": 627257,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627257,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252761,
+        "id": "ESTA:261252761",
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T04:00:16.000Z",
+        "updated": "2026-12-23T04:32:15.000Z",
+        "resources": 1,
+        "location": "Sunset Strip"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.26406429578464,
+          -38.49625853701836
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "On Scene",
+        "sesId": 627274,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627274,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252778,
+        "id": "ESTA:261252778",
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T04:15:01.000Z",
+        "updated": "2026-12-23T04:32:54.000Z",
+        "resources": 1,
+        "location": "California Gully"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.25441006278604,
+          -36.734020973036856
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "sesId": 627279,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 627279,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261252783,
+        "id": "ESTA:261252783",
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-23T04:20:56.000Z",
+        "updated": "2026-12-23T04:37:28.000Z",
+        "resources": 1,
+        "location": "Tatura"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.2228448584203,
+          -36.40177833749514
         ]
       }
     }
@@ -7765,7 +8023,7 @@
       }
     },
     "notices": [],
-    "lastUpdated": "2026-12-23T04:29:20.785Z",
-    "featureCount": 249
+    "lastUpdated": "2026-12-23T04:41:40.768Z",
+    "featureCount": 257
   }
 }

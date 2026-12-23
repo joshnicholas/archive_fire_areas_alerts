@@ -3446,109 +3446,6 @@
                 "coordinates": [
                   [
                     [
-                      141.880595684,
-                      -34.091122674
-                    ],
-                    [
-                      141.88256979,
-                      -34.0907139619999
-                    ],
-                    [
-                      141.884243488,
-                      -34.0907495019999
-                    ],
-                    [
-                      141.884093284,
-                      -34.0925620419999
-                    ],
-                    [
-                      141.884071827,
-                      -34.0938236879999
-                    ],
-                    [
-                      141.883277894,
-                      -34.093948075
-                    ],
-                    [
-                      141.882956028,
-                      -34.093734841
-                    ],
-                    [
-                      141.881861687,
-                      -34.0941080009999
-                    ],
-                    [
-                      141.88100338,
-                      -34.094925393
-                    ],
-                    [
-                      141.880617141,
-                      -34.095458471
-                    ],
-                    [
-                      141.880166531,
-                      -34.095813854
-                    ],
-                    [
-                      141.880252361,
-                      -34.1001138729999
-                    ],
-                    [
-                      141.880960465,
-                      -34.100184946
-                    ],
-                    [
-                      141.88072443,
-                      -34.101410943
-                    ],
-                    [
-                      141.880853176,
-                      -34.1022638009999
-                    ],
-                    [
-                      141.880466939,
-                      -34.10258362
-                    ],
-                    [
-                      141.879351139,
-                      -34.102246033
-                    ],
-                    [
-                      141.878664494,
-                      -34.1017307659999
-                    ],
-                    [
-                      141.879029274,
-                      -34.100522541
-                    ],
-                    [
-                      141.880037785,
-                      -34.0992965309999
-                    ],
-                    [
-                      141.880037785,
-                      -34.097679591
-                    ],
-                    [
-                      141.879737377,
-                      -34.0971642969999
-                    ],
-                    [
-                      141.8800807,
-                      -34.0955117779999
-                    ],
-                    [
-                      141.880595684,
-                      -34.091122674
-                    ]
-                  ]
-                ]
-              },
-              {
-                "type": "Polygon",
-                "coordinates": [
-                  [
-                    [
                       141.884865761,
                       -34.097590748
                     ],
@@ -3659,6 +3556,109 @@
                     [
                       141.884865761,
                       -34.097590748
+                    ]
+                  ]
+                ]
+              },
+              {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      141.880595684,
+                      -34.091122674
+                    ],
+                    [
+                      141.88256979,
+                      -34.0907139619999
+                    ],
+                    [
+                      141.884243488,
+                      -34.0907495019999
+                    ],
+                    [
+                      141.884093284,
+                      -34.0925620419999
+                    ],
+                    [
+                      141.884071827,
+                      -34.0938236879999
+                    ],
+                    [
+                      141.883277894,
+                      -34.093948075
+                    ],
+                    [
+                      141.882956028,
+                      -34.093734841
+                    ],
+                    [
+                      141.881861687,
+                      -34.0941080009999
+                    ],
+                    [
+                      141.88100338,
+                      -34.094925393
+                    ],
+                    [
+                      141.880617141,
+                      -34.095458471
+                    ],
+                    [
+                      141.880166531,
+                      -34.095813854
+                    ],
+                    [
+                      141.880252361,
+                      -34.1001138729999
+                    ],
+                    [
+                      141.880960465,
+                      -34.100184946
+                    ],
+                    [
+                      141.88072443,
+                      -34.101410943
+                    ],
+                    [
+                      141.880853176,
+                      -34.1022638009999
+                    ],
+                    [
+                      141.880466939,
+                      -34.10258362
+                    ],
+                    [
+                      141.879351139,
+                      -34.102246033
+                    ],
+                    [
+                      141.878664494,
+                      -34.1017307659999
+                    ],
+                    [
+                      141.879029274,
+                      -34.100522541
+                    ],
+                    [
+                      141.880037785,
+                      -34.0992965309999
+                    ],
+                    [
+                      141.880037785,
+                      -34.097679591
+                    ],
+                    [
+                      141.879737377,
+                      -34.0971642969999
+                    ],
+                    [
+                      141.8800807,
+                      -34.0955117779999
+                    ],
+                    [
+                      141.880595684,
+                      -34.091122674
                     ]
                   ]
                 ]
@@ -4192,10 +4192,90 @@
     {
       "type": "Feature",
       "geometry": {
-        "type": "Point",
-        "coordinates": [
-          150.5589450000001,
-          -34.89128199999993
+        "type": "GeometryCollection",
+        "geometries": [
+          {
+            "type": "Point",
+            "coordinates": [
+              150.56101584400005,
+              -34.89047201999995
+            ]
+          },
+          {
+            "type": "GeometryCollection",
+            "geometries": [
+              {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      150.561266538,
+                      -34.889967353
+                    ],
+                    [
+                      150.561372592,
+                      -34.890191242
+                    ],
+                    [
+                      150.561241721,
+                      -34.8908336969999
+                    ],
+                    [
+                      150.560956186,
+                      -34.8908336969999
+                    ],
+                    [
+                      150.560623061,
+                      -34.890738518
+                    ],
+                    [
+                      150.560492191,
+                      -34.890548161
+                    ],
+                    [
+                      150.560623061,
+                      -34.890084166
+                    ],
+                    [
+                      150.56071824,
+                      -34.889988988
+                    ],
+                    [
+                      150.561229824,
+                      -34.889965193
+                    ],
+                    [
+                      150.561266538,
+                      -34.889967353
+                    ]
+                  ]
+                ]
+              },
+              {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      150.561266538,
+                      -34.889967353
+                    ],
+                    [
+                      150.561265517,
+                      -34.889965193
+                    ],
+                    [
+                      150.561270275,
+                      -34.889967573
+                    ],
+                    [
+                      150.561266538,
+                      -34.889967353
+                    ]
+                  ]
+                ]
+              }
+            ]
+          }
         ]
       },
       "properties": {
@@ -4270,6 +4350,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          151.42452600000001,
+          -33.233199999999954
+        ]
+      },
+      "properties": {
+        "title": "BURNET RD, WARNERVALE",
+        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
+        "category": "Not Applicable",
+        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691344",
+        "guid_isPermaLink": "true",
+        "pubDate": "23/12/2026 4:36:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: BURNET RD, WARNERVALE 2259 <br />COUNCIL AREA: Central Coast <br />STATUS: Not yet controlled <br />TYPE: Flood/Storm/Tree Down <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:36"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           150.62895100000003,
           -34.06889499999994
         ]
@@ -4280,8 +4379,8 @@
         "category": "Not Applicable",
         "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691337",
         "guid_isPermaLink": "true",
-        "pubDate": "23/12/2026 4:19:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: BURRAGORANG RD, MOUNT HUNTER 2570 <br />COUNCIL AREA: Wollondilly <br />STATUS: Responding <br />TYPE: MVA/Transport <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:19"
+        "pubDate": "23/12/2026 4:32:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: BURRAGORANG RD, MOUNT HUNTER 2570 <br />COUNCIL AREA: Wollondilly <br />STATUS: Not yet controlled <br />TYPE: MVA/Transport <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:32"
       }
     },
     {
@@ -4308,18 +4407,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          152.88131600000008,
-          -29.673190999999974
+          151.01114800000005,
+          -33.61726099999993
         ]
       },
       "properties": {
-        "title": "CARAMANA DR, WATERVIEW HEIGHTS",
+        "title": "CATTAI RIDGE RD, GLENORIE",
         "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
         "category": "Not Applicable",
-        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691287",
+        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691343",
         "guid_isPermaLink": "true",
-        "pubDate": "23/12/2026 1:06:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: CARAMANA DR, WATERVIEW HEIGHTS 2460 <br />COUNCIL AREA: Clarence Valley <br />STATUS: Under control <br />TYPE: Planned Event <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 12:06"
+        "pubDate": "23/12/2026 4:29:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: CATTAI RIDGE RD, GLENORIE 2157 <br />COUNCIL AREA: The Hills <br />STATUS: Responding <br />TYPE: Flood/Storm/Tree Down <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:29"
       }
     },
     {
@@ -4394,27 +4493,8 @@
         "category": "Not Applicable",
         "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691341",
         "guid_isPermaLink": "true",
-        "pubDate": "23/12/2026 4:23:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: HECTOR MCWILLIAM DR, TUROSS HEAD 2537 <br />COUNCIL AREA: Eurobodalla <br />STATUS: Responding <br />TYPE: MVA/Transport <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:23"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          148.10920715300006,
-          -35.02342987099996
-        ]
-      },
-      "properties": {
-        "title": "HUME HWY, GUNDAGAI",
-        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
-        "category": "Not Applicable",
-        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691329",
-        "guid_isPermaLink": "true",
-        "pubDate": "23/12/2026 4:10:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: HUME HWY, GUNDAGAI 2722 <br />COUNCIL AREA: Cootamundra-Gundagai <br />STATUS: Not yet controlled <br />TYPE: MVA/Transport <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:10"
+        "pubDate": "23/12/2026 4:30:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: HECTOR MCWILLIAM DR, TUROSS HEAD 2537 <br />COUNCIL AREA: Eurobodalla <br />STATUS: Not yet controlled <br />TYPE: MVA/Transport <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:30"
       }
     },
     {
@@ -4460,8 +4540,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          150.75729,
-          -33.83281999999997
+          150.8273650000001,
+          -33.552926999999954
+        ]
+      },
+      "properties": {
+        "title": "KURMOND RD, WILBERFORCE",
+        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
+        "category": "Not Applicable",
+        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691342",
+        "guid_isPermaLink": "true",
+        "pubDate": "23/12/2026 4:31:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: KURMOND RD, WILBERFORCE 2756 <br />COUNCIL AREA: Hawkesbury <br />STATUS: Not yet controlled <br />TYPE: Assist Other Agency <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.75096130400004,
+          -33.83656310999993
         ]
       },
       "properties": {
@@ -4470,8 +4569,8 @@
         "category": "Not Applicable",
         "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691332",
         "guid_isPermaLink": "true",
-        "pubDate": "23/12/2026 4:15:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: LUDDENHAM RD, LUDDENHAM 2745 <br />COUNCIL AREA: Penrith <br />STATUS: Responding <br />TYPE: Flood/Storm/Tree Down <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:15"
+        "pubDate": "23/12/2026 4:30:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: LUDDENHAM RD, LUDDENHAM 2745 <br />COUNCIL AREA: Penrith <br />STATUS: Not yet controlled <br />TYPE: Flood/Storm/Tree Down <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:30"
       }
     },
     {
@@ -4819,8 +4918,8 @@
         "category": "Not Applicable",
         "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691316",
         "guid_isPermaLink": "true",
-        "pubDate": "23/12/2026 4:11:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: NEW ENGLAND HWY, KENTUCKY 2354 <br />COUNCIL AREA: Tamworth <br />STATUS: Under control <br />TYPE: Grass Fire <br />FIRE: Yes <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:11"
+        "pubDate": "23/12/2026 4:27:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: NEW ENGLAND HWY, KENTUCKY 2354 <br />COUNCIL AREA: Tamworth <br />STATUS: Under control <br />TYPE: Grass Fire <br />FIRE: Yes <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:27"
       }
     },
     {
@@ -5051,6 +5150,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          150.94210815500003,
+          -33.49109268199993
+        ]
+      },
+      "properties": {
+        "title": "SACKVILLE FERRY RD, SOUTH MAROOTA",
+        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
+        "category": "Not Applicable",
+        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691345",
+        "guid_isPermaLink": "true",
+        "pubDate": "23/12/2026 4:32:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: SACKVILLE FERRY RD, SOUTH MAROOTA 2756 <br />COUNCIL AREA: The Hills <br />STATUS: Not yet controlled <br />TYPE: Flood/Storm/Tree Down <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           150.87495,
           -33.53571999899998
         ]
@@ -5061,8 +5179,8 @@
         "category": "Not Applicable",
         "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691331",
         "guid_isPermaLink": "true",
-        "pubDate": "23/12/2026 4:14:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: SACKVILLE RD, EBENEZER 2756 <br />COUNCIL AREA: Hawkesbury <br />STATUS: Responding <br />TYPE: Flood/Storm/Tree Down <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:14"
+        "pubDate": "23/12/2026 4:30:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: SACKVILLE RD, EBENEZER 2756 <br />COUNCIL AREA: Hawkesbury <br />STATUS: Not yet controlled <br />TYPE: Flood/Storm/Tree Down <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:30"
       }
     },
     {
@@ -5080,8 +5198,27 @@
         "category": "Not Applicable",
         "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691333",
         "guid_isPermaLink": "true",
-        "pubDate": "23/12/2026 4:16:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: SACKVILLE RD, EBENEZER 2756 <br />COUNCIL AREA: Hawkesbury <br />STATUS: Responding <br />TYPE: Flood/Storm/Tree Down <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:16"
+        "pubDate": "23/12/2026 4:35:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: SACKVILLE RD, EBENEZER 2756 <br />COUNCIL AREA: Hawkesbury <br />STATUS: Not yet controlled <br />TYPE: Flood/Storm/Tree Down <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:35"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.8811645510001,
+          -33.52556228599997
+        ]
+      },
+      "properties": {
+        "title": "SACKVILLE RD, EBENEZER",
+        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
+        "category": "Not Applicable",
+        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691346",
+        "guid_isPermaLink": "true",
+        "pubDate": "23/12/2026 4:33:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: SACKVILLE RD, EBENEZER 2756 <br />COUNCIL AREA: Hawkesbury <br />STATUS: Responding <br />TYPE: Flood/Storm/Tree Down <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:33"
       }
     },
     {
@@ -5156,8 +5293,8 @@
         "category": "Not Applicable",
         "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691336",
         "guid_isPermaLink": "true",
-        "pubDate": "23/12/2026 4:18:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: VICTOR AV, KEMPS CREEK 2178 <br />COUNCIL AREA: Liverpool <br />STATUS: Responding <br />TYPE: Flood/Storm/Tree Down <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:18"
+        "pubDate": "23/12/2026 4:36:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: VICTOR AV, KEMPS CREEK 2178 <br />COUNCIL AREA: Liverpool <br />STATUS: Not yet controlled <br />TYPE: Flood/Storm/Tree Down <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:36"
       }
     },
     {
@@ -5914,8 +6051,8 @@
         "category": "Not Applicable",
         "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/689238",
         "guid_isPermaLink": "true",
-        "pubDate": "22/12/2026 10:08:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: WEDDERBURN RD, ST HELENS PARK 2560 <br />COUNCIL AREA: Campbelltown <br />STATUS: Under control <br />TYPE: Bush Fire <br />FIRE: Yes <br />SIZE: 917 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 22 Dec 2026 21:08"
+        "pubDate": "23/12/2026 4:29:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: WEDDERBURN RD, ST HELENS PARK 2560 <br />COUNCIL AREA: Campbelltown <br />STATUS: Under control <br />TYPE: Bush Fire <br />FIRE: Yes <br />SIZE: 917 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:29"
       }
     },
     {
@@ -5933,8 +6070,8 @@
         "category": "Not Applicable",
         "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/691335",
         "guid_isPermaLink": "true",
-        "pubDate": "23/12/2026 4:17:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: WISEMANS FERRY RD, CATTAI 2756 <br />COUNCIL AREA: The Hills <br />STATUS: Responding <br />TYPE: Flood/Storm/Tree Down <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:17"
+        "pubDate": "23/12/2026 4:30:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: WISEMANS FERRY RD, CATTAI 2756 <br />COUNCIL AREA: The Hills <br />STATUS: Not yet controlled <br />TYPE: Flood/Storm/Tree Down <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 23 Dec 2026 15:30"
       }
     },
     {
