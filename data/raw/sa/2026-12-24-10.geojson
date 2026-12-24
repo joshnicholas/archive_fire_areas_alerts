@@ -1,0 +1,445 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1029642,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.67996100000005,
+          -34.827815999999984
+        ]
+      },
+      "properties": {
+        "objectid": 1029642,
+        "ident": "F2612240048",
+        "atom_id": "F2612240048-2026-12-24T10:28:09+10:30",
+        "title": "MODBURY NORTH : HAZARDOUS MATERIALS",
+        "sent": 1798070289000,
+        "updated": 1798070289000,
+        "effective": 1798070289000,
+        "expires": null,
+        "inc_name": "MODBURY NORTH",
+        "location": "MCINTYRE, MODBURY NORTH",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Hazardous materials",
+        "cat": "Hazardous materials",
+        "sub_cat": "Hazardous materials",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "ADELAIDE METROPOLITAN",
+        "cta": null,
+        "headline": "MODBURY NORTH : HAZARDOUS MATERIALS",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.827816000000006,
+        "long": 138.679961,
+        "incs": "F-261224-0048 MODBURY NORTH, MCINTYRE RD (MINOR CLEANUP)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1029643,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.240233,
+          -34.88772599999999
+        ]
+      },
+      "properties": {
+        "objectid": 1029643,
+        "ident": "F2612240049",
+        "atom_id": "F2612240049-2026-12-24T10:30:53+10:30",
+        "title": "GRASS FIRE : MANNUM",
+        "sent": 1798070453000,
+        "updated": 1798070453000,
+        "effective": 1798070453000,
+        "expires": null,
+        "inc_name": "MANNUM",
+        "location": "RANDELL, MANNUM",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": null,
+        "headline": "MANNUM : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.887726,
+        "long": 139.240233,
+        "incs": "F-261224-0049 MANNUM, RANDELL RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1029644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.67780000000005,
+          -33.612900000000025
+        ]
+      },
+      "properties": {
+        "objectid": 1029644,
+        "ident": "F2612200070",
+        "atom_id": "F2612200070-2026-12-20T13:17:51+10:30",
+        "title": "GRASS FIRE : MANGALO",
+        "sent": 1797734871000,
+        "updated": 1797734871000,
+        "effective": 1797734871000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "EASTERN EYRE",
+        "cta": null,
+        "headline": "MANGALO : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -33.6129,
+        "long": 136.6778,
+        "incs": "F-261220-0070 Mangalo,   (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1029645,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.49888899999996,
+          -30.170555999999976
+        ]
+      },
+      "properties": {
+        "objectid": 1029645,
+        "ident": "F2612180079",
+        "atom_id": "F2612180079-2026-12-18T13:10:58+10:30",
+        "title": "GRASS FIRE : WOOMERA",
+        "sent": 1797561658000,
+        "updated": 1797561658000,
+        "effective": 1797561658000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "WOOMERA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -30.170556,
+        "long": 136.498889,
+        "incs": "F-261218-0079 WOOMERA,   (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1029646,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.51723000000004,
+          -34.592813999999976
+        ]
+      },
+      "properties": {
+        "objectid": 1029646,
+        "ident": "F2612220129",
+        "atom_id": "F2612220129-2026-12-22T12:41:12+10:30",
+        "title": "GRASS FIRE : PATA",
+        "sent": 1797905472000,
+        "updated": 1797905472000,
+        "effective": 1797905472000,
+        "expires": null,
+        "inc_name": "PATA",
+        "location": "KAROONDA, PATA",
+        "inc_level": 1,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "RIVERLAND",
+        "cta": null,
+        "headline": "PATA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.592814,
+        "long": 140.51723,
+        "incs": "F-261222-0129 Pata, Karoonda Hwy (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1029647,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.25685,
+          -26.49579399999999
+        ]
+      },
+      "properties": {
+        "objectid": 1029647,
+        "ident": "F2612230107",
+        "atom_id": "F2612230107-2026-12-23T15:33:39+10:30",
+        "title": "GRASS FIRE : DE ROSE HILL",
+        "sent": 1798002219000,
+        "updated": 1798002219000,
+        "effective": 1798002219000,
+        "expires": null,
+        "inc_name": "DE ROSE HILL",
+        "location": "STUART, DE ROSE HILL",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "DE ROSE HILL : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -26.495794,
+        "long": 133.25685,
+        "incs": "F-261223-0107 DE ROSE HILL, STUART HWY (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1029648,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.55022599999995,
+          -36.15000500000002
+        ]
+      },
+      "properties": {
+        "objectid": 1029648,
+        "ident": "F2612190085",
+        "atom_id": "F2612190085-2026-12-19T14:58:30+10:30",
+        "title": "GRASS FIRE : BRIMBAGO",
+        "sent": 1797654510000,
+        "updated": 1797654510000,
+        "effective": 1797654510000,
+        "expires": null,
+        "inc_name": "BRIMBAGO",
+        "location": "WURLYANA, BRIMBAGO",
+        "inc_level": 1,
+        "inc_status": "Controlled",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "UPPER SOUTH EAST",
+        "cta": null,
+        "headline": "BRIMBAGO : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -36.150005,
+        "long": 140.55022599999998,
+        "incs": "F-261219-0085 Brimbago, Wurlyana Rd (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1029649,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.07310700000005,
+          -32.84811100000002
+        ]
+      },
+      "properties": {
+        "objectid": 1029649,
+        "ident": "F2612180078",
+        "atom_id": "F2612180078-2026-12-18T13:09:08+10:30",
+        "title": "GRASS FIRE : BUCKLEBOO",
+        "sent": 1797561548000,
+        "updated": 1797561548000,
+        "effective": 1797561548000,
+        "expires": null,
+        "inc_name": "BUCKLEBOO",
+        "location": "STRINGERS RD / BUCKLEBOO RD, BUCKLEBOO",
+        "inc_level": 1,
+        "inc_status": "Contained",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "EASTERN EYRE",
+        "cta": null,
+        "headline": "BUCKLEBOO : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -32.848111,
+        "long": 136.07310700000002,
+        "incs": "F-261218-0078 Buckleboo, STRINGERS RD / BUCKLEBOO RD  (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1029650,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.473744,
+          -37.95082100000002
+        ]
+      },
+      "properties": {
+        "objectid": 1029650,
+        "ident": "F2612110115",
+        "atom_id": "F2612110115-2026-12-11T16:28:45+10:30",
+        "title": "GRASS FIRE : BLACKFELLOWS CAVES",
+        "sent": 1796968725000,
+        "updated": 1796968725000,
+        "effective": 1796968725000,
+        "expires": null,
+        "inc_name": "BLACKFELLOWS CAVES",
+        "location": "COASTAL, BLACKFELLOWS CAVES",
+        "inc_level": 1,
+        "inc_status": "Controlled",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "LOWER SOUTH EAST",
+        "cta": null,
+        "headline": "BLACKFELLOWS CAVES : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -37.950821,
+        "long": 140.473744,
+        "incs": "F-261211-0115 Blackfellows Caves, Coastal Rd (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1029651,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.33489999999995,
+          -29.916600000000017
+        ]
+      },
+      "properties": {
+        "objectid": 1029651,
+        "ident": "F2612160173",
+        "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
+        "title": "GRASS FIRE : OOLDEA",
+        "sent": 1797416908000,
+        "updated": 1797416908000,
+        "effective": 1797416908000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "OOLDEA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -29.9166,
+        "long": 131.3349,
+        "incs": "F-261216-0173 Ooldea,   (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1029652,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.0747,
+          -29.703300000000013
+        ]
+      },
+      "properties": {
+        "objectid": 1029652,
+        "ident": "F2612160172",
+        "atom_id": "F2612160172-2026-12-16T20:56:48+10:30",
+        "title": "GRASS FIRE : OOLDEA RANGE",
+        "sent": 1797416808000,
+        "updated": 1797416808000,
+        "effective": 1797416808000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "OOLDEA RANGE : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -29.7033,
+        "long": 131.0747,
+        "incs": "F-261216-0172 Ooldea Range,   (Grass Fire)"
+      }
+    }
+  ]
+}
