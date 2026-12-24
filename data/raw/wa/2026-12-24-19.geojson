@@ -1,0 +1,2008 @@
+{
+  "incidents": [
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.02379362,
+                -31.83667016
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "HERNE HILL"
+      ],
+      "start-date-time": "2026-12-24T13:08:17.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF SWAN"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T17:43:04.000+08:00",
+      "published-date-time": "2026-12-24T17:43:32.540+08:00",
+      "dfes-regions": [
+        "METRO NORTH EAST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836738",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -31.83667016,
+        "value": "LENNARD ST",
+        "longitude": 116.02379362
+      },
+      "id": "6b2ca981949d0797e2af32c8",
+      "event": "6b2ca981949d0797e2af32c0",
+      "updatedAt": "2026-12-24T09:43:33.156Z",
+      "issued-date-time": "2026-12-24T17:43:04.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.18118,
+                -31.9266
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-report-of-smoke",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "MUNDARING"
+      ],
+      "start-date-time": "2026-12-24T17:24:52.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_other",
+      "lga": [
+        "SHIRE OF MUNDARING"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T17:42:15.000+08:00",
+      "published-date-time": "2026-12-24T17:42:59.386+08:00",
+      "dfes-regions": [
+        "METRO NORTH EAST"
+      ],
+      "incident-type": "Other Incident",
+      "incident-icon": "ew-other-report-of-smoke",
+      "incident-status": "On scene",
+      "cad-id": "836783",
+      "nearest-cross-street": {
+        "latitude": -31.9266,
+        "value": "MUNDARING WEIR RD",
+        "longitude": 116.18118
+      },
+      "name": "Report of Smoke",
+      "location": {
+        "latitude": -31.9266,
+        "value": "MCCALLUM RD",
+        "longitude": 116.18118
+      },
+      "id": "6b2ce5fe56ccd50a60209b2e",
+      "event": "6b2ce5fd56ccd50a60209b26",
+      "updatedAt": "2026-12-24T09:42:59.770Z",
+      "issued-date-time": "2026-12-24T17:42:15.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.87840043,
+                -32.13546884
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "BANJUP"
+      ],
+      "start-date-time": "2026-12-24T16:30:50.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF COCKBURN"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T17:40:35.000+08:00",
+      "published-date-time": "2026-12-24T17:41:39.841+08:00",
+      "dfes-regions": [
+        "METRO SOUTH COASTAL"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "On scene",
+      "cad-id": "836772",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -32.13546884,
+        "value": "GUTTERIDGE RD",
+        "longitude": 115.87840043
+      },
+      "id": "6b2cd8dea75f2272120d29b1",
+      "event": "6b2cd8dda75f2272120d29a9",
+      "updatedAt": "2026-12-24T09:41:40.237Z",
+      "issued-date-time": "2026-12-24T17:40:35.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.7701,
+                -32.29155
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-active-alarm",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "COOLOONGUP"
+      ],
+      "start-date-time": "2026-12-24T17:38:37.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_other",
+      "lga": [
+        "CITY OF ROCKINGHAM"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T17:38:37.000+08:00",
+      "published-date-time": "2026-12-24T17:39:35.817+08:00",
+      "dfes-regions": [
+        "METRO SOUTH COASTAL"
+      ],
+      "incident-type": "Other Incident",
+      "incident-icon": "ew-other-active-alarm",
+      "incident-status": "Responding",
+      "cad-id": "836784",
+      "name": "Active Alarm",
+      "offloadedProperties": null,
+      "location": {
+        "latitude": -32.29155,
+        "value": "COOLOONGUP",
+        "longitude": 115.7701
+      },
+      "id": "6b2ce85956ccd50a60209b8f",
+      "event": "6b2ce85856ccd50a60209b87",
+      "updatedAt": "2026-12-24T09:39:37.440Z",
+      "issued-date-time": "2026-12-24T17:38:37.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.42597,
+                -31.87714
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "WOOTTATING"
+      ],
+      "start-date-time": "2026-12-24T16:10:51.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF NORTHAM"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T17:38:02.000+08:00",
+      "published-date-time": "2026-12-24T17:39:00.004+08:00",
+      "dfes-regions": [
+        "GOLDFIELDS MIDLANDS"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "On scene",
+      "cad-id": "836768",
+      "nearest-cross-street": {
+        "latitude": -31.87714,
+        "value": "TALBOT WEST RD",
+        "longitude": 116.42597
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -31.87714,
+        "value": "GREAT SOUTHERN HWY",
+        "longitude": 116.42597
+      },
+      "id": "6b2cd42fa75f2272120d2881",
+      "event": "6b2cd42ea75f2272120d2879",
+      "updatedAt": "2026-12-24T09:39:00.582Z",
+      "issued-date-time": "2026-12-24T17:38:02.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.33762,
+                -31.8755
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "THE LAKES"
+      ],
+      "start-date-time": "2026-12-24T16:45:34.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF MUNDARING"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T17:36:37.000+08:00",
+      "published-date-time": "2026-12-24T17:37:33.343+08:00",
+      "dfes-regions": [
+        "METRO NORTH EAST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "On scene",
+      "cad-id": "836773",
+      "nearest-cross-street": {
+        "latitude": -31.8755,
+        "value": "HORTON RD",
+        "longitude": 116.33762
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -31.8755,
+        "value": "GREAT SOUTHERN HWY",
+        "longitude": 116.33762
+      },
+      "id": "6b2cdc2aa75f2272120d2ac4",
+      "event": "6b2cdc29a75f2272120d2abc",
+      "updatedAt": "2026-12-24T09:37:33.729Z",
+      "issued-date-time": "2026-12-24T17:36:37.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.10996,
+                -31.34347
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-road-crash",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "BINDOON"
+      ],
+      "start-date-time": "2026-12-24T17:06:59.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_other",
+      "lga": [
+        "SHIRE OF CHITTERING"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T17:36:33.000+08:00",
+      "published-date-time": "2026-12-24T17:37:00.149+08:00",
+      "dfes-regions": [
+        "METRO NORTH EAST"
+      ],
+      "incident-type": "Other Incident",
+      "incident-icon": "ew-other-road-crash",
+      "incident-status": "On scene",
+      "cad-id": "836779",
+      "nearest-cross-street": {
+        "latitude": -31.34347,
+        "value": "TOY RD",
+        "longitude": 116.10996
+      },
+      "name": "Road Crash",
+      "location": {
+        "latitude": -31.34347,
+        "value": "BINDOON-MOORA RD",
+        "longitude": 116.10996
+      },
+      "id": "6b2ce1a856ccd50a60209a36",
+      "event": "6b2ce1a756ccd50a60209a2e",
+      "updatedAt": "2026-12-24T09:37:00.809Z",
+      "issued-date-time": "2026-12-24T17:36:33.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.8404814,
+                -31.88826895
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-fire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "NOLLAMARA"
+      ],
+      "start-date-time": "2026-12-24T17:02:55.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_other",
+      "lga": [
+        "CITY OF STIRLING"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T17:15:28.000+08:00",
+      "published-date-time": "2026-12-24T17:16:48.959+08:00",
+      "dfes-regions": [
+        "METRO NORTH COASTAL"
+      ],
+      "incident-type": "Other Incident",
+      "incident-icon": "ew-other-fire",
+      "incident-status": "On scene",
+      "cad-id": "836777",
+      "name": "Fire",
+      "location": {
+        "latitude": -31.88826895,
+        "value": "47A CONSTANCE ST",
+        "longitude": 115.8404814
+      },
+      "id": "6b2ce02156ccd50a602099fd",
+      "event": "6b2ce02056ccd50a602099ed",
+      "updatedAt": "2026-12-24T09:16:49.313Z",
+      "issued-date-time": "2026-12-24T17:15:28.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                113.73075,
+                -24.7312
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "INGGARDA"
+      ],
+      "start-date-time": "2026-12-23T17:16:32.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF CARNARVON"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T16:47:58.000+08:00",
+      "published-date-time": "2026-12-24T16:49:05.692+08:00",
+      "dfes-regions": [
+        "MIDWEST GASCOYNE"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836655",
+      "nearest-cross-street": {
+        "latitude": -24.7312,
+        "value": "BIBBAWARRA RD",
+        "longitude": 113.73075
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -24.7312,
+        "value": "BLOWHOLES RD",
+        "longitude": 113.73075
+      },
+      "id": "6b2b920b37fdeb6fee9d0e7f",
+      "event": "6b2b920a37fdeb6fee9d0e77",
+      "updatedAt": "2026-12-24T08:49:06.043Z",
+      "issued-date-time": "2026-12-24T16:47:58.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                122.81727,
+                -32.9906
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "BURAMINYA"
+      ],
+      "start-date-time": "2026-12-24T16:13:02.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF ESPERANCE"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T16:17:47.000+08:00",
+      "published-date-time": "2026-12-24T16:18:34.855+08:00",
+      "dfes-regions": [
+        "GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836769",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -32.9906,
+        "value": "BURAMINYA",
+        "longitude": 122.81727
+      },
+      "id": "6b2cd44ca75f2272120d28a3",
+      "event": "6b2cd44ba75f2272120d289b",
+      "updatedAt": "2026-12-24T08:18:35.264Z",
+      "issued-date-time": "2026-12-24T16:17:47.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.17665,
+                -33.36074
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "COLLIE"
+      ],
+      "start-date-time": "2026-12-23T09:02:07.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF COLLIE"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T15:24:21.000+08:00",
+      "published-date-time": "2026-12-24T15:25:20.321+08:00",
+      "dfes-regions": [
+        "SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836582",
+      "nearest-cross-street": {
+        "latitude": -33.36074,
+        "value": "BULLFINCH RD",
+        "longitude": 116.17665
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.36074,
+        "value": "GAVAN ST",
+        "longitude": 116.17665
+      },
+      "id": "6b2b1dfe85b09b87ed474762",
+      "event": "6b2b1dfd85b09b87ed47475a",
+      "updatedAt": "2026-12-24T07:25:20.726Z",
+      "issued-date-time": "2026-12-24T15:24:21.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.0836,
+                -34.765
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "WINDY HARBOUR"
+      ],
+      "start-date-time": "2026-12-24T15:02:49.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF MANJIMUP"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T15:10:49.000+08:00",
+      "published-date-time": "2026-12-24T15:11:30.041+08:00",
+      "dfes-regions": [
+        "LOWER SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836753",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -34.765,
+        "value": "MOUNT CHUDALUP WINDY HARBOUR",
+        "longitude": 116.0836
+      },
+      "id": "6b2cc40ea75f2272120d2548",
+      "event": "6b2cc40ea75f2272120d2540",
+      "updatedAt": "2026-12-24T07:11:30.473Z",
+      "issued-date-time": "2026-12-24T15:10:49.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                114.75213065,
+                -28.73569379
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "MOONYOONOOKA"
+      ],
+      "start-date-time": "2026-12-23T08:15:40.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF GREATER GERALDTON"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T14:53:24.000+08:00",
+      "published-date-time": "2026-12-24T14:54:19.297+08:00",
+      "dfes-regions": [
+        "MIDWEST GASCOYNE"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836576",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -28.73569379,
+        "value": "LOT 9 GILES RD",
+        "longitude": 114.75213065
+      },
+      "id": "6b2b13711bf19f66d41c8998",
+      "event": "6b2b13711bf19f66d41c8990",
+      "updatedAt": "2026-12-24T06:54:19.748Z",
+      "issued-date-time": "2026-12-24T14:53:24.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                117.24362,
+                -31.65088
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "CUNDERDIN"
+      ],
+      "start-date-time": "2026-12-23T08:10:32.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF CUNDERDIN"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T14:19:47.000+08:00",
+      "published-date-time": "2026-12-24T14:20:44.456+08:00",
+      "dfes-regions": [
+        "GOLDFIELDS MIDLANDS"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836574",
+      "nearest-cross-street": {
+        "latitude": -31.65088,
+        "value": "MAIN ST",
+        "longitude": 117.24362
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -31.65088,
+        "value": "CARTER DR",
+        "longitude": 117.24362
+      },
+      "id": "6b2b11dc1bf19f66d41c8945",
+      "event": "6b2b11db1bf19f66d41c893d",
+      "updatedAt": "2026-12-24T06:20:44.918Z",
+      "issued-date-time": "2026-12-24T14:19:47.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.91652975,
+                -31.95058083
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "BELMONT"
+      ],
+      "start-date-time": "2026-12-24T05:47:13.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF BELMONT"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T13:46:55.000+08:00",
+      "published-date-time": "2026-12-24T13:47:29.982+08:00",
+      "dfes-regions": [
+        "METRO NORTH EAST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836701",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -31.95058083,
+        "value": "LOT 51 TANUNDA DR",
+        "longitude": 115.91652975
+      },
+      "id": "6b2c426118627a0e37b068e3",
+      "event": "6b2c426018627a0e37b068db",
+      "updatedAt": "2026-12-24T05:47:30.516Z",
+      "issued-date-time": "2026-12-24T13:46:55.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.42785,
+                -31.75751
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-vehicle-fire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "BAKERS HILL"
+      ],
+      "start-date-time": "2026-12-24T08:44:00.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_other",
+      "lga": [
+        "SHIRE OF NORTHAM"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T11:48:04.000+08:00",
+      "published-date-time": "2026-12-24T11:49:26.104+08:00",
+      "dfes-regions": [
+        "GOLDFIELDS MIDLANDS"
+      ],
+      "incident-type": "Other Incident",
+      "incident-icon": "ew-other-vehicle-fire",
+      "incident-status": "Monitoring",
+      "cad-id": "836712",
+      "name": "Vehicle Fire",
+      "location": {
+        "latitude": -31.75751,
+        "value": "BAKERS HILL",
+        "longitude": 116.42785
+      },
+      "id": "6b2c6bc0f9019168158ffe4e",
+      "event": "6b2c6bbff9019168158ffe46",
+      "updatedAt": "2026-12-24T03:49:26.675Z",
+      "issued-date-time": "2026-12-24T11:48:04.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                128.73615,
+                -15.7844
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-burn-off",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "KUNUNURRA"
+      ],
+      "start-date-time": "2026-12-24T10:57:09.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_other",
+      "lga": [
+        "SHIRE OF WYNDHAM-EAST KIMBERLEY"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T10:57:09.000+08:00",
+      "published-date-time": "2026-12-24T10:57:58.599+08:00",
+      "dfes-regions": [
+        "KIMBERLEY"
+      ],
+      "incident-type": "Other Incident",
+      "incident-icon": "ew-other-burn-off",
+      "incident-status": "Active",
+      "cad-id": "836723",
+      "nearest-cross-street": {
+        "latitude": -15.7844,
+        "value": "VICTORIA HWY",
+        "longitude": 128.73615
+      },
+      "name": "Burn Off",
+      "offloadedProperties": null,
+      "location": {
+        "latitude": -15.7844,
+        "value": "OLD DARWIN RD",
+        "longitude": 128.73615
+      },
+      "id": "6b2c8a3820e801b126de8b25",
+      "event": "6b2c8a3720e801b126de8b1d",
+      "updatedAt": "2026-12-24T02:58:00.146Z",
+      "issued-date-time": "2026-12-24T10:57:09.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                114.70314604,
+                -28.74167132
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-fire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "MOONYOONOOKA"
+      ],
+      "start-date-time": "2026-12-11T14:50:15.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_other",
+      "lga": [
+        "CITY OF GREATER GERALDTON"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T10:52:47.000+08:00",
+      "published-date-time": "2026-12-24T10:53:29.501+08:00",
+      "dfes-regions": [
+        "MIDWEST GASCOYNE"
+      ],
+      "incident-type": "Other Incident",
+      "incident-icon": "ew-other-fire",
+      "incident-status": "Monitoring",
+      "cad-id": "835084",
+      "name": "Fire",
+      "location": {
+        "latitude": -28.74167132,
+        "value": "NARRA TARRA-MOONYOONOOKA RD",
+        "longitude": 114.70314604
+      },
+      "id": "6b1b9e01963386f6848f80ac",
+      "event": "6b1b9e00963386f6848f80a4",
+      "updatedAt": "2026-12-24T02:53:29.897Z",
+      "issued-date-time": "2026-12-24T10:52:47.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.41500024,
+                -33.71545714
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "YOONGARILLUP"
+      ],
+      "start-date-time": "2026-12-22T16:36:02.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF BUSSELTON"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T10:39:19.000+08:00",
+      "published-date-time": "2026-12-24T10:40:05.031+08:00",
+      "dfes-regions": [
+        "LOWER SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836508",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.71545714,
+        "value": "VASSE HWY",
+        "longitude": 115.41500024
+      },
+      "id": "6b2a36ef94c3c75f3e83c93d",
+      "event": "6b2a36ee94c3c75f3e83c935",
+      "updatedAt": "2026-12-24T02:40:05.556Z",
+      "issued-date-time": "2026-12-24T10:39:19.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.51775,
+                -32.89282
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "MARRADONG"
+      ],
+      "start-date-time": "2026-12-22T09:08:27.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF BODDINGTON"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T09:08:48.000+08:00",
+      "published-date-time": "2026-12-24T09:09:31.434+08:00",
+      "dfes-regions": [
+        "UPPER GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836447",
+      "nearest-cross-street": {
+        "latitude": -32.89282,
+        "value": "NEWMARKET RD",
+        "longitude": 116.51775
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -32.89282,
+        "value": "MOORAPULLING RD",
+        "longitude": 116.51775
+      },
+      "id": "6b29ce4557960d96d9fc0e8e",
+      "event": "6b29ce4457960d96d9fc0e86",
+      "updatedAt": "2026-12-24T01:09:31.882Z",
+      "issued-date-time": "2026-12-24T09:08:48.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.59616374,
+                -32.8936862
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "MARRADONG"
+      ],
+      "start-date-time": "2026-12-23T14:23:34.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF BODDINGTON"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T09:07:14.000+08:00",
+      "published-date-time": "2026-12-24T09:07:55.674+08:00",
+      "dfes-regions": [
+        "UPPER GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836623",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -32.8936862,
+        "value": "SOUTH CROSSMAN RD",
+        "longitude": 116.59616374
+      },
+      "id": "6b2b69225f620f423e9661e8",
+      "event": "6b2b69215f620f423e9661d8",
+      "updatedAt": "2026-12-24T01:07:56.328Z",
+      "issued-date-time": "2026-12-24T09:07:14.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                113.68973,
+                -24.68955
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "MACLEOD"
+      ],
+      "start-date-time": "2026-12-24T08:35:00.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF CARNARVON"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T08:37:23.000+08:00",
+      "published-date-time": "2026-12-24T08:37:56.293+08:00",
+      "dfes-regions": [
+        "MIDWEST GASCOYNE"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836711",
+      "nearest-cross-street": {
+        "latitude": -24.68955,
+        "value": "BLOWHOLES RD",
+        "longitude": 113.68973
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -24.68955,
+        "value": "BOOLATHANA RD",
+        "longitude": 113.68973
+      },
+      "id": "6b2c68f2c5166b4be6b859e1",
+      "event": "6b2c68f2c5166b4be6b859d9",
+      "updatedAt": "2026-12-24T00:37:56.752Z",
+      "issued-date-time": "2026-12-24T08:37:23.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.89984201,
+                -35.05433
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "PEACEFUL BAY"
+      ],
+      "start-date-time": "2026-11-30T13:16:19.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF DENMARK"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T07:12:16.000+08:00",
+      "published-date-time": "2026-12-24T07:12:58.615+08:00",
+      "dfes-regions": [
+        "GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "833383",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -35.05433,
+        "value": "THE GAP PEACEFUL BAY",
+        "longitude": 116.89984201
+      },
+      "id": "6b0d075d2f4ae4fc4ed216a6",
+      "event": "6b0d075c2f4ae4fc4ed2169e",
+      "updatedAt": "2026-12-23T23:12:59.056Z",
+      "issued-date-time": "2026-12-24T07:12:16.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                126.09536,
+                -32.03667
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "COCKLEBIDDY"
+      ],
+      "start-date-time": "2026-12-23T11:56:36.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF DUNDAS"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-23T20:53:01.000+08:00",
+      "published-date-time": "2026-12-23T20:53:32.751+08:00",
+      "dfes-regions": [
+        "GOLDFIELDS MIDLANDS"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836602",
+      "nearest-cross-street": {
+        "latitude": -32.03667,
+        "value": "COCKLEBIDDY-RAWLINNA RD",
+        "longitude": 126.09536
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -32.03667,
+        "value": "EYRE HWY",
+        "longitude": 126.09536
+      },
+      "id": "6b2b47de45a3a4af450897c3",
+      "event": "6b2b47dd45a3a4af450897bb",
+      "updatedAt": "2026-12-23T12:53:33.119Z",
+      "issued-date-time": "2026-12-23T20:53:01.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.83857,
+                -31.62619
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "PINJAR"
+      ],
+      "start-date-time": "2026-12-21T14:28:56.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF WANNEROO"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-23T19:18:16.000+08:00",
+      "published-date-time": "2026-12-23T19:18:58.737+08:00",
+      "dfes-regions": [
+        "METRO NORTH COASTAL"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836378",
+      "nearest-cross-street": {
+        "latitude": -31.62619,
+        "value": "PERSOONIA RD",
+        "longitude": 115.83857
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -31.62619,
+        "value": "DASYPOGON RD",
+        "longitude": 115.83857
+      },
+      "id": "6b28c79e4233079cc1fcc133",
+      "event": "6b28c79d4233079cc1fcc123",
+      "updatedAt": "2026-12-23T11:18:59.474Z",
+      "issued-date-time": "2026-12-23T19:18:16.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                114.941,
+                -25.92
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "WOODLEIGH"
+      ],
+      "start-date-time": "2026-12-23T16:14:07.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF SHARK BAY"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-23T16:15:56.000+08:00",
+      "published-date-time": "2026-12-23T16:16:41.154+08:00",
+      "dfes-regions": [
+        "MIDWEST GASCOYNE"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836646",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -25.92,
+        "value": "WOODLEIGH",
+        "longitude": 114.941
+      },
+      "id": "6b2b832f5f620f423e9666a2",
+      "event": "6b2b832e5f620f423e96669a",
+      "updatedAt": "2026-12-23T08:16:41.563Z",
+      "issued-date-time": "2026-12-23T16:15:56.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                119.76504299,
+                -32.38520999
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "FORRESTANIA"
+      ],
+      "start-date-time": "2026-12-07T16:49:37.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF KONDININ"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-23T14:25:02.000+08:00",
+      "published-date-time": "2026-12-23T14:25:39.849+08:00",
+      "dfes-regions": [
+        "UPPER GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "834450",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -32.38520999,
+        "value": "LAKE CRONIN FORRESTANIA",
+        "longitude": 119.76504299
+      },
+      "id": "6b16735a3af24fa8f5a1f2ad",
+      "event": "6b1673593af24fa8f5a1f2a5",
+      "updatedAt": "2026-12-23T06:25:40.385Z",
+      "issued-date-time": "2026-12-23T14:25:02.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.111269,
+                -33.201013
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "MORNINGTON"
+      ],
+      "start-date-time": "2026-12-19T15:30:54.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF HARVEY"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-23T14:24:16.000+08:00",
+      "published-date-time": "2026-12-23T14:25:01.291+08:00",
+      "dfes-regions": [
+        "SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836137",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.201013,
+        "value": "MORNINGTON",
+        "longitude": 116.111269
+      },
+      "id": "6b2633e3484239fcdee5b987",
+      "event": "6b2633e2484239fcdee5b97f",
+      "updatedAt": "2026-12-23T06:25:01.774Z",
+      "issued-date-time": "2026-12-23T14:24:16.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                120.74981,
+                -29.73852
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "ULARRING"
+      ],
+      "start-date-time": "2026-12-22T10:23:11.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF MENZIES"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-23T14:22:06.000+08:00",
+      "published-date-time": "2026-12-23T14:23:01.395+08:00",
+      "dfes-regions": [
+        "GOLDFIELDS MIDLANDS"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836457",
+      "nearest-cross-street": {
+        "latitude": -29.73852,
+        "value": "DAVYHURST RD",
+        "longitude": 120.74981
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -29.73852,
+        "value": "EVANSTON-MENZIES RD",
+        "longitude": 120.74981
+      },
+      "id": "6b29e01eec0cdedb0b47a928",
+      "event": "6b29e01cec0cdedb0b47a918",
+      "updatedAt": "2026-12-23T06:23:01.826Z",
+      "issued-date-time": "2026-12-23T14:22:06.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.69320199,
+                -33.19864301
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "LESCHENAULT"
+      ],
+      "start-date-time": "2026-12-22T11:35:04.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF HARVEY"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-23T13:35:51.000+08:00",
+      "published-date-time": "2026-12-23T13:36:31.335+08:00",
+      "dfes-regions": [
+        "SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836464",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.19864301,
+        "value": "JOHN BOYLE OREILLY MEMORIAL",
+        "longitude": 115.69320199
+      },
+      "id": "6b29f097fd061a992a17c507",
+      "event": "6b29f096fd061a992a17c4f8",
+      "updatedAt": "2026-12-23T05:36:31.849Z",
+      "issued-date-time": "2026-12-23T13:35:51.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                120.698,
+                -33.046
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "NORTH CASCADE"
+      ],
+      "start-date-time": "2026-12-11T16:08:12.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF ESPERANCE"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-22T07:53:20.000+08:00",
+      "published-date-time": "2026-12-22T07:53:54.586+08:00",
+      "dfes-regions": [
+        "GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "835095",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.046,
+        "value": "NORTH CASCADE",
+        "longitude": 120.698
+      },
+      "id": "6b1bb0174cffa3620fba955f",
+      "event": "6b1bb0164cffa3620fba9557",
+      "updatedAt": "2026-12-21T23:53:55.046Z",
+      "issued-date-time": "2026-12-22T07:53:20.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                118.395388,
+                -34.893143
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "CHEYNES"
+      ],
+      "start-date-time": "2026-12-18T18:19:48.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF ALBANY"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-20T15:55:15.000+08:00",
+      "published-date-time": "2026-12-20T15:56:57.391+08:00",
+      "dfes-regions": [
+        "GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836007",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -34.893143,
+        "value": "CHEYNES",
+        "longitude": 118.395388
+      },
+      "id": "6b2509037064366b2851a221",
+      "event": "6b2509027064366b2851a219",
+      "updatedAt": "2026-12-20T07:56:57.799Z",
+      "issued-date-time": "2026-12-20T15:55:15.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.270173,
+                -33.548551
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "MCALINDEN"
+      ],
+      "start-date-time": "2026-12-18T18:05:19.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF BOYUP BROOK"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-20T08:27:15.000+08:00",
+      "published-date-time": "2026-12-20T08:27:59.746+08:00",
+      "dfes-regions": [
+        "LOWER SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836004",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.548551,
+        "value": "MCALINDEN",
+        "longitude": 116.270173
+      },
+      "id": "6b2505fe7064366b2851a1af",
+      "event": "6b2505fd7064366b2851a1a7",
+      "updatedAt": "2026-12-20T00:28:00.177Z",
+      "issued-date-time": "2026-12-20T08:27:15.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                125.518586,
+                -28.338727
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "NEALE"
+      ],
+      "start-date-time": "2026-12-17T08:39:44.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF LAVERTON"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-19T17:15:22.000+08:00",
+      "published-date-time": "2026-12-19T17:15:57.340+08:00",
+      "dfes-regions": [
+        "GOLDFIELDS MIDLANDS"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "835772",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -28.338727,
+        "value": "NEALE",
+        "longitude": 125.518586
+      },
+      "id": "6b232fda9bf033eb9f879dd1",
+      "event": "6b232fd99bf033eb9f879dc1",
+      "updatedAt": "2026-12-19T09:15:57.872Z",
+      "issued-date-time": "2026-12-19T17:15:22.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                114.156093,
+                -26.869516
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "NERREN NERREN"
+      ],
+      "start-date-time": "2026-12-18T12:06:22.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF SHARK BAY"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-18T18:37:45.000+08:00",
+      "published-date-time": "2026-12-18T18:38:31.266+08:00",
+      "dfes-regions": [
+        "MIDWEST GASCOYNE"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "835931",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -26.869516,
+        "value": "NERREN NERREN",
+        "longitude": 114.156093
+      },
+      "id": "6b24b276303ee83f6e197de4",
+      "event": "6b24b274303ee83f6e197ddc",
+      "updatedAt": "2026-12-18T10:38:31.925Z",
+      "issued-date-time": "2026-12-18T18:37:45.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                117.47594,
+                -34.842018
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "MOUNT LINDESAY"
+      ],
+      "start-date-time": "2026-12-18T17:04:28.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF DENMARK"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-18T17:09:23.000+08:00",
+      "published-date-time": "2026-12-18T17:09:57.531+08:00",
+      "dfes-regions": [
+        "GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "835989",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -34.842018,
+        "value": "MOUNT LINDESAY",
+        "longitude": 117.47594
+      },
+      "id": "6b24f7f030289641ddf6fec6",
+      "event": "6b24f7ef30289641ddf6febe",
+      "updatedAt": "2026-12-18T09:09:57.924Z",
+      "issued-date-time": "2026-12-18T17:09:23.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                125.868,
+                -30.212
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "RAWLINNA"
+      ],
+      "start-date-time": "2026-12-06T16:01:01.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF KALGOORLIE-BOULDER"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-08T11:47:42.000+08:00",
+      "published-date-time": "2026-12-08T11:48:27.856+08:00",
+      "dfes-regions": [
+        "GOLDFIELDS MIDLANDS"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "834289",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -30.212,
+        "value": "RAWLINNA",
+        "longitude": 125.868
+      },
+      "id": "6b1516d18ec7a3b34bcfc801",
+      "event": "6b1516d18ec7a3b34bcfc7f9",
+      "updatedAt": "2026-12-08T03:48:28.232Z",
+      "issued-date-time": "2026-12-08T11:47:42.000+08:00"
+    }
+  ]
+}
