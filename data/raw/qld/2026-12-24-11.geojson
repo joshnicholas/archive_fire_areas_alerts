@@ -1,0 +1,232 @@
+{
+  "type": "FeatureCollection",
+  "name": "QFDWarnings",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.3803675672,
+          -23.6023805061,
+          0
+        ]
+      },
+      "properties": {
+        "OBJECTID": 4103,
+        "UniqueID": "20261218-132351 SN",
+        "WarningTitle": "SMOKE - Baree (near Mount Morgan) - fire as at 8:24 am Monday, 21 December 2026",
+        "WarningLevel": "Notification",
+        "CallToAction": "Smoke",
+        "WarningText": null,
+        "Header": "Smoke is affecting Baree, Moongan, Mount Morgan and surrounding areas. This is from a fire in Pinnacle Mountain. Smoke could be in the area for days.",
+        "Impacts": "\u25aa You may see fire or smell smoke in the area.\n\u25aa Smoke can make it hard for some people to breathe.\n\u25aa Some roads may be closed or impacted by smoke.",
+        "LeaveSafely": null,
+        "FurtherInformation": "\u25aa For all fire warnings and incidents visit the Qld Fire website.\n\u25aa Follow Qld Fire on Facebook.\n\u25aa For road closures visit the Qld Traffic website or call 13 19 40.\n\u25aa For local information visit your Council\u2019s Local Disaster Dashboard.",
+        "WarningLevelSort": 9,
+        "ShouldDo": "\u25aa Stay away from the fire.\n\u25aa Watch for firefighters in the area.\n\u25aa If you need medication to help you breathe keep it close.\n\u25aa Drive with care and follow any local signs or directions. You may need to drive a different way.\n\u25aa Do not fly drones around the fire as they affect firefighting.",
+        "WarningArea": "Baree, Moongan, Mount Morgan and surrounding areas",
+        "Latitude": -23.602380506067714,
+        "Longitude": 150.3803675671898,
+        "GroupedType": "FIRE VEGETATION",
+        "ItemDateTimeUTM": "20261220222749.367000",
+        "ItemDateTimeLocal_ISO": "2026-12-21T08:27:49+10:00",
+        "PublishDateLocal_ISO": "2026-12-24T11:40:57+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-22T08:27:49.367+10:00",
+        "MultipleWarnings": null,
+        "MessageSent": null,
+        "SendEmailSubscription": null,
+        "WarningType_Level": "Notification Fire",
+        "EventType": "Fire"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.363611,
+          -23.603889
+        ]
+      },
+      "properties": {
+        "OBJECTID": 58637,
+        "UniqueID": "QF2-26-170238",
+        "WarningTitle": "Information - BAREE",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "BAREE",
+        "CurrentStatus": "Patrolled",
+        "Location": "Unknown",
+        "Jurisdiction": "2 Central Region",
+        "Latitude": -23.603889,
+        "Longitude": 150.363611,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "BAREE",
+        "ItemDateTimeUTM": "20261210181059",
+        "ItemDateTimeLocal_ISO": "2026-12-11T04:10:59+10:00",
+        "PublishDateLocal_ISO": "2026-12-24T11:40:57+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-12T04:10:59+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13694169",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "BUSHFIRE - FG 201",
+        "Location_Name": "SR 22/12 IC 12 KYONET ST \"PINNACLE CTRL\"",
+        "Cross_Street": null,
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.772093,
+          -19.234075
+        ]
+      },
+      "properties": {
+        "OBJECTID": 59998,
+        "UniqueID": "QF1-26-174389",
+        "WarningTitle": "Information - TOWN COMMON",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "TOWN COMMON",
+        "CurrentStatus": "Patrolled",
+        "Location": "Freshwater Lagoon Rd",
+        "Jurisdiction": "1 Northern Region",
+        "Latitude": -19.234075,
+        "Longitude": 146.772093,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "TOWN COMMON",
+        "ItemDateTimeUTM": "20261218111831",
+        "ItemDateTimeLocal_ISO": "2026-12-18T21:18:31+10:00",
+        "PublishDateLocal_ISO": "2026-12-24T11:40:57+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-19T21:18:31+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13698405",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "SR22/12 BUSH FIRE",
+        "Location_Name": "NEAR GOLF COURSE",
+        "Cross_Street": "FOREST WALK/EMMERSON ST",
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.610018,
+          -16.904565
+        ]
+      },
+      "properties": {
+        "OBJECTID": 60627,
+        "UniqueID": "QF7-26-175359",
+        "WarningTitle": "Information - SPEEWAH",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "SPEEWAH",
+        "CurrentStatus": "Patrolled",
+        "Location": "GANYAN DR",
+        "Jurisdiction": "7 Far Northern Region",
+        "Latitude": -16.904565,
+        "Longitude": 145.610018,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "SPEEWAH",
+        "ItemDateTimeUTM": "20261220202352",
+        "ItemDateTimeLocal_ISO": "2026-12-21T06:23:52+10:00",
+        "PublishDateLocal_ISO": "2026-12-24T11:40:57+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-22T06:23:52+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13699405",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "GRASS FIRE 10M LONG",
+        "Location_Name": "SR 23/12 FG205",
+        "Cross_Street": "FOREST CL/CADAGA CL",
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.001176,
+          -20.803491
+        ]
+      },
+      "properties": {
+        "OBJECTID": 60933,
+        "UniqueID": "QF1-26-175773",
+        "WarningTitle": "Information - CLONCURRY",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "CLONCURRY",
+        "CurrentStatus": "Patrolled",
+        "Location": "BARKLY HWY",
+        "Jurisdiction": "1 Northern Region",
+        "Latitude": -20.803491,
+        "Longitude": 140.001176,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "CLONCURRY",
+        "ItemDateTimeUTM": "20261221183640",
+        "ItemDateTimeLocal_ISO": "2026-12-22T04:36:40+10:00",
+        "PublishDateLocal_ISO": "2026-12-24T11:40:57+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-23T04:36:40+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13699828",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "***LU - FIRE IN HILLS",
+        "Location_Name": "***LU - MT COLIN - TURN OFF",
+        "Cross_Street": "FOUNTAIN SPRINGS RD/CLEM WALTON PARK RD",
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    }
+  ]
+}
