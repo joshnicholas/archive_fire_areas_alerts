@@ -1,0 +1,153 @@
+{
+  "type": "FeatureCollection",
+  "name": "QFDWarnings",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:3857"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16738400.610357868,
+          -2705214.010302371
+        ]
+      },
+      "properties": {
+        "OBJECTID": 58637,
+        "UniqueID": "QF2-26-170238",
+        "WarningTitle": "Information - BAREE",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "BAREE",
+        "CurrentStatus": "Patrolled",
+        "Location": "Unknown",
+        "Jurisdiction": "2 Central Region",
+        "Latitude": -23.603889,
+        "Longitude": 150.363611,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "BAREE",
+        "ItemDateTimeUTM": "20261210181059",
+        "ItemDateTimeLocal_ISO": "2026-12-11T04:10:59+10:00",
+        "PublishDateLocal_ISO": "2026-12-25T09:40:58+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-12T04:10:59+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13694169",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "BUSHFIRE - FG 201",
+        "Location_Name": "SR 22/12 IC 12 KYONET ST \"PINNACLE CTRL\"",
+        "Cross_Street": null,
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16338594.655422993,
+          -2182513.9317240138
+        ]
+      },
+      "properties": {
+        "OBJECTID": 59998,
+        "UniqueID": "QF1-26-174389",
+        "WarningTitle": "Information - TOWN COMMON",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "TOWN COMMON",
+        "CurrentStatus": "Patrolled",
+        "Location": "Freshwater Lagoon Rd",
+        "Jurisdiction": "1 Northern Region",
+        "Latitude": -19.234075,
+        "Longitude": 146.772093,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "TOWN COMMON",
+        "ItemDateTimeUTM": "20261218111831",
+        "ItemDateTimeLocal_ISO": "2026-12-18T21:18:31+10:00",
+        "PublishDateLocal_ISO": "2026-12-25T09:40:58+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-19T21:18:31+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13698405",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "SR22/12 BUSH FIRE",
+        "Location_Name": "NEAR GOLF COURSE",
+        "Cross_Street": "FOREST WALK/EMMERSON ST",
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15528817.828890434,
+          -2365565.5309642623
+        ]
+      },
+      "properties": {
+        "OBJECTID": 61678,
+        "UniqueID": "QF1-26-176867",
+        "WarningTitle": "Information - MOUNT ISA",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "MOUNT ISA",
+        "CurrentStatus": "Patrolled",
+        "Location": "DUCHESS RD",
+        "Jurisdiction": "1 Northern Region",
+        "Latitude": -20.779163,
+        "Longitude": 139.497744,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "MOUNT ISA",
+        "ItemDateTimeUTM": "20261224113307.767",
+        "ItemDateTimeLocal_ISO": "2026-12-24T21:33:07+10:00",
+        "PublishDateLocal_ISO": "2026-12-25T09:40:58+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-25T21:33:07.767+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13700939",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "*LU* GRASSFIRE",
+        "Location_Name": "WHERE THE ROAD TURNS TO GRAVEL",
+        "Cross_Street": "DAJARRA MOUNT ISA RD/MOUNT ISA DUCHESS RD",
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    }
+  ]
+}
