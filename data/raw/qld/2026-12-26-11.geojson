@@ -1,0 +1,247 @@
+{
+  "type": "FeatureCollection",
+  "name": "QFDWarnings",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:3857"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16738400.610357868,
+          -2705214.010302371
+        ]
+      },
+      "properties": {
+        "OBJECTID": 58637,
+        "UniqueID": "QF2-26-170238",
+        "WarningTitle": "Information - BAREE",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "BAREE",
+        "CurrentStatus": "Patrolled",
+        "Location": "Unknown",
+        "Jurisdiction": "2 Central Region",
+        "Latitude": -23.603889,
+        "Longitude": 150.363611,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "BAREE",
+        "ItemDateTimeUTM": "20261210181059",
+        "ItemDateTimeLocal_ISO": "2026-12-11T04:10:59+10:00",
+        "PublishDateLocal_ISO": "2026-12-26T11:40:56+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-12T04:10:59+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13694169",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "BUSHFIRE - FG 201",
+        "Location_Name": "SR 22/12 IC 12 KYONET ST \"PINNACLE CTRL\"",
+        "Cross_Street": null,
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16338594.655422993,
+          -2182513.9317240138
+        ]
+      },
+      "properties": {
+        "OBJECTID": 59998,
+        "UniqueID": "QF1-26-174389",
+        "WarningTitle": "Information - TOWN COMMON",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "TOWN COMMON",
+        "CurrentStatus": "Going",
+        "Location": "Freshwater Lagoon Rd",
+        "Jurisdiction": "1 Northern Region",
+        "Latitude": -19.234075,
+        "Longitude": 146.772093,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "TOWN COMMON",
+        "ItemDateTimeUTM": "20261218111831",
+        "ItemDateTimeLocal_ISO": "2026-12-18T21:18:31+10:00",
+        "PublishDateLocal_ISO": "2026-12-26T11:40:56+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-19T21:18:31+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13698405",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "*LU* SR23/12 BUSH FIRE",
+        "Location_Name": "NEAR GOLF COURSE",
+        "Cross_Street": "FOREST WALK/EMMERSON ST",
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16768934.322168065,
+          -2780983.1935729384
+        ]
+      },
+      "properties": {
+        "OBJECTID": 61794,
+        "UniqueID": "QF2-26-177101",
+        "WarningTitle": "Information - DUMGREE",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "DUMGREE",
+        "CurrentStatus": "Going",
+        "Location": "DAWSON HWY",
+        "Jurisdiction": "2 Central Region",
+        "Latitude": -24.226096,
+        "Longitude": 150.6379,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 2,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "DUMGREE",
+        "ItemDateTimeUTM": "20261224212236",
+        "ItemDateTimeLocal_ISO": "2026-12-25T07:22:36+10:00",
+        "PublishDateLocal_ISO": "2026-12-26T11:40:56+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-26T07:22:36+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13701179",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "100 ACRE FIRE - BESIDE COLLARDS CREEK NO.3",
+        "Location_Name": "*DUMGREE CTRL - FG CB15 & VHF15",
+        "Cross_Street": "MINE RD/COAL RD",
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16703196.377991952,
+          -2681297.2822677526
+        ]
+      },
+      "properties": {
+        "OBJECTID": 61924,
+        "UniqueID": "QF2-26-177296",
+        "WarningTitle": "Information - MORINISH SOUTH",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "MORINISH SOUTH",
+        "CurrentStatus": "Going",
+        "Location": "Rosewood Rd",
+        "Jurisdiction": "2 Central Region",
+        "Latitude": -23.406869,
+        "Longitude": 150.047366,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "MORINISH SOUTH",
+        "ItemDateTimeUTM": "20261225121458",
+        "ItemDateTimeLocal_ISO": "2026-12-25T22:14:58+10:00",
+        "PublishDateLocal_ISO": "2026-12-26T11:40:56+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-26T22:14:58+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13701375",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "GRASS FIRE FROM LIGHTNING",
+        "Location_Name": "SR 26/12",
+        "Cross_Street": "ROSEWOOD WYCARBAH RD/UNNAMED MORINISH SOUTH RD",
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15611741.387374707,
+          -2213157.7757530096
+        ]
+      },
+      "properties": {
+        "OBJECTID": 61944,
+        "UniqueID": "QF1-26-177323",
+        "WarningTitle": "Information - FOUR WAYS",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "FOUR WAYS",
+        "CurrentStatus": "Going",
+        "Location": "Burke Developmental Rd & Boomarra Rd",
+        "Jurisdiction": "1 Northern Region",
+        "Latitude": -19.493781,
+        "Longitude": 140.242659,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "FOUR WAYS",
+        "ItemDateTimeUTM": "20261225134414",
+        "ItemDateTimeLocal_ISO": "2026-12-25T23:44:14+10:00",
+        "PublishDateLocal_ISO": "2026-12-26T11:40:56+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-26T23:44:14+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13701401",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "*LU* 26/12 FIRE ON SIDE OF ROAD",
+        "Location_Name": "BOOMARRA STN 140KM NORTH CLON",
+        "Cross_Street": null,
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    }
+  ]
+}
