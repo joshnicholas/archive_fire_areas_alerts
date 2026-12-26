@@ -1,0 +1,829 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 133139,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              147.93758299957196,
+              -43.165300000216405
+            ],
+            [
+              147.92951599986154,
+              -43.167430000073864
+            ],
+            [
+              147.92668899986577,
+              -43.18637399968395
+            ],
+            [
+              147.95475200013405,
+              -43.188001999872824
+            ],
+            [
+              147.96745299966184,
+              -43.17259499991109
+            ],
+            [
+              147.93758299957196,
+              -43.165300000216405
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 133139,
+        "NAME": "Bushfire Advice - Calculation Hill and Retakunna Hut, Tasman National Park  - Stay informed Bushfire",
+        "ISSUED": 1798299765000,
+        "UPDATED": 1798315861000,
+        "PUBLISHED": 1798300058000,
+        "TITLE": "Bushfire Advice - Calculation Hill and Retakunna Hut, Tasman National Park  - Stay informed",
+        "INCIDENT_NUMBER": null,
+        "TYPE": "Bushfire",
+        "STATUS": null,
+        "ADDRESS": null,
+        "FEED_TYPE": "warning",
+        "URL": "https://alert.tas.gov.au/?list=warnings&id=ad531428-5f23-4c53-866e-181417a4033f",
+        "INCIDENT_LEVEL": "advice",
+        "AGENCY": null,
+        "INCIDENT_AREA": "Calculation Hill and Retakunna Hut, Tasman National Park and surrounding area",
+        "REPLICATED_DATE": 1798328703000
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 133138,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              147.91041099960643,
+              -39.900787000238765
+            ],
+            [
+              147.91015600023664,
+              -39.90084399966814
+            ],
+            [
+              147.94052099989585,
+              -39.936065999672074
+            ],
+            [
+              147.94704400044878,
+              -39.95527999973145
+            ],
+            [
+              147.94034599999364,
+              -39.98919799972084
+            ],
+            [
+              147.9480689997475,
+              -39.991235999822585
+            ],
+            [
+              147.9563079998855,
+              -39.990052999738545
+            ],
+            [
+              147.97518800000964,
+              -39.97604800026709
+            ],
+            [
+              147.97647500014753,
+              -39.97216800003216
+            ],
+            [
+              147.98196799958222,
+              -39.970325999938524
+            ],
+            [
+              147.99149300003313,
+              -39.95973699988243
+            ],
+            [
+              148.0513679999321,
+              -39.92936799990072
+            ],
+            [
+              148.0421150003661,
+              -39.92024399978999
+            ],
+            [
+              148.01448100044317,
+              -39.90984499975175
+            ],
+            [
+              147.99388499983573,
+              -39.89944399974594
+            ],
+            [
+              147.97929600029553,
+              -39.89035800001776
+            ],
+            [
+              147.96504999998865,
+              -39.888514999878524
+            ],
+            [
+              147.91041099960643,
+              -39.900787000238765
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 133138,
+        "NAME": "Bushfire Watch and Act - Five Mile Jim Road, Markana Park, and surrounds - Monitor conditions as they are changing Bushfire",
+        "ISSUED": 1798131367000,
+        "UPDATED": 1798323298000,
+        "PUBLISHED": 1798131800000,
+        "TITLE": "Bushfire Watch and Act - Five Mile Jim Road, Markana Park, and surrounds - Monitor conditions as they are changing",
+        "INCIDENT_NUMBER": null,
+        "TYPE": "Bushfire",
+        "STATUS": null,
+        "ADDRESS": null,
+        "FEED_TYPE": "warning",
+        "URL": "https://alert.tas.gov.au/?list=warnings&id=11bca678-4ea4-4987-8c27-9ee583fdc382",
+        "INCIDENT_LEVEL": "watch_and_act",
+        "AGENCY": null,
+        "INCIDENT_AREA": "Five Mile Jim Road, Markana Park, and surrounds",
+        "REPLICATED_DATE": 1798328703000
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 133132,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              147.97929600029553,
+              -39.89035800001776
+            ],
+            [
+              147.99388499983573,
+              -39.89944399974594
+            ],
+            [
+              148.01448100044317,
+              -39.90984499975175
+            ],
+            [
+              148.0421150003661,
+              -39.92024399978999
+            ],
+            [
+              148.0513679999321,
+              -39.92936799990072
+            ],
+            [
+              148.1349199999792,
+              -39.9102120002588
+            ],
+            [
+              148.09555999959852,
+              -39.86644199980735
+            ],
+            [
+              148.0620940003072,
+              -39.83583299998341
+            ],
+            [
+              147.99064100008843,
+              -39.86675000002447
+            ],
+            [
+              147.97929600029553,
+              -39.89035800001776
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 133132,
+        "NAME": "Bushfire Advice - Wingaroo, Foochow, and surrounds - Stay informed Bushfire",
+        "ISSUED": 1798040256000,
+        "UPDATED": 1798315861000,
+        "PUBLISHED": 1798040393000,
+        "TITLE": "Bushfire Advice - Wingaroo, Foochow, and surrounds - Stay informed",
+        "INCIDENT_NUMBER": null,
+        "TYPE": "Bushfire",
+        "STATUS": null,
+        "ADDRESS": null,
+        "FEED_TYPE": "warning",
+        "URL": "https://alert.tas.gov.au/?list=warnings&id=d2c693ab-75c3-4205-8491-b59fa155defa",
+        "INCIDENT_LEVEL": "advice",
+        "AGENCY": null,
+        "INCIDENT_AREA": "Wingaroo, Foochow, and surrounds",
+        "REPLICATED_DATE": 1798328703000
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 133133,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              147.874890999723,
+              -39.908762999890314
+            ],
+            [
+              147.8877570000056,
+              -39.92326999989551
+            ],
+            [
+              147.8996059995887,
+              -39.94299700003855
+            ],
+            [
+              147.9051419995794,
+              -39.96285200008925
+            ],
+            [
+              147.90069799973293,
+              -39.98702899983737
+            ],
+            [
+              147.92764499956752,
+              -39.98755400001206
+            ],
+            [
+              147.93330899960475,
+              -39.988211999984664
+            ],
+            [
+              147.93639800043968,
+              -39.98919799972084
+            ],
+            [
+              147.94034599999364,
+              -39.98919799972084
+            ],
+            [
+              147.94704400044878,
+              -39.95527999973145
+            ],
+            [
+              147.94052099989585,
+              -39.936065999672074
+            ],
+            [
+              147.91015600023664,
+              -39.90084399966814
+            ],
+            [
+              147.874890999723,
+              -39.908762999890314
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 133133,
+        "NAME": "Bushfire Watch and Act - Five Mile Jim Road, Lughrata and surrounds  - Monitor conditions as they are changing Bushfire",
+        "ISSUED": 1798038968000,
+        "UPDATED": 1798323298000,
+        "PUBLISHED": 1798039172000,
+        "TITLE": "Bushfire Watch and Act - Five Mile Jim Road, Lughrata and surrounds  - Monitor conditions as they are changing",
+        "INCIDENT_NUMBER": null,
+        "TYPE": "Bushfire",
+        "STATUS": null,
+        "ADDRESS": null,
+        "FEED_TYPE": "warning",
+        "URL": "https://alert.tas.gov.au/?list=warnings&id=6a190a72-5669-4925-abe4-59d372b2a094",
+        "INCIDENT_LEVEL": "watch_and_act",
+        "AGENCY": null,
+        "INCIDENT_AREA": "Five Mile Jim Road, Lughrata and surrounds ",
+        "REPLICATED_DATE": 1798328703000
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 133134,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              147.14022400010592,
+              -41.33572199994433
+            ],
+            [
+              147.14055999966655,
+              -41.35315599984093
+            ],
+            [
+              147.1021130002283,
+              -41.39055399996659
+            ],
+            [
+              147.1175610002842,
+              -41.401114999889366
+            ],
+            [
+              147.12957600044697,
+              -41.412448000003465
+            ],
+            [
+              147.15627999970906,
+              -41.4150870001557
+            ],
+            [
+              147.18415399983147,
+              -41.444870999820836
+            ],
+            [
+              147.20649399961303,
+              -41.435593000163855
+            ],
+            [
+              147.21248400006345,
+              -41.44422600032269
+            ],
+            [
+              147.22587099985464,
+              -41.448603000268555
+            ],
+            [
+              147.23599800000497,
+              -41.44461200002329
+            ],
+            [
+              147.24835499957618,
+              -41.44911800029064
+            ],
+            [
+              147.2895479997177,
+              -41.41280400003742
+            ],
+            [
+              147.20561699955397,
+              -41.333529000321015
+            ],
+            [
+              147.17987200036663,
+              -41.33159499988458
+            ],
+            [
+              147.14022400010592,
+              -41.33572199994433
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 133134,
+        "NAME": "Bushfire Advice - Underwood, Rocherlea, Mowbray, Mayfield, Rocherlea Ravenswood, Waverley & Drivers Run - Stay informed Bushfire",
+        "ISSUED": 1798196008000,
+        "UPDATED": 1798315861000,
+        "PUBLISHED": 1798197956000,
+        "TITLE": "Bushfire Advice - Underwood, Rocherlea, Mowbray, Mayfield, Rocherlea Ravenswood, Waverley & Drivers Run - Stay informed",
+        "INCIDENT_NUMBER": null,
+        "TYPE": "Bushfire",
+        "STATUS": null,
+        "ADDRESS": null,
+        "FEED_TYPE": "warning",
+        "URL": "https://alert.tas.gov.au/?list=warnings&id=36c4722d-e7bc-4904-8630-6edd6192fb72",
+        "INCIDENT_LEVEL": "advice",
+        "AGENCY": null,
+        "INCIDENT_AREA": "Underwood, Rocherlea, Mowbray, Mayfield, Rocherlea Ravenswood, Waverley, Drivers Run & surrounding areas",
+        "REPLICATED_DATE": 1798328703000
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 133135,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              147.874890999723,
+              -39.908762999890314
+            ],
+            [
+              147.96504999998865,
+              -39.888514999878524
+            ],
+            [
+              147.97929600029553,
+              -39.89035800001776
+            ],
+            [
+              147.99064100008843,
+              -39.86675000002447
+            ],
+            [
+              148.0620940003072,
+              -39.83583299998341
+            ],
+            [
+              148.04950699968387,
+              -39.82431699977198
+            ],
+            [
+              148.00950100012113,
+              -39.78158399972192
+            ],
+            [
+              147.9865019998404,
+              -39.763373000182206
+            ],
+            [
+              147.96195799967904,
+              -39.73023700033609
+            ],
+            [
+              147.9631589996032,
+              -39.7277280002679
+            ],
+            [
+              147.94350799972517,
+              -39.71971300028794
+            ],
+            [
+              147.92462799960103,
+              -39.74084000029756
+            ],
+            [
+              147.9101389996199,
+              -39.74701599991092
+            ],
+            [
+              147.8961359998856,
+              -39.75298499965606
+            ],
+            [
+              147.88034499969797,
+              -39.76222499977791
+            ],
+            [
+              147.8655849995552,
+              -39.74796900017282
+            ],
+            [
+              147.8604360000771,
+              -39.75140100005434
+            ],
+            [
+              147.84945100013428,
+              -39.75140100005434
+            ],
+            [
+              147.84876400004603,
+              -39.75509700001658
+            ],
+            [
+              147.85288400002744,
+              -39.7635450002038
+            ],
+            [
+              147.8673010000385,
+              -39.774893999767855
+            ],
+            [
+              147.86524099959865,
+              -39.7809640002898
+            ],
+            [
+              147.8707339999317,
+              -39.785714000299755
+            ],
+            [
+              147.8401829996013,
+              -39.80972300022665
+            ],
+            [
+              147.85013700039758,
+              -39.82264700017081
+            ],
+            [
+              147.8408689998647,
+              -39.83530600028582
+            ],
+            [
+              147.82919799965848,
+              -39.83398699989362
+            ],
+            [
+              147.82439200031203,
+              -39.836359999776086
+            ],
+            [
+              147.81134799975425,
+              -39.83345999982826
+            ],
+            [
+              147.80207900029473,
+              -39.835569000187476
+            ],
+            [
+              147.80242300025125,
+              -39.84295200030142
+            ],
+            [
+              147.7890349997369,
+              -39.85217999971681
+            ],
+            [
+              147.7804530003656,
+              -39.849015999745035
+            ],
+            [
+              147.77290100031595,
+              -39.85586999982224
+            ],
+            [
+              147.77049799974444,
+              -39.86509600003235
+            ],
+            [
+              147.74955899990357,
+              -39.87405699968169
+            ],
+            [
+              147.74942500000927,
+              -39.87662000020384
+            ],
+            [
+              147.75354400016585,
+              -39.87859600009242
+            ],
+            [
+              147.7568049996315,
+              -39.889399999693346
+            ],
+            [
+              147.77122199964256,
+              -39.892825000080876
+            ],
+            [
+              147.77705800010727,
+              -39.89664500025694
+            ],
+            [
+              147.78838600018184,
+              -39.90020199976359
+            ],
+            [
+              147.80400499994192,
+              -39.91640100009661
+            ],
+            [
+              147.80949699955173,
+              -39.91640100009661
+            ],
+            [
+              147.8357580000214,
+              -39.90178199975376
+            ],
+            [
+              147.84073499997035,
+              -39.90257299979755
+            ],
+            [
+              147.84382499973185,
+              -39.899279999722594
+            ],
+            [
+              147.8611599999753,
+              -39.8974350003267
+            ],
+            [
+              147.86751000027587,
+              -39.90547000031224
+            ],
+            [
+              147.874890999723,
+              -39.908762999890314
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 133135,
+        "NAME": "Bushfire Advice - North Flinders Island - Monitor conditions Bushfire",
+        "ISSUED": 1797950480000,
+        "UPDATED": 1798315861000,
+        "PUBLISHED": 1797950658000,
+        "TITLE": "Bushfire Advice - North Flinders Island - Monitor conditions",
+        "INCIDENT_NUMBER": null,
+        "TYPE": "Bushfire",
+        "STATUS": null,
+        "ADDRESS": null,
+        "FEED_TYPE": "warning",
+        "URL": "https://alert.tas.gov.au/?list=warnings&id=4b189aa7-856d-49c5-9ac9-0b4bf8b0c1d1",
+        "INCIDENT_LEVEL": "advice",
+        "AGENCY": null,
+        "INCIDENT_AREA": "North Flinders Island",
+        "REPLICATED_DATE": 1798328703000
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 133136,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              147.76483100023242,
+              -39.891306999907094
+            ],
+            [
+              147.77122199964256,
+              -39.892825000080876
+            ],
+            [
+              147.77705800010727,
+              -39.89664500025694
+            ],
+            [
+              147.78838600018184,
+              -39.90020199976359
+            ],
+            [
+              147.80400499994192,
+              -39.91640100009661
+            ],
+            [
+              147.80949699955173,
+              -39.91640100009661
+            ],
+            [
+              147.8309309998602,
+              -39.90446899982176
+            ],
+            [
+              147.8304000003059,
+              -39.90117699984836
+            ],
+            [
+              147.80267699979618,
+              -39.896106999952046
+            ],
+            [
+              147.79855699981476,
+              -39.89057499999773
+            ],
+            [
+              147.77392399996486,
+              -39.88583300030088
+            ],
+            [
+              147.76483100023242,
+              -39.891306999907094
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 133136,
+        "NAME": "Bushfire Watch and Act - West End, Pine Scrub and Leeka - Monitor conditions as they are changing Bushfire",
+        "ISSUED": 1797953264000,
+        "UPDATED": 1798323298000,
+        "PUBLISHED": 1797954053000,
+        "TITLE": "Bushfire Watch and Act - West End, Pine Scrub and Leeka - Monitor conditions as they are changing",
+        "INCIDENT_NUMBER": null,
+        "TYPE": "Bushfire",
+        "STATUS": null,
+        "ADDRESS": null,
+        "FEED_TYPE": "warning",
+        "URL": "https://alert.tas.gov.au/?list=warnings&id=26a7812b-7471-41cb-8793-6deed615f4f9",
+        "INCIDENT_LEVEL": "watch_and_act",
+        "AGENCY": null,
+        "INCIDENT_AREA": "West End, Pine Scrub and Leeka and surrounds",
+        "REPLICATED_DATE": 1798328703000
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 133137,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              147.90069799973293,
+              -39.98702899983737
+            ],
+            [
+              147.89825800024974,
+              -39.99155000000229
+            ],
+            [
+              147.88916100031932,
+              -39.998255999914484
+            ],
+            [
+              147.88109399971054,
+              -40.001937000296714
+            ],
+            [
+              147.8793780001256,
+              -40.00837900023552
+            ],
+            [
+              147.87096800028343,
+              -40.00772200029114
+            ],
+            [
+              147.86118400026476,
+              -40.01087699989861
+            ],
+            [
+              147.8551770000958,
+              -40.0191579998005
+            ],
+            [
+              147.8577520001965,
+              -40.0254660000333
+            ],
+            [
+              147.87371400008834,
+              -40.02349500002237
+            ],
+            [
+              147.89173600041997,
+              -40.03611099982715
+            ],
+            [
+              147.90117599958378,
+              -40.03939600027661
+            ],
+            [
+              147.9083839996769,
+              -40.03413999994459
+            ],
+            [
+              147.91833900029806,
+              -40.03282499992761
+            ],
+            [
+              147.93447299971902,
+              -40.02612299976481
+            ],
+            [
+              147.9563079998855,
+              -39.990052999738545
+            ],
+            [
+              147.9480689997475,
+              -39.991235999822585
+            ],
+            [
+              147.94257700013773,
+              -39.99064499994184
+            ],
+            [
+              147.94034599999364,
+              -39.98919799972084
+            ],
+            [
+              147.93639800043968,
+              -39.98919799972084
+            ],
+            [
+              147.93330899960475,
+              -39.988211999984664
+            ],
+            [
+              147.92764499956752,
+              -39.98755400001206
+            ],
+            [
+              147.90069799973293,
+              -39.98702899983737
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 133137,
+        "NAME": "Bushfire Advice - Emita, Wybalenna, Sawyers Bay and surrounds - Stay informed Bushfire",
+        "ISSUED": 1798039802000,
+        "UPDATED": 1798315861000,
+        "PUBLISHED": 1798040507000,
+        "TITLE": "Bushfire Advice - Emita, Wybalenna, Sawyers Bay and surrounds - Stay informed",
+        "INCIDENT_NUMBER": null,
+        "TYPE": "Bushfire",
+        "STATUS": null,
+        "ADDRESS": null,
+        "FEED_TYPE": "warning",
+        "URL": "https://alert.tas.gov.au/?list=warnings&id=07def548-c776-4689-b9f2-78d7cb464296",
+        "INCIDENT_LEVEL": "advice",
+        "AGENCY": null,
+        "INCIDENT_AREA": "Emita, Wybalenna, Sawyers Bay and surrounds",
+        "REPLICATED_DATE": 1798328703000
+      }
+    }
+  ]
+}
