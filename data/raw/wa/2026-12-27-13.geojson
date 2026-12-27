@@ -1,0 +1,4559 @@
+{
+  "incidents": [
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.76061,
+                -33.17894
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-fire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "WELLESLEY"
+      ],
+      "start-date-time": "2026-12-27T11:39:47.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_other",
+      "lga": [
+        "SHIRE OF HARVEY"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T11:43:16.000+08:00",
+      "published-date-time": "2026-12-27T11:43:54.601+08:00",
+      "dfes-regions": [
+        "SOUTH WEST"
+      ],
+      "incident-type": "Other Incident",
+      "incident-icon": "ew-other-fire",
+      "incident-status": "Responding",
+      "cad-id": "837089",
+      "nearest-cross-street": {
+        "latitude": -33.17894,
+        "value": "WELLESLEY RD N",
+        "longitude": 115.76061
+      },
+      "name": "Fire",
+      "location": {
+        "latitude": -33.17894,
+        "value": "TREASURE RD",
+        "longitude": 115.76061
+      },
+      "id": "6b3088b4043e4aa6dc501637",
+      "event": "6b3088b3043e4aa6dc50162f",
+      "updatedAt": "2026-12-27T03:43:55.138Z",
+      "issued-date-time": "2026-12-27T11:43:16.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.53121,
+                -34.80991
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-road-crash",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "NORTH WALPOLE"
+      ],
+      "start-date-time": "2026-12-27T11:24:50.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_other",
+      "lga": [
+        "SHIRE OF MANJIMUP"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T11:30:12.000+08:00",
+      "published-date-time": "2026-12-27T11:31:39.622+08:00",
+      "dfes-regions": [
+        "LOWER SOUTH WEST"
+      ],
+      "incident-type": "Other Incident",
+      "incident-icon": "ew-other-road-crash",
+      "incident-status": "Responding",
+      "cad-id": "837088",
+      "nearest-cross-street": {
+        "latitude": -34.80991,
+        "value": "BEARDMORE RD",
+        "longitude": 116.53121
+      },
+      "name": "Road Crash",
+      "location": {
+        "latitude": -34.80991,
+        "value": "SOUTH WESTERN HWY",
+        "longitude": 116.53121
+      },
+      "id": "6b30866b043e4aa6dc5015f6",
+      "event": "6b30866a043e4aa6dc5015ee",
+      "updatedAt": "2026-12-27T03:31:40.113Z",
+      "issued-date-time": "2026-12-27T11:30:12.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                114.70314604,
+                -28.74167132
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-fire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "MOONYOONOOKA"
+      ],
+      "start-date-time": "2026-12-11T14:50:15.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_other",
+      "lga": [
+        "CITY OF GREATER GERALDTON"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T11:00:44.000+08:00",
+      "published-date-time": "2026-12-27T11:01:36.931+08:00",
+      "dfes-regions": [
+        "MIDWEST GASCOYNE"
+      ],
+      "incident-type": "Other Incident",
+      "incident-icon": "ew-other-fire",
+      "incident-status": "Monitoring",
+      "cad-id": "835084",
+      "name": "Fire",
+      "location": {
+        "latitude": -28.74167132,
+        "value": "NARRA TARRA-MOONYOONOOKA RD",
+        "longitude": 114.70314604
+      },
+      "id": "6b1b9e01963386f6848f80ac",
+      "event": "6b1b9e00963386f6848f80a4",
+      "updatedAt": "2026-12-27T03:01:37.289Z",
+      "issued-date-time": "2026-12-27T11:00:44.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.19178888,
+                -33.83009836
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "TREETON"
+      ],
+      "start-date-time": "2026-12-26T15:19:38.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF AUGUSTA MARGARET RIVER"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T11:00:09.000+08:00",
+      "published-date-time": "2026-12-27T11:01:14.291+08:00",
+      "dfes-regions": [
+        "LOWER SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "On scene",
+      "cad-id": "837012",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.83009836,
+        "value": "CLAYTON RD",
+        "longitude": 115.19178888
+      },
+      "id": "6b2f6b073c806ba0f1061f0c",
+      "event": "6b2f6b063c806ba0f1061f04",
+      "updatedAt": "2026-12-27T03:01:14.677Z",
+      "issued-date-time": "2026-12-27T11:00:09.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.31993,
+                -31.8744
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "THE LAKES"
+      ],
+      "start-date-time": "2026-12-25T12:03:58.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF MUNDARING"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T11:00:04.000+08:00",
+      "published-date-time": "2026-12-27T11:00:50.690+08:00",
+      "dfes-regions": [
+        "METRO NORTH EAST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836875",
+      "nearest-cross-street": {
+        "latitude": -31.8744,
+        "value": "GREAT SOUTHERN HWY",
+        "longitude": 116.31993
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -31.8744,
+        "value": "GREAT EASTERN HWY",
+        "longitude": 116.31993
+      },
+      "id": "6b2dec62200e32fffe71eeed",
+      "event": "6b2dec61200e32fffe71eee5",
+      "updatedAt": "2026-12-27T03:00:51.129Z",
+      "issued-date-time": "2026-12-27T11:00:04.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                127.823,
+                -18.06
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "ORD RIVER"
+      ],
+      "start-date-time": "2026-12-27T10:44:01.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF HALLS CREEK"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T10:46:55.000+08:00",
+      "published-date-time": "2026-12-27T10:47:37.190+08:00",
+      "dfes-regions": [
+        "KIMBERLEY"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "837087",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -18.06,
+        "value": "ORD RIVER",
+        "longitude": 127.823
+      },
+      "id": "6b307c46fb7ad0d459b8837a",
+      "event": "6b307c45fb7ad0d459b88372",
+      "updatedAt": "2026-12-27T02:47:37.608Z",
+      "issued-date-time": "2026-12-27T10:46:55.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                118.47413972,
+                -33.96414966
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-hazardous-materials",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "ONGERUP"
+      ],
+      "start-date-time": "2026-12-27T10:32:48.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_hazardous-materials",
+      "lga": [
+        "SHIRE OF GNOWANGERUP"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T10:36:57.000+08:00",
+      "published-date-time": "2026-12-27T10:37:33.032+08:00",
+      "dfes-regions": [
+        "GREAT SOUTHERN"
+      ],
+      "incident-type": "Hazardous Materials",
+      "incident-status": "On scene",
+      "cad-id": "837085",
+      "nearest-cross-street": {
+        "latitude": -33.96414966,
+        "value": "JAEKEL ST",
+        "longitude": 118.47413972
+      },
+      "name": "Hazardous Materials",
+      "location": {
+        "latitude": -33.96414966,
+        "value": "GNOWANGERUP-JERRAMUNGUP RD",
+        "longitude": 118.47413972
+      },
+      "id": "6b3078f8fb7ad0d459b882de",
+      "event": "6b3078f7fb7ad0d459b882d6",
+      "updatedAt": "2026-12-27T02:37:33.500Z",
+      "issued-date-time": "2026-12-27T10:36:57.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.94473977,
+                -31.93403665
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-structure-fire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "REDCLIFFE"
+      ],
+      "start-date-time": "2026-12-27T10:10:32.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_structure-fire",
+      "lga": [
+        "CITY OF BELMONT"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T10:36:16.000+08:00",
+      "published-date-time": "2026-12-27T10:36:56.889+08:00",
+      "dfes-regions": [
+        "METRO NORTH EAST"
+      ],
+      "incident-type": "Structure Fire",
+      "incident-status": "On scene",
+      "cad-id": "837082",
+      "name": "Structure Fire",
+      "location": {
+        "latitude": -31.93403665,
+        "value": "KANOWNA AV",
+        "longitude": 115.94473977
+      },
+      "id": "6b307411fb7ad0d459b881fa",
+      "event": "6b307411fb7ad0d459b881f2",
+      "updatedAt": "2026-12-27T02:36:57.342Z",
+      "issued-date-time": "2026-12-27T10:36:16.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.17063372,
+                -34.66233433
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "BOORARA BROOK"
+      ],
+      "start-date-time": "2026-12-25T15:22:59.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF MANJIMUP"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T10:30:29.000+08:00",
+      "published-date-time": "2026-12-27T10:32:00.961+08:00",
+      "dfes-regions": [
+        "LOWER SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "On scene",
+      "cad-id": "836900",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -34.66233433,
+        "value": "BOORARA RD",
+        "longitude": 116.17063372
+      },
+      "id": "6b2e1a8c740874e2935afb7c",
+      "event": "6b2e1a8b740874e2935afb74",
+      "updatedAt": "2026-12-27T02:32:01.489Z",
+      "issued-date-time": "2026-12-27T10:30:29.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                117.27632,
+                -32.89015
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "BOUNDAIN"
+      ],
+      "start-date-time": "2026-12-25T15:24:51.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF NARROGIN"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T10:02:02.000+08:00",
+      "published-date-time": "2026-12-27T10:02:32.263+08:00",
+      "dfes-regions": [
+        "UPPER GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836901",
+      "nearest-cross-street": {
+        "latitude": -32.89015,
+        "value": "MARRAMUCKING RD",
+        "longitude": 117.27632
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -32.89015,
+        "value": "WILLIAMS-KONDININ RD",
+        "longitude": 117.27632
+      },
+      "id": "6b2e1b22740874e2935afbd5",
+      "event": "6b2e1b21740874e2935afbcd",
+      "updatedAt": "2026-12-27T02:02:32.688Z",
+      "issued-date-time": "2026-12-27T10:02:02.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.17665,
+                -33.36074
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "COLLIE"
+      ],
+      "start-date-time": "2026-12-23T09:02:07.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF COLLIE"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T09:56:37.000+08:00",
+      "published-date-time": "2026-12-27T09:57:37.344+08:00",
+      "dfes-regions": [
+        "SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836582",
+      "nearest-cross-street": {
+        "latitude": -33.36074,
+        "value": "BULLFINCH RD",
+        "longitude": 116.17665
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.36074,
+        "value": "GAVAN ST",
+        "longitude": 116.17665
+      },
+      "id": "6b2b1dfe85b09b87ed474762",
+      "event": "6b2b1dfd85b09b87ed47475a",
+      "updatedAt": "2026-12-27T01:57:37.762Z",
+      "issued-date-time": "2026-12-27T09:56:37.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                120.698,
+                -33.046
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "NORTH CASCADE"
+      ],
+      "start-date-time": "2026-12-11T16:08:12.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF ESPERANCE"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T09:54:46.000+08:00",
+      "published-date-time": "2026-12-27T09:55:31.869+08:00",
+      "dfes-regions": [
+        "GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "835095",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.046,
+        "value": "NORTH CASCADE",
+        "longitude": 120.698
+      },
+      "id": "6b1bb0174cffa3620fba955f",
+      "event": "6b1bb0164cffa3620fba9557",
+      "updatedAt": "2026-12-27T01:55:32.307Z",
+      "issued-date-time": "2026-12-27T09:54:46.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                119.46037,
+                -33.75194
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "FITZGERALD"
+      ],
+      "start-date-time": "2026-12-25T11:15:19.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF RAVENSTHORPE"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T09:53:33.000+08:00",
+      "published-date-time": "2026-12-27T09:53:58.054+08:00",
+      "dfes-regions": [
+        "GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "On scene",
+      "cad-id": "836869",
+      "nearest-cross-street": {
+        "latitude": -33.75194,
+        "value": "SOUTH COAST HWY",
+        "longitude": 119.46037
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.75194,
+        "value": "FITZGERALD RD",
+        "longitude": 119.46037
+      },
+      "id": "6b2de0afa2a26846c2ca3bbe",
+      "event": "6b2de0aea2a26846c2ca3bb6",
+      "updatedAt": "2026-12-27T01:53:58.545Z",
+      "issued-date-time": "2026-12-27T09:53:33.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                117.47594,
+                -34.842018
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "MOUNT LINDESAY"
+      ],
+      "start-date-time": "2026-12-18T17:04:28.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF DENMARK"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T09:39:04.000+08:00",
+      "published-date-time": "2026-12-27T09:39:26.221+08:00",
+      "dfes-regions": [
+        "GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "835989",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -34.842018,
+        "value": "MOUNT LINDESAY",
+        "longitude": 117.47594
+      },
+      "id": "6b24f7f030289641ddf6fec6",
+      "event": "6b24f7ef30289641ddf6febe",
+      "updatedAt": "2026-12-27T01:39:26.816Z",
+      "issued-date-time": "2026-12-27T09:39:04.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.01033,
+                -33.46601
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "WELLINGTON FOREST"
+      ],
+      "start-date-time": "2026-12-25T15:57:19.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF DARDANUP"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T08:50:48.000+08:00",
+      "published-date-time": "2026-12-27T08:51:30.888+08:00",
+      "dfes-regions": [
+        "SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Responding",
+      "cad-id": "836906",
+      "nearest-cross-street": {
+        "latitude": -33.46601,
+        "value": "WIGHTS RD",
+        "longitude": 116.01033
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.46601,
+        "value": "MUNGALUP RD",
+        "longitude": 116.01033
+      },
+      "id": "6b2e238f740874e2935aff51",
+      "event": "6b2e238e740874e2935aff49",
+      "updatedAt": "2026-12-27T00:51:31.385Z",
+      "issued-date-time": "2026-12-27T08:50:48.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                127.671,
+                -20.098
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "STURT CREEK"
+      ],
+      "start-date-time": "2026-12-27T08:35:23.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF HALLS CREEK"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T08:38:43.000+08:00",
+      "published-date-time": "2026-12-27T08:39:30.787+08:00",
+      "dfes-regions": [
+        "KIMBERLEY"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "837077",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -20.098,
+        "value": "STURT CREEK",
+        "longitude": 127.671
+      },
+      "id": "6b305e20fb7ad0d459b87f78",
+      "event": "6b305e1ffb7ad0d459b87f68",
+      "updatedAt": "2026-12-27T00:39:31.239Z",
+      "issued-date-time": "2026-12-27T08:38:43.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.830265,
+                -34.611892
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "CALLCUP"
+      ],
+      "start-date-time": "2026-12-27T07:29:05.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF MANJIMUP"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T07:30:48.000+08:00",
+      "published-date-time": "2026-12-27T07:32:05.839+08:00",
+      "dfes-regions": [
+        "LOWER SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "837071",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -34.611892,
+        "value": "WARREN BEACH TRK",
+        "longitude": 115.830265
+      },
+      "id": "6b304e16491c6d18ce8eb00d",
+      "event": "6b304e15491c6d18ce8eb005",
+      "updatedAt": "2026-12-26T23:32:06.306Z",
+      "issued-date-time": "2026-12-27T07:30:48.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.33762,
+                -31.8755
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "THE LAKES"
+      ],
+      "start-date-time": "2026-12-24T16:45:34.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF MUNDARING"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T04:51:38.000+08:00",
+      "published-date-time": "2026-12-27T04:52:40.795+08:00",
+      "dfes-regions": [
+        "METRO NORTH EAST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836773",
+      "nearest-cross-street": {
+        "latitude": -31.8755,
+        "value": "HORTON RD",
+        "longitude": 116.33762
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -31.8755,
+        "value": "GREAT SOUTHERN HWY",
+        "longitude": 116.33762
+      },
+      "id": "6b2cdc2aa75f2272120d2ac4",
+      "event": "6b2cdc29a75f2272120d2abc",
+      "updatedAt": "2026-12-26T20:52:41.224Z",
+      "issued-date-time": "2026-12-27T04:51:38.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                114.75213065,
+                -28.73569379
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "MOONYOONOOKA"
+      ],
+      "start-date-time": "2026-12-23T08:15:40.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF GREATER GERALDTON"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T04:50:53.000+08:00",
+      "published-date-time": "2026-12-27T04:51:43.574+08:00",
+      "dfes-regions": [
+        "MIDWEST GASCOYNE"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836576",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -28.73569379,
+        "value": "LOT 9 GILES RD",
+        "longitude": 114.75213065
+      },
+      "id": "6b2b13711bf19f66d41c8998",
+      "event": "6b2b13711bf19f66d41c8990",
+      "updatedAt": "2026-12-26T20:51:44.085Z",
+      "issued-date-time": "2026-12-27T04:50:53.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.41500024,
+                -33.71545714
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "YOONGARILLUP"
+      ],
+      "start-date-time": "2026-12-22T16:36:02.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF BUSSELTON"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T04:50:27.000+08:00",
+      "published-date-time": "2026-12-27T04:51:16.801+08:00",
+      "dfes-regions": [
+        "LOWER SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836508",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.71545714,
+        "value": "VASSE HWY",
+        "longitude": 115.41500024
+      },
+      "id": "6b2a36ef94c3c75f3e83c93d",
+      "event": "6b2a36ee94c3c75f3e83c935",
+      "updatedAt": "2026-12-26T20:51:19.210Z",
+      "issued-date-time": "2026-12-27T04:50:27.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.19441,
+                -34.21255
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "BALBARRUP"
+      ],
+      "start-date-time": "2026-12-26T23:17:22.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF MANJIMUP"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-27T00:46:28.000+08:00",
+      "published-date-time": "2026-12-27T00:47:17.467+08:00",
+      "dfes-regions": [
+        "LOWER SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "837045",
+      "nearest-cross-street": {
+        "latitude": -34.21255,
+        "value": "BALBARRUP RD",
+        "longitude": 116.19441
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -34.21255,
+        "value": "LIDDELOW RD",
+        "longitude": 116.19441
+      },
+      "id": "6b2fdb386f4c8a55662ac005",
+      "event": "6b2fdb376f4c8a55662abff5",
+      "updatedAt": "2026-12-26T16:47:18.126Z",
+      "issued-date-time": "2026-12-27T00:46:28.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.83442042,
+                -33.89225165
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          },
+          {
+            "geometry": {
+              "coordinates": [
+                [
+                  [
+                    [
+                      115.8346248,
+                      -33.9009265
+                    ],
+                    [
+                      115.8344603,
+                      -33.9013051
+                    ],
+                    [
+                      115.8342759,
+                      -33.9013575
+                    ],
+                    [
+                      115.8338578,
+                      -33.901604
+                    ],
+                    [
+                      115.8340559,
+                      -33.901951
+                    ],
+                    [
+                      115.8339348,
+                      -33.9023527
+                    ],
+                    [
+                      115.8335718,
+                      -33.9029188
+                    ],
+                    [
+                      115.8336488,
+                      -33.9032202
+                    ],
+                    [
+                      115.8335938,
+                      -33.9035945
+                    ],
+                    [
+                      115.8338358,
+                      -33.9040876
+                    ],
+                    [
+                      115.835332,
+                      -33.903905
+                    ],
+                    [
+                      115.835593,
+                      -33.9042893
+                    ],
+                    [
+                      115.835897,
+                      -33.9047194
+                    ],
+                    [
+                      115.8360646,
+                      -33.9049859
+                    ],
+                    [
+                      115.8361919,
+                      -33.9051328
+                    ],
+                    [
+                      115.836217,
+                      -33.9051581
+                    ],
+                    [
+                      115.8362726,
+                      -33.9053867
+                    ],
+                    [
+                      115.8368584,
+                      -33.9058386
+                    ],
+                    [
+                      115.8369521,
+                      -33.9060636
+                    ],
+                    [
+                      115.837218,
+                      -33.906513
+                    ],
+                    [
+                      115.8378778,
+                      -33.9073682
+                    ],
+                    [
+                      115.8384463,
+                      -33.9068815
+                    ],
+                    [
+                      115.8386674,
+                      -33.90678
+                    ],
+                    [
+                      115.8389495,
+                      -33.9068857
+                    ],
+                    [
+                      115.841091,
+                      -33.9061362
+                    ],
+                    [
+                      115.8426614,
+                      -33.9056722
+                    ],
+                    [
+                      115.843982,
+                      -33.9066002
+                    ],
+                    [
+                      115.8455168,
+                      -33.9075996
+                    ],
+                    [
+                      115.845597,
+                      -33.9075595
+                    ],
+                    [
+                      115.8464284,
+                      -33.9090209
+                    ],
+                    [
+                      115.8478015,
+                      -33.9094578
+                    ],
+                    [
+                      115.8484338,
+                      -33.909623
+                    ],
+                    [
+                      115.8487548,
+                      -33.9091154
+                    ],
+                    [
+                      115.8489147,
+                      -33.9085872
+                    ],
+                    [
+                      115.8490734,
+                      -33.9081986
+                    ],
+                    [
+                      115.8494896,
+                      -33.9078433
+                    ],
+                    [
+                      115.8496321,
+                      -33.9074261
+                    ],
+                    [
+                      115.8497892,
+                      -33.9070489
+                    ],
+                    [
+                      115.8499346,
+                      -33.9066209
+                    ],
+                    [
+                      115.850221,
+                      -33.9061624
+                    ],
+                    [
+                      115.8502995,
+                      -33.9061362
+                    ],
+                    [
+                      115.8508349,
+                      -33.9069571
+                    ],
+                    [
+                      115.8520841,
+                      -33.9075282
+                    ],
+                    [
+                      115.852905,
+                      -33.908242
+                    ],
+                    [
+                      115.8541185,
+                      -33.9087774
+                    ],
+                    [
+                      115.8547253,
+                      -33.908242
+                    ],
+                    [
+                      115.8553678,
+                      -33.9075996
+                    ],
+                    [
+                      115.855225,
+                      -33.908599
+                    ],
+                    [
+                      115.8569382,
+                      -33.9085276
+                    ],
+                    [
+                      115.858116,
+                      -33.9086346
+                    ],
+                    [
+                      115.8591868,
+                      -33.908135
+                    ],
+                    [
+                      115.8588656,
+                      -33.9069214
+                    ],
+                    [
+                      115.8596508,
+                      -33.9063147
+                    ],
+                    [
+                      115.8597936,
+                      -33.9056722
+                    ],
+                    [
+                      115.8603646,
+                      -33.9051011
+                    ],
+                    [
+                      115.8610459,
+                      -33.905149
+                    ],
+                    [
+                      115.8610804,
+                      -33.90518
+                    ],
+                    [
+                      115.8613203,
+                      -33.9051682
+                    ],
+                    [
+                      115.8615236,
+                      -33.9051825
+                    ],
+                    [
+                      115.8617791,
+                      -33.9053279
+                    ],
+                    [
+                      115.8620906,
+                      -33.9055618
+                    ],
+                    [
+                      115.8623535,
+                      -33.9058135
+                    ],
+                    [
+                      115.862562,
+                      -33.9058631
+                    ],
+                    [
+                      115.8625775,
+                      -33.9059221
+                    ],
+                    [
+                      115.8627471,
+                      -33.9058857
+                    ],
+                    [
+                      115.8632975,
+                      -33.9058436
+                    ],
+                    [
+                      115.8634143,
+                      -33.9057428
+                    ],
+                    [
+                      115.8635769,
+                      -33.9057079
+                    ],
+                    [
+                      115.8642907,
+                      -33.9051725
+                    ],
+                    [
+                      115.8642599,
+                      -33.9050615
+                    ],
+                    [
+                      115.8643309,
+                      -33.9050014
+                    ],
+                    [
+                      115.8642844,
+                      -33.9046174
+                    ],
+                    [
+                      115.8641353,
+                      -33.9042742
+                    ],
+                    [
+                      115.8640088,
+                      -33.9040435
+                    ],
+                    [
+                      115.8636818,
+                      -33.9039261
+                    ],
+                    [
+                      115.863477,
+                      -33.9037231
+                    ],
+                    [
+                      115.8631068,
+                      -33.9037173
+                    ],
+                    [
+                      115.8627392,
+                      -33.9039949
+                    ],
+                    [
+                      115.862589,
+                      -33.9042307
+                    ],
+                    [
+                      115.86223,
+                      -33.904329
+                    ],
+                    [
+                      115.8621495,
+                      -33.9045376
+                    ],
+                    [
+                      115.861894,
+                      -33.9047175
+                    ],
+                    [
+                      115.8616259,
+                      -33.9047648
+                    ],
+                    [
+                      115.8613726,
+                      -33.9048373
+                    ],
+                    [
+                      115.8610986,
+                      -33.9048095
+                    ],
+                    [
+                      115.8610401,
+                      -33.9048624
+                    ],
+                    [
+                      115.8607929,
+                      -33.9047442
+                    ],
+                    [
+                      115.8605808,
+                      -33.904532
+                    ],
+                    [
+                      115.8607935,
+                      -33.9040995
+                    ],
+                    [
+                      115.8609529,
+                      -33.9038107
+                    ],
+                    [
+                      115.8612225,
+                      -33.9034375
+                    ],
+                    [
+                      115.8615266,
+                      -33.9031039
+                    ],
+                    [
+                      115.861833,
+                      -33.9027545
+                    ],
+                    [
+                      115.8624818,
+                      -33.9020562
+                    ],
+                    [
+                      115.8641123,
+                      -33.9019603
+                    ],
+                    [
+                      115.8658612,
+                      -33.9019246
+                    ],
+                    [
+                      115.8673246,
+                      -33.9007467
+                    ],
+                    [
+                      115.8668249,
+                      -33.8991406
+                    ],
+                    [
+                      115.8662895,
+                      -33.8986766
+                    ],
+                    [
+                      115.8667892,
+                      -33.898284
+                    ],
+                    [
+                      115.8668261,
+                      -33.8980478
+                    ],
+                    [
+                      115.8676417,
+                      -33.8980159
+                    ],
+                    [
+                      115.8685293,
+                      -33.896899
+                    ],
+                    [
+                      115.8687807,
+                      -33.8963159
+                    ],
+                    [
+                      115.8688347,
+                      -33.8958467
+                    ],
+                    [
+                      115.8692848,
+                      -33.8951245
+                    ],
+                    [
+                      115.869593,
+                      -33.894754
+                    ],
+                    [
+                      115.8696461,
+                      -33.8941718
+                    ],
+                    [
+                      115.8694973,
+                      -33.8936336
+                    ],
+                    [
+                      115.8690085,
+                      -33.8931837
+                    ],
+                    [
+                      115.868509,
+                      -33.8927868
+                    ],
+                    [
+                      115.8678016,
+                      -33.8924816
+                    ],
+                    [
+                      115.8671002,
+                      -33.8919523
+                    ],
+                    [
+                      115.8663669,
+                      -33.8918994
+                    ],
+                    [
+                      115.8660016,
+                      -33.8915518
+                    ],
+                    [
+                      115.8658316,
+                      -33.891049
+                    ],
+                    [
+                      115.8660123,
+                      -33.8904315
+                    ],
+                    [
+                      115.8662992,
+                      -33.8899553
+                    ],
+                    [
+                      115.8663948,
+                      -33.8893994
+                    ],
+                    [
+                      115.8664587,
+                      -33.8889492
+                    ],
+                    [
+                      115.8669156,
+                      -33.888623
+                    ],
+                    [
+                      115.8675319,
+                      -33.8882701
+                    ],
+                    [
+                      115.868065,
+                      -33.8874603
+                    ],
+                    [
+                      115.8687467,
+                      -33.8865643
+                    ],
+                    [
+                      115.8688138,
+                      -33.8861125
+                    ],
+                    [
+                      115.8690166,
+                      -33.8856768
+                    ],
+                    [
+                      115.8695315,
+                      -33.8849012
+                    ],
+                    [
+                      115.870251,
+                      -33.8848383
+                    ],
+                    [
+                      115.8712546,
+                      -33.8845396
+                    ],
+                    [
+                      115.8713414,
+                      -33.8842947
+                    ],
+                    [
+                      115.870804,
+                      -33.8839636
+                    ],
+                    [
+                      115.8700601,
+                      -33.8833902
+                    ],
+                    [
+                      115.86938,
+                      -33.8829755
+                    ],
+                    [
+                      115.8687317,
+                      -33.8822433
+                    ],
+                    [
+                      115.8677393,
+                      -33.8817939
+                    ],
+                    [
+                      115.8668251,
+                      -33.881784
+                    ],
+                    [
+                      115.8661548,
+                      -33.8818535
+                    ],
+                    [
+                      115.8655682,
+                      -33.8813753
+                    ],
+                    [
+                      115.8651388,
+                      -33.8811406
+                    ],
+                    [
+                      115.8645626,
+                      -33.8810239
+                    ],
+                    [
+                      115.8639306,
+                      -33.8810963
+                    ],
+                    [
+                      115.8635459,
+                      -33.8808812
+                    ],
+                    [
+                      115.8626239,
+                      -33.8813976
+                    ],
+                    [
+                      115.8613081,
+                      -33.8813397
+                    ],
+                    [
+                      115.8605587,
+                      -33.8811773
+                    ],
+                    [
+                      115.8597473,
+                      -33.8806604
+                    ],
+                    [
+                      115.8592223,
+                      -33.8805591
+                    ],
+                    [
+                      115.8587271,
+                      -33.8807266
+                    ],
+                    [
+                      115.8586746,
+                      -33.8809727
+                    ],
+                    [
+                      115.8583301,
+                      -33.8810513
+                    ],
+                    [
+                      115.8581716,
+                      -33.8815019
+                    ],
+                    [
+                      115.8580376,
+                      -33.8817564
+                    ],
+                    [
+                      115.8577311,
+                      -33.8820777
+                    ],
+                    [
+                      115.8573618,
+                      -33.8822498
+                    ],
+                    [
+                      115.8570984,
+                      -33.8828732
+                    ],
+                    [
+                      115.8571521,
+                      -33.8833339
+                    ],
+                    [
+                      115.85692,
+                      -33.8836632
+                    ],
+                    [
+                      115.8567451,
+                      -33.8838726
+                    ],
+                    [
+                      115.8559803,
+                      -33.8843109
+                    ],
+                    [
+                      115.8557725,
+                      -33.8846996
+                    ],
+                    [
+                      115.8557505,
+                      -33.8851262
+                    ],
+                    [
+                      115.8560237,
+                      -33.8852269
+                    ],
+                    [
+                      115.8565682,
+                      -33.8852603
+                    ],
+                    [
+                      115.8571635,
+                      -33.8854111
+                    ],
+                    [
+                      115.857487,
+                      -33.8857733
+                    ],
+                    [
+                      115.8577102,
+                      -33.8859416
+                    ],
+                    [
+                      115.8579841,
+                      -33.8861101
+                    ],
+                    [
+                      115.8583687,
+                      -33.8862103
+                    ],
+                    [
+                      115.8588538,
+                      -33.8862078
+                    ],
+                    [
+                      115.8593672,
+                      -33.8861456
+                    ],
+                    [
+                      115.8606558,
+                      -33.8861243
+                    ],
+                    [
+                      115.8610013,
+                      -33.8864885
+                    ],
+                    [
+                      115.8611099,
+                      -33.8867899
+                    ],
+                    [
+                      115.8609395,
+                      -33.8871117
+                    ],
+                    [
+                      115.8603721,
+                      -33.8874242
+                    ],
+                    [
+                      115.8598706,
+                      -33.8876394
+                    ],
+                    [
+                      115.8595038,
+                      -33.8875971
+                    ],
+                    [
+                      115.8591823,
+                      -33.8876605
+                    ],
+                    [
+                      115.8590553,
+                      -33.8877207
+                    ],
+                    [
+                      115.858872,
+                      -33.8878873
+                    ],
+                    [
+                      115.858726,
+                      -33.8879178
+                    ],
+                    [
+                      115.8585379,
+                      -33.8881327
+                    ],
+                    [
+                      115.8580528,
+                      -33.8883199
+                    ],
+                    [
+                      115.8576997,
+                      -33.8887648
+                    ],
+                    [
+                      115.8580002,
+                      -33.8894615
+                    ],
+                    [
+                      115.8575361,
+                      -33.8899701
+                    ],
+                    [
+                      115.8567981,
+                      -33.8903998
+                    ],
+                    [
+                      115.856522,
+                      -33.8899871
+                    ],
+                    [
+                      115.8560317,
+                      -33.8893144
+                    ],
+                    [
+                      115.8554088,
+                      -33.8891512
+                    ],
+                    [
+                      115.8543593,
+                      -33.889197
+                    ],
+                    [
+                      115.8535203,
+                      -33.8897149
+                    ],
+                    [
+                      115.8532892,
+                      -33.8907213
+                    ],
+                    [
+                      115.8536227,
+                      -33.8916424
+                    ],
+                    [
+                      115.8534208,
+                      -33.8921331
+                    ],
+                    [
+                      115.8528048,
+                      -33.8924502
+                    ],
+                    [
+                      115.8526587,
+                      -33.8925369
+                    ],
+                    [
+                      115.8525142,
+                      -33.8925959
+                    ],
+                    [
+                      115.8523069,
+                      -33.892636
+                    ],
+                    [
+                      115.8521347,
+                      -33.8927657
+                    ],
+                    [
+                      115.8519695,
+                      -33.8929857
+                    ],
+                    [
+                      115.8518712,
+                      -33.8931643
+                    ],
+                    [
+                      115.8518832,
+                      -33.8934314
+                    ],
+                    [
+                      115.8520902,
+                      -33.8936754
+                    ],
+                    [
+                      115.8523335,
+                      -33.8939734
+                    ],
+                    [
+                      115.8522473,
+                      -33.8939924
+                    ],
+                    [
+                      115.8519644,
+                      -33.8943469
+                    ],
+                    [
+                      115.8518576,
+                      -33.8947128
+                    ],
+                    [
+                      115.8519591,
+                      -33.8950633
+                    ],
+                    [
+                      115.852114,
+                      -33.8952664
+                    ],
+                    [
+                      115.8521985,
+                      -33.8954156
+                    ],
+                    [
+                      115.8520375,
+                      -33.8954803
+                    ],
+                    [
+                      115.8513759,
+                      -33.8956423
+                    ],
+                    [
+                      115.8510625,
+                      -33.8955623
+                    ],
+                    [
+                      115.850812,
+                      -33.8954983
+                    ],
+                    [
+                      115.8505872,
+                      -33.895495
+                    ],
+                    [
+                      115.8501939,
+                      -33.8954893
+                    ],
+                    [
+                      115.8495541,
+                      -33.8952823
+                    ],
+                    [
+                      115.8495352,
+                      -33.8952808
+                    ],
+                    [
+                      115.8488492,
+                      -33.8952283
+                    ],
+                    [
+                      115.8486386,
+                      -33.8955008
+                    ],
+                    [
+                      115.8484805,
+                      -33.8957054
+                    ],
+                    [
+                      115.8485266,
+                      -33.8958329
+                    ],
+                    [
+                      115.8486106,
+                      -33.8960654
+                    ],
+                    [
+                      115.848589,
+                      -33.8965027
+                    ],
+                    [
+                      115.8485781,
+                      -33.8967225
+                    ],
+                    [
+                      115.8484143,
+                      -33.8969774
+                    ],
+                    [
+                      115.8484149,
+                      -33.8970516
+                    ],
+                    [
+                      115.8484154,
+                      -33.8971276
+                    ],
+                    [
+                      115.8483995,
+                      -33.89745
+                    ],
+                    [
+                      115.8483829,
+                      -33.8977846
+                    ],
+                    [
+                      115.8483504,
+                      -33.8983067
+                    ],
+                    [
+                      115.8473061,
+                      -33.898506
+                    ],
+                    [
+                      115.8468374,
+                      -33.8979271
+                    ],
+                    [
+                      115.8457309,
+                      -33.8972846
+                    ],
+                    [
+                      115.8450528,
+                      -33.8971062
+                    ],
+                    [
+                      115.8449814,
+                      -33.896892
+                    ],
+                    [
+                      115.8446245,
+                      -33.8972489
+                    ],
+                    [
+                      115.8442676,
+                      -33.8966779
+                    ],
+                    [
+                      115.8436608,
+                      -33.8962139
+                    ],
+                    [
+                      115.8428042,
+                      -33.8962852
+                    ],
+                    [
+                      115.8415539,
+                      -33.8957851
+                    ],
+                    [
+                      115.8416424,
+                      -33.8956426
+                    ],
+                    [
+                      115.8416736,
+                      -33.8955173
+                    ],
+                    [
+                      115.8416736,
+                      -33.8953182
+                    ],
+                    [
+                      115.8416401,
+                      -33.8951033
+                    ],
+                    [
+                      115.8416137,
+                      -33.8948684
+                    ],
+                    [
+                      115.8416017,
+                      -33.8946474
+                    ],
+                    [
+                      115.8415625,
+                      -33.8944581
+                    ],
+                    [
+                      115.841505,
+                      -33.8942889
+                    ],
+                    [
+                      115.8413227,
+                      -33.8940779
+                    ],
+                    [
+                      115.8412436,
+                      -33.8939585
+                    ],
+                    [
+                      115.8411323,
+                      -33.8938282
+                    ],
+                    [
+                      115.8410724,
+                      -33.8937167
+                    ],
+                    [
+                      115.8410724,
+                      -33.8936053
+                    ],
+                    [
+                      115.8411227,
+                      -33.8934978
+                    ],
+                    [
+                      115.8412282,
+                      -33.8933983
+                    ],
+                    [
+                      115.8413625,
+                      -33.8933246
+                    ],
+                    [
+                      115.8414105,
+                      -33.8932191
+                    ],
+                    [
+                      115.8413913,
+                      -33.8931276
+                    ],
+                    [
+                      115.8412522,
+                      -33.8931136
+                    ],
+                    [
+                      115.8410364,
+                      -33.8931296
+                    ],
+                    [
+                      115.8408423,
+                      -33.8931927
+                    ],
+                    [
+                      115.8406216,
+                      -33.8933405
+                    ],
+                    [
+                      115.840389,
+                      -33.8935257
+                    ],
+                    [
+                      115.8402028,
+                      -33.8936856
+                    ],
+                    [
+                      115.8398755,
+                      -33.893812
+                    ],
+                    [
+                      115.8396297,
+                      -33.8937934
+                    ],
+                    [
+                      115.8396085,
+                      -33.8937626
+                    ],
+                    [
+                      115.8395032,
+                      -33.8935594
+                    ],
+                    [
+                      115.8393814,
+                      -33.8931107
+                    ],
+                    [
+                      115.8392433,
+                      -33.8927663
+                    ],
+                    [
+                      115.8390986,
+                      -33.8922987
+                    ],
+                    [
+                      115.8384439,
+                      -33.8922924
+                    ],
+                    [
+                      115.8375989,
+                      -33.892185
+                    ],
+                    [
+                      115.8370541,
+                      -33.8922805
+                    ],
+                    [
+                      115.8367634,
+                      -33.8924012
+                    ],
+                    [
+                      115.8362775,
+                      -33.8924069
+                    ],
+                    [
+                      115.8359103,
+                      -33.8925317
+                    ],
+                    [
+                      115.8356089,
+                      -33.8928161
+                    ],
+                    [
+                      115.8349376,
+                      -33.8930262
+                    ],
+                    [
+                      115.8347245,
+                      -33.8933043
+                    ],
+                    [
+                      115.8342601,
+                      -33.8938225
+                    ],
+                    [
+                      115.8340545,
+                      -33.8941195
+                    ],
+                    [
+                      115.8338337,
+                      -33.8944734
+                    ],
+                    [
+                      115.8334948,
+                      -33.894797
+                    ],
+                    [
+                      115.8329929,
+                      -33.8952361
+                    ],
+                    [
+                      115.8324503,
+                      -33.8958104
+                    ],
+                    [
+                      115.8318805,
+                      -33.896272
+                    ],
+                    [
+                      115.83146,
+                      -33.8966661
+                    ],
+                    [
+                      115.8307545,
+                      -33.8971503
+                    ],
+                    [
+                      115.8308631,
+                      -33.8975331
+                    ],
+                    [
+                      115.8307952,
+                      -33.8984227
+                    ],
+                    [
+                      115.8309037,
+                      -33.8989293
+                    ],
+                    [
+                      115.8309851,
+                      -33.8993572
+                    ],
+                    [
+                      115.831175,
+                      -33.8998189
+                    ],
+                    [
+                      115.8314056,
+                      -33.9001341
+                    ],
+                    [
+                      115.8317267,
+                      -33.9003969
+                    ],
+                    [
+                      115.8318333,
+                      -33.9006497
+                    ],
+                    [
+                      115.8320236,
+                      -33.9007698
+                    ],
+                    [
+                      115.832351,
+                      -33.9007634
+                    ],
+                    [
+                      115.8327317,
+                      -33.9007698
+                    ],
+                    [
+                      115.8330667,
+                      -33.9008393
+                    ],
+                    [
+                      115.8334017,
+                      -33.9009277
+                    ],
+                    [
+                      115.8336377,
+                      -33.9010036
+                    ],
+                    [
+                      115.8339879,
+                      -33.9009783
+                    ],
+                    [
+                      115.834262,
+                      -33.9009151
+                    ],
+                    [
+                      115.8344067,
+                      -33.9009088
+                    ],
+                    [
+                      115.8346248,
+                      -33.9009265
+                    ]
+                  ],
+                  [
+                    [
+                      115.8360476,
+                      -33.9044617
+                    ],
+                    [
+                      115.8357069,
+                      -33.9038449
+                    ],
+                    [
+                      115.8359514,
+                      -33.9040661
+                    ],
+                    [
+                      115.8360476,
+                      -33.9044617
+                    ]
+                  ]
+                ],
+                [
+                  [
+                    [
+                      115.8705947,
+                      -33.9009194
+                    ],
+                    [
+                      115.8697902,
+                      -33.9011133
+                    ],
+                    [
+                      115.8699992,
+                      -33.9016771
+                    ],
+                    [
+                      115.8705557,
+                      -33.9017949
+                    ],
+                    [
+                      115.8709835,
+                      -33.9014787
+                    ],
+                    [
+                      115.8711137,
+                      -33.9009984
+                    ],
+                    [
+                      115.8705947,
+                      -33.9009194
+                    ]
+                  ]
+                ]
+              ],
+              "type": "MultiPolygon"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-incident",
+              "date-time": "2026-12-27T10:36:37.000+08:00",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "NANNUP"
+      ],
+      "start-date-time": "2026-12-25T14:41:35.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF NANNUP"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-26T23:57:04.000+08:00",
+      "published-date-time": "2026-12-26T23:58:07.915+08:00",
+      "dfes-regions": [
+        "LOWER SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "On scene",
+      "cad-id": "836890",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.89225165,
+        "value": "BALINGUP-NANNUP RD",
+        "longitude": 115.83442042
+      },
+      "id": "6b2e1257740874e2935af982",
+      "event": "6b2e1257740874e2935af97a",
+      "updatedAt": "2026-12-27T02:50:07.858Z",
+      "issued-date-time": "2026-12-26T23:57:04.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.69320199,
+                -33.19864301
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "LESCHENAULT"
+      ],
+      "start-date-time": "2026-12-22T11:35:04.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF HARVEY"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-26T21:27:01.000+08:00",
+      "published-date-time": "2026-12-26T21:27:37.000+08:00",
+      "dfes-regions": [
+        "SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836464",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.19864301,
+        "value": "JOHN BOYLE OREILLY MEMORIAL",
+        "longitude": 115.69320199
+      },
+      "id": "6b29f097fd061a992a17c507",
+      "event": "6b29f096fd061a992a17c4f8",
+      "updatedAt": "2026-12-26T13:27:38.017Z",
+      "issued-date-time": "2026-12-26T21:27:01.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                118.6602358,
+                -20.581189
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "BOODARIE"
+      ],
+      "start-date-time": "2026-12-26T16:19:41.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "TOWN OF PORT HEDLAND"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-26T21:11:04.000+08:00",
+      "published-date-time": "2026-12-26T21:12:09.662+08:00",
+      "dfes-regions": [
+        "PILBARA"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "837021",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -20.581189,
+        "value": "BOODARIE",
+        "longitude": 118.6602358
+      },
+      "id": "6b2f7a733e9220e34a0a086d",
+      "event": "6b2f7a723e9220e34a0a0865",
+      "updatedAt": "2026-12-26T13:12:10.052Z",
+      "issued-date-time": "2026-12-26T21:11:04.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.95005,
+                -33.0899
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "HARVEY"
+      ],
+      "start-date-time": "2026-12-25T14:07:53.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF HARVEY"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-26T19:13:00.000+08:00",
+      "published-date-time": "2026-12-26T19:13:37.955+08:00",
+      "dfes-regions": [
+        "SOUTH WEST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "On scene",
+      "cad-id": "836886",
+      "nearest-cross-street": {
+        "latitude": -33.0899,
+        "value": "MURRAY RD",
+        "longitude": 115.95005
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.0899,
+        "value": "HARVEY-QUINDANNING RD",
+        "longitude": 115.95005
+      },
+      "id": "6b2e096b85ebb4f04ba0eb0c",
+      "event": "6b2e096985ebb4f04ba0eafc",
+      "updatedAt": "2026-12-26T11:13:38.471Z",
+      "issued-date-time": "2026-12-26T19:13:00.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                118.630793,
+                -20.927248
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "INDEE"
+      ],
+      "start-date-time": "2026-12-26T13:08:36.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "TOWN OF PORT HEDLAND"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-26T17:02:45.000+08:00",
+      "published-date-time": "2026-12-26T17:03:30.504+08:00",
+      "dfes-regions": [
+        "PILBARA"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "837002",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -20.927248,
+        "value": "INDEE",
+        "longitude": 118.630793
+      },
+      "id": "6b2f4d345779a9571296929c",
+      "event": "6b2f4d335779a95712969294",
+      "updatedAt": "2026-12-26T09:03:31.184Z",
+      "issued-date-time": "2026-12-26T17:02:45.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                118.39242,
+                -33.93573
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          },
+          {
+            "geometry": {
+              "coordinates": [
+                [
+                  [
+                    118.3351191,
+                    -33.9196005
+                  ],
+                  [
+                    118.326553,
+                    -33.9200764
+                  ],
+                  [
+                    118.3232218,
+                    -33.922218
+                  ],
+                  [
+                    118.3229839,
+                    -33.9217421
+                  ],
+                  [
+                    118.3232218,
+                    -33.9267389
+                  ],
+                  [
+                    118.3275048,
+                    -33.9303081
+                  ],
+                  [
+                    118.3327396,
+                    -33.9326876
+                  ],
+                  [
+                    118.3370227,
+                    -33.9364947
+                  ],
+                  [
+                    118.3391642,
+                    -33.939826
+                  ],
+                  [
+                    118.3394745,
+                    -33.9397077
+                  ],
+                  [
+                    118.3399018,
+                    -33.9410751
+                  ],
+                  [
+                    118.3404056,
+                    -33.9414291
+                  ],
+                  [
+                    118.3471175,
+                    -33.9435531
+                  ],
+                  [
+                    118.375909,
+                    -33.9579489
+                  ],
+                  [
+                    118.3963724,
+                    -33.9655631
+                  ],
+                  [
+                    118.4183824,
+                    -33.9722256
+                  ],
+                  [
+                    118.4296848,
+                    -33.9754379
+                  ],
+                  [
+                    118.437656,
+                    -33.979245
+                  ],
+                  [
+                    118.4378612,
+                    -33.9795784
+                  ],
+                  [
+                    118.4418233,
+                    -33.9778854
+                  ],
+                  [
+                    118.4590712,
+                    -33.9799589
+                  ],
+                  [
+                    118.4757274,
+                    -33.983766
+                  ],
+                  [
+                    118.4954769,
+                    -33.9869783
+                  ],
+                  [
+                    118.4977374,
+                    -33.9803158
+                  ],
+                  [
+                    118.4979754,
+                    -33.9682995
+                  ],
+                  [
+                    118.4747756,
+                    -33.9562832
+                  ],
+                  [
+                    118.4616301,
+                    -33.9525907
+                  ],
+                  [
+                    118.4535806,
+                    -33.9476781
+                  ],
+                  [
+                    118.4285962,
+                    -33.9412535
+                  ],
+                  [
+                    118.4030765,
+                    -33.9319736
+                  ],
+                  [
+                    118.3739876,
+                    -33.9271552
+                  ],
+                  [
+                    118.348111,
+                    -33.9251922
+                  ],
+                  [
+                    118.339003,
+                    -33.9224252
+                  ],
+                  [
+                    118.3351191,
+                    -33.9196005
+                  ]
+                ]
+              ],
+              "type": "Polygon"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-incident",
+              "date-time": "2026-12-25T16:59:57.000+08:00",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "MINDARABIN"
+      ],
+      "start-date-time": "2026-12-25T13:03:07.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF GNOWANGERUP"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-25T21:33:47.000+08:00",
+      "published-date-time": "2026-12-25T21:34:28.351+08:00",
+      "dfes-regions": [
+        "GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "On scene",
+      "cad-id": "836878",
+      "nearest-cross-street": {
+        "latitude": -33.93573,
+        "value": "BRIDGEMAN RD",
+        "longitude": 118.39242
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -33.93573,
+        "value": "HART RD",
+        "longitude": 118.39242
+      },
+      "id": "6b2dfa8d200e32fffe71f09b",
+      "event": "6b2dfa8c200e32fffe71f093",
+      "updatedAt": "2026-12-25T13:34:28.751Z",
+      "issued-date-time": "2026-12-25T21:33:47.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                121.008,
+                -32.429
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "NORSEMAN"
+      ],
+      "start-date-time": "2026-12-25T16:39:35.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF DUNDAS"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-25T16:44:12.000+08:00",
+      "published-date-time": "2026-12-25T16:45:04.303+08:00",
+      "dfes-regions": [
+        "GOLDFIELDS MIDLANDS"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836911",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -32.429,
+        "value": "NORSEMAN",
+        "longitude": 121.008
+      },
+      "id": "6b2e2cef0c7454af1506dc0b",
+      "event": "6b2e2cee0c7454af1506dc03",
+      "updatedAt": "2026-12-25T08:45:04.717Z",
+      "issued-date-time": "2026-12-25T16:44:12.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                117.321378,
+                -34.636199
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          },
+          {
+            "geometry": {
+              "coordinates": [
+                [
+                  [
+                    [
+                      117.3820542,
+                      -34.6394236
+                    ],
+                    [
+                      117.3834324,
+                      -34.6395535
+                    ],
+                    [
+                      117.3843305,
+                      -34.6391522
+                    ],
+                    [
+                      117.3849718,
+                      -34.6388033
+                    ],
+                    [
+                      117.3860188,
+                      -34.6380067
+                    ],
+                    [
+                      117.3881957,
+                      -34.6384932
+                    ],
+                    [
+                      117.3892385,
+                      -34.6386171
+                    ],
+                    [
+                      117.3910209,
+                      -34.6385804
+                    ],
+                    [
+                      117.3935495,
+                      -34.6376675
+                    ],
+                    [
+                      117.3969535,
+                      -34.6360697
+                    ],
+                    [
+                      117.39869,
+                      -34.6348007
+                    ],
+                    [
+                      117.4019717,
+                      -34.6329611
+                    ],
+                    [
+                      117.4044169,
+                      -34.6315286
+                    ],
+                    [
+                      117.4069135,
+                      -34.6308428
+                    ],
+                    [
+                      117.4106228,
+                      -34.6297338
+                    ],
+                    [
+                      117.4111419,
+                      -34.6291432
+                    ],
+                    [
+                      117.410487,
+                      -34.6286979
+                    ],
+                    [
+                      117.4127707,
+                      -34.6281965
+                    ],
+                    [
+                      117.4150623,
+                      -34.6274146
+                    ],
+                    [
+                      117.4163571,
+                      -34.6261807
+                    ],
+                    [
+                      117.4178245,
+                      -34.6261652
+                    ],
+                    [
+                      117.4187615,
+                      -34.6261211
+                    ],
+                    [
+                      117.4199503,
+                      -34.6265698
+                    ],
+                    [
+                      117.4214482,
+                      -34.6274524
+                    ],
+                    [
+                      117.4227422,
+                      -34.6280089
+                    ],
+                    [
+                      117.4249517,
+                      -34.6280376
+                    ],
+                    [
+                      117.4266022,
+                      -34.6276045
+                    ],
+                    [
+                      117.4278658,
+                      -34.6272628
+                    ],
+                    [
+                      117.4295258,
+                      -34.626984
+                    ],
+                    [
+                      117.430501,
+                      -34.6270756
+                    ],
+                    [
+                      117.4313621,
+                      -34.6267679
+                    ],
+                    [
+                      117.4337788,
+                      -34.6256751
+                    ],
+                    [
+                      117.4356813,
+                      -34.6239962
+                    ],
+                    [
+                      117.4377302,
+                      -34.6216956
+                    ],
+                    [
+                      117.4389471,
+                      -34.6198056
+                    ],
+                    [
+                      117.43903,
+                      -34.6170759
+                    ],
+                    [
+                      117.4386893,
+                      -34.6156752
+                    ],
+                    [
+                      117.4370364,
+                      -34.6138579
+                    ],
+                    [
+                      117.4343153,
+                      -34.6111581
+                    ],
+                    [
+                      117.4337076,
+                      -34.6095367
+                    ],
+                    [
+                      117.4321689,
+                      -34.60861
+                    ],
+                    [
+                      117.4306958,
+                      -34.6076405
+                    ],
+                    [
+                      117.4302122,
+                      -34.6079991
+                    ],
+                    [
+                      117.4298869,
+                      -34.6080965
+                    ],
+                    [
+                      117.4285287,
+                      -34.6082246
+                    ],
+                    [
+                      117.4280249,
+                      -34.6084841
+                    ],
+                    [
+                      117.4272561,
+                      -34.6087444
+                    ],
+                    [
+                      117.4264577,
+                      -34.6091042
+                    ],
+                    [
+                      117.4251628,
+                      -34.6104531
+                    ],
+                    [
+                      117.424837,
+                      -34.6106655
+                    ],
+                    [
+                      117.4244633,
+                      -34.6108861
+                    ],
+                    [
+                      117.4236177,
+                      -34.6119193
+                    ],
+                    [
+                      117.4232865,
+                      -34.6126171
+                    ],
+                    [
+                      117.4227376,
+                      -34.6134223
+                    ],
+                    [
+                      117.4218737,
+                      -34.6139166
+                    ],
+                    [
+                      117.4215759,
+                      -34.6143746
+                    ],
+                    [
+                      117.4215362,
+                      -34.6148824
+                    ],
+                    [
+                      117.4210116,
+                      -34.6151784
+                    ],
+                    [
+                      117.4205262,
+                      -34.6155292
+                    ],
+                    [
+                      117.4193987,
+                      -34.6156789
+                    ],
+                    [
+                      117.4188946,
+                      -34.6163861
+                    ],
+                    [
+                      117.4165663,
+                      -34.6162055
+                    ],
+                    [
+                      117.4147358,
+                      -34.6175935
+                    ],
+                    [
+                      117.4109559,
+                      -34.6165344
+                    ],
+                    [
+                      117.4096166,
+                      -34.6147292
+                    ],
+                    [
+                      117.4087826,
+                      -34.6147147
+                    ],
+                    [
+                      117.4087688,
+                      -34.6145637
+                    ],
+                    [
+                      117.4083718,
+                      -34.6138357
+                    ],
+                    [
+                      117.4072263,
+                      -34.613779
+                    ],
+                    [
+                      117.406333,
+                      -34.6139251
+                    ],
+                    [
+                      117.4061741,
+                      -34.6135009
+                    ],
+                    [
+                      117.4056481,
+                      -34.6125817
+                    ],
+                    [
+                      117.4050494,
+                      -34.6126277
+                    ],
+                    [
+                      117.4040537,
+                      -34.6135059
+                    ],
+                    [
+                      117.4028513,
+                      -34.6147484
+                    ],
+                    [
+                      117.4016614,
+                      -34.6154548
+                    ],
+                    [
+                      117.4004044,
+                      -34.616641
+                    ],
+                    [
+                      117.3979499,
+                      -34.6179189
+                    ],
+                    [
+                      117.3980101,
+                      -34.619426
+                    ],
+                    [
+                      117.3953511,
+                      -34.6193368
+                    ],
+                    [
+                      117.3949495,
+                      -34.6204244
+                    ],
+                    [
+                      117.3949797,
+                      -34.6213225
+                    ],
+                    [
+                      117.3924697,
+                      -34.6212139
+                    ],
+                    [
+                      117.3857685,
+                      -34.6214265
+                    ],
+                    [
+                      117.3807984,
+                      -34.6215206
+                    ],
+                    [
+                      117.380688,
+                      -34.6231985
+                    ],
+                    [
+                      117.3804759,
+                      -34.6247132
+                    ],
+                    [
+                      117.379586,
+                      -34.624834
+                    ],
+                    [
+                      117.3779198,
+                      -34.6249326
+                    ],
+                    [
+                      117.3752241,
+                      -34.6250365
+                    ],
+                    [
+                      117.3707129,
+                      -34.6249689
+                    ],
+                    [
+                      117.369301,
+                      -34.6248101
+                    ],
+                    [
+                      117.367423,
+                      -34.6248631
+                    ],
+                    [
+                      117.3666668,
+                      -34.6249196
+                    ],
+                    [
+                      117.3656468,
+                      -34.6250791
+                    ],
+                    [
+                      117.3649036,
+                      -34.6252648
+                    ],
+                    [
+                      117.3644339,
+                      -34.6255018
+                    ],
+                    [
+                      117.3641845,
+                      -34.6261689
+                    ],
+                    [
+                      117.3636557,
+                      -34.626605
+                    ],
+                    [
+                      117.3624853,
+                      -34.6267248
+                    ],
+                    [
+                      117.3622367,
+                      -34.6264966
+                    ],
+                    [
+                      117.3618473,
+                      -34.6263831
+                    ],
+                    [
+                      117.3612408,
+                      -34.6262619
+                    ],
+                    [
+                      117.3611479,
+                      -34.6263683
+                    ],
+                    [
+                      117.3609142,
+                      -34.6265892
+                    ],
+                    [
+                      117.3602968,
+                      -34.6266012
+                    ],
+                    [
+                      117.3594377,
+                      -34.6267248
+                    ],
+                    [
+                      117.3592077,
+                      -34.627253
+                    ],
+                    [
+                      117.358095,
+                      -34.6281839
+                    ],
+                    [
+                      117.3568589,
+                      -34.6284381
+                    ],
+                    [
+                      117.3563939,
+                      -34.6287523
+                    ],
+                    [
+                      117.3560941,
+                      -34.6292228
+                    ],
+                    [
+                      117.3557343,
+                      -34.6293423
+                    ],
+                    [
+                      117.3535657,
+                      -34.6293549
+                    ],
+                    [
+                      117.353379,
+                      -34.6291932
+                    ],
+                    [
+                      117.3533467,
+                      -34.62921
+                    ],
+                    [
+                      117.3505199,
+                      -34.6292162
+                    ],
+                    [
+                      117.3502278,
+                      -34.6284353
+                    ],
+                    [
+                      117.3504039,
+                      -34.6271809
+                    ],
+                    [
+                      117.3494976,
+                      -34.6269508
+                    ],
+                    [
+                      117.3494779,
+                      -34.6268795
+                    ],
+                    [
+                      117.3494921,
+                      -34.6268319
+                    ],
+                    [
+                      117.3495811,
+                      -34.6266753
+                    ],
+                    [
+                      117.3495522,
+                      -34.6265626
+                    ],
+                    [
+                      117.3494973,
+                      -34.626423
+                    ],
+                    [
+                      117.3495027,
+                      -34.6263318
+                    ],
+                    [
+                      117.3495552,
+                      -34.6262757
+                    ],
+                    [
+                      117.3497565,
+                      -34.6262214
+                    ],
+                    [
+                      117.3496728,
+                      -34.6261279
+                    ],
+                    [
+                      117.3494939,
+                      -34.6261293
+                    ],
+                    [
+                      117.3493701,
+                      -34.6262154
+                    ],
+                    [
+                      117.3494207,
+                      -34.6263852
+                    ],
+                    [
+                      117.349425,
+                      -34.6265139
+                    ],
+                    [
+                      117.3493642,
+                      -34.6265754
+                    ],
+                    [
+                      117.3493139,
+                      -34.6266684
+                    ],
+                    [
+                      117.3492053,
+                      -34.6266459
+                    ],
+                    [
+                      117.3490663,
+                      -34.6266817
+                    ],
+                    [
+                      117.3490616,
+                      -34.6268402
+                    ],
+                    [
+                      117.3490828,
+                      -34.6268819
+                    ],
+                    [
+                      117.3491931,
+                      -34.6270512
+                    ],
+                    [
+                      117.3492763,
+                      -34.6272546
+                    ],
+                    [
+                      117.3493004,
+                      -34.6275074
+                    ],
+                    [
+                      117.3491596,
+                      -34.6275552
+                    ],
+                    [
+                      117.3488381,
+                      -34.6274576
+                    ],
+                    [
+                      117.3488338,
+                      -34.62717
+                    ],
+                    [
+                      117.3486537,
+                      -34.6270735
+                    ],
+                    [
+                      117.3481599,
+                      -34.6276196
+                    ],
+                    [
+                      117.3477285,
+                      -34.6278276
+                    ],
+                    [
+                      117.3476936,
+                      -34.6280767
+                    ],
+                    [
+                      117.3474551,
+                      -34.6287141
+                    ],
+                    [
+                      117.3471758,
+                      -34.6290055
+                    ],
+                    [
+                      117.3469329,
+                      -34.629887
+                    ],
+                    [
+                      117.346907,
+                      -34.6304957
+                    ],
+                    [
+                      117.3465238,
+                      -34.631315
+                    ],
+                    [
+                      117.3453261,
+                      -34.6309329
+                    ],
+                    [
+                      117.3447036,
+                      -34.6301621
+                    ],
+                    [
+                      117.344153,
+                      -34.6301101
+                    ],
+                    [
+                      117.3431802,
+                      -34.6285514
+                    ],
+                    [
+                      117.341036,
+                      -34.6285442
+                    ],
+                    [
+                      117.3397877,
+                      -34.6297951
+                    ],
+                    [
+                      117.3387926,
+                      -34.6300921
+                    ],
+                    [
+                      117.3371053,
+                      -34.6302259
+                    ],
+                    [
+                      117.3360603,
+                      -34.6300293
+                    ],
+                    [
+                      117.336,
+                      -34.6300236
+                    ],
+                    [
+                      117.3358072,
+                      -34.6303995
+                    ],
+                    [
+                      117.3356455,
+                      -34.630702
+                    ],
+                    [
+                      117.3351016,
+                      -34.6309683
+                    ],
+                    [
+                      117.3343801,
+                      -34.6314379
+                    ],
+                    [
+                      117.3343293,
+                      -34.6317997
+                    ],
+                    [
+                      117.3340681,
+                      -34.6323861
+                    ],
+                    [
+                      117.3338204,
+                      -34.6322405
+                    ],
+                    [
+                      117.3332187,
+                      -34.6322813
+                    ],
+                    [
+                      117.3327336,
+                      -34.6325532
+                    ],
+                    [
+                      117.3325911,
+                      -34.6329309
+                    ],
+                    [
+                      117.3322179,
+                      -34.6330422
+                    ],
+                    [
+                      117.332071,
+                      -34.6336639
+                    ],
+                    [
+                      117.3309933,
+                      -34.6347597
+                    ],
+                    [
+                      117.3302921,
+                      -34.6350845
+                    ],
+                    [
+                      117.3296203,
+                      -34.6354121
+                    ],
+                    [
+                      117.3286477,
+                      -34.6363956
+                    ],
+                    [
+                      117.3279405,
+                      -34.6360167
+                    ],
+                    [
+                      117.3232088,
+                      -34.640058
+                    ],
+                    [
+                      117.3207793,
+                      -34.642077
+                    ],
+                    [
+                      117.3208244,
+                      -34.648535
+                    ],
+                    [
+                      117.3230413,
+                      -34.6497227
+                    ],
+                    [
+                      117.325299,
+                      -34.6506209
+                    ],
+                    [
+                      117.3279775,
+                      -34.6510699
+                    ],
+                    [
+                      117.3310225,
+                      -34.6514558
+                    ],
+                    [
+                      117.3359949,
+                      -34.6508505
+                    ],
+                    [
+                      117.3419219,
+                      -34.6502376
+                    ],
+                    [
+                      117.3512781,
+                      -34.6489706
+                    ],
+                    [
+                      117.3612088,
+                      -34.647855
+                    ],
+                    [
+                      117.3650544,
+                      -34.6476314
+                    ],
+                    [
+                      117.3684523,
+                      -34.6480498
+                    ],
+                    [
+                      117.3696111,
+                      -34.649137
+                    ],
+                    [
+                      117.3730779,
+                      -34.6516152
+                    ],
+                    [
+                      117.375259,
+                      -34.6522121
+                    ],
+                    [
+                      117.3776566,
+                      -34.6512648
+                    ],
+                    [
+                      117.3780339,
+                      -34.6460203
+                    ],
+                    [
+                      117.3780137,
+                      -34.6419117
+                    ],
+                    [
+                      117.3781056,
+                      -34.6414682
+                    ],
+                    [
+                      117.379671,
+                      -34.6405036
+                    ],
+                    [
+                      117.3820542,
+                      -34.6394236
+                    ]
+                  ]
+                ],
+                [
+                  [
+                    [
+                      117.3517065,
+                      -34.6228864
+                    ],
+                    [
+                      117.3516545,
+                      -34.623035
+                    ],
+                    [
+                      117.3518716,
+                      -34.6230427
+                    ],
+                    [
+                      117.3517065,
+                      -34.6228864
+                    ]
+                  ]
+                ],
+                [
+                  [
+                    [
+                      117.3497378,
+                      -34.6246957
+                    ],
+                    [
+                      117.3496491,
+                      -34.6249942
+                    ],
+                    [
+                      117.3497391,
+                      -34.6251306
+                    ],
+                    [
+                      117.3498101,
+                      -34.6249583
+                    ],
+                    [
+                      117.3499219,
+                      -34.6248282
+                    ],
+                    [
+                      117.3504632,
+                      -34.6246363
+                    ],
+                    [
+                      117.3504792,
+                      -34.6245227
+                    ],
+                    [
+                      117.3497378,
+                      -34.6246957
+                    ]
+                  ]
+                ],
+                [
+                  [
+                    [
+                      117.3503881,
+                      -34.624949
+                    ],
+                    [
+                      117.3506184,
+                      -34.6250858
+                    ],
+                    [
+                      117.3511366,
+                      -34.6247255
+                    ],
+                    [
+                      117.3513903,
+                      -34.6242507
+                    ],
+                    [
+                      117.3503881,
+                      -34.624949
+                    ]
+                  ]
+                ],
+                [
+                  [
+                    [
+                      117.3813625,
+                      -34.6409188
+                    ],
+                    [
+                      117.3813795,
+                      -34.6411314
+                    ],
+                    [
+                      117.3817096,
+                      -34.6413352
+                    ],
+                    [
+                      117.3822221,
+                      -34.6414603
+                    ],
+                    [
+                      117.3825325,
+                      -34.6414704
+                    ],
+                    [
+                      117.3825741,
+                      -34.6411737
+                    ],
+                    [
+                      117.3823719,
+                      -34.6410587
+                    ],
+                    [
+                      117.3813625,
+                      -34.6409188
+                    ]
+                  ]
+                ],
+                [
+                  [
+                    [
+                      117.3521878,
+                      -34.6237888
+                    ],
+                    [
+                      117.3530684,
+                      -34.6245116
+                    ],
+                    [
+                      117.354316,
+                      -34.6253968
+                    ],
+                    [
+                      117.3544266,
+                      -34.6251643
+                    ],
+                    [
+                      117.3525209,
+                      -34.6238587
+                    ],
+                    [
+                      117.3521878,
+                      -34.6237888
+                    ]
+                  ]
+                ]
+              ],
+              "type": "MultiPolygon"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-incident",
+              "date-time": "2026-12-25T22:28:07.000+08:00",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "FOREST HILL"
+      ],
+      "start-date-time": "2026-12-25T15:04:49.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF PLANTAGENET"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-25T16:26:26.000+08:00",
+      "published-date-time": "2026-12-25T16:27:31.285+08:00",
+      "dfes-regions": [
+        "GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "On scene",
+      "cad-id": "836896",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -34.636199,
+        "value": "FOREST HILL",
+        "longitude": 117.321378
+      },
+      "id": "6b2e171e740874e2935afac8",
+      "event": "6b2e171e740874e2935afac0",
+      "updatedAt": "2026-12-26T06:20:18.244Z",
+      "issued-date-time": "2026-12-25T16:26:26.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                122.81727,
+                -32.9906
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "BURAMINYA"
+      ],
+      "start-date-time": "2026-12-24T16:13:02.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF ESPERANCE"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T16:17:47.000+08:00",
+      "published-date-time": "2026-12-24T16:18:34.855+08:00",
+      "dfes-regions": [
+        "GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836769",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -32.9906,
+        "value": "BURAMINYA",
+        "longitude": 122.81727
+      },
+      "id": "6b2cd44ca75f2272120d28a3",
+      "event": "6b2cd44ba75f2272120d289b",
+      "updatedAt": "2026-12-24T08:18:35.264Z",
+      "issued-date-time": "2026-12-24T16:17:47.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                128.73615,
+                -15.7844
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-burn-off",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "KUNUNURRA"
+      ],
+      "start-date-time": "2026-12-24T10:57:09.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_other",
+      "lga": [
+        "SHIRE OF WYNDHAM-EAST KIMBERLEY"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T10:57:09.000+08:00",
+      "published-date-time": "2026-12-24T10:57:58.599+08:00",
+      "dfes-regions": [
+        "KIMBERLEY"
+      ],
+      "incident-type": "Other Incident",
+      "incident-icon": "ew-other-burn-off",
+      "incident-status": "Active",
+      "cad-id": "836723",
+      "nearest-cross-street": {
+        "latitude": -15.7844,
+        "value": "VICTORIA HWY",
+        "longitude": 128.73615
+      },
+      "name": "Burn Off",
+      "offloadedProperties": null,
+      "location": {
+        "latitude": -15.7844,
+        "value": "OLD DARWIN RD",
+        "longitude": 128.73615
+      },
+      "id": "6b2c8a3820e801b126de8b25",
+      "event": "6b2c8a3720e801b126de8b1d",
+      "updatedAt": "2026-12-24T02:58:00.146Z",
+      "issued-date-time": "2026-12-24T10:57:09.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                116.89984201,
+                -35.05433
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "PEACEFUL BAY"
+      ],
+      "start-date-time": "2026-11-30T13:16:19.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF DENMARK"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-24T07:12:16.000+08:00",
+      "published-date-time": "2026-12-24T07:12:58.615+08:00",
+      "dfes-regions": [
+        "GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "833383",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -35.05433,
+        "value": "THE GAP PEACEFUL BAY",
+        "longitude": 116.89984201
+      },
+      "id": "6b0d075d2f4ae4fc4ed216a6",
+      "event": "6b0d075c2f4ae4fc4ed2169e",
+      "updatedAt": "2026-12-23T23:12:59.056Z",
+      "issued-date-time": "2026-12-24T07:12:16.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.83857,
+                -31.62619
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "PINJAR"
+      ],
+      "start-date-time": "2026-12-21T14:28:56.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF WANNEROO"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-23T19:18:16.000+08:00",
+      "published-date-time": "2026-12-23T19:18:58.737+08:00",
+      "dfes-regions": [
+        "METRO NORTH COASTAL"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836378",
+      "nearest-cross-street": {
+        "latitude": -31.62619,
+        "value": "PERSOONIA RD",
+        "longitude": 115.83857
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -31.62619,
+        "value": "DASYPOGON RD",
+        "longitude": 115.83857
+      },
+      "id": "6b28c79e4233079cc1fcc133",
+      "event": "6b28c79d4233079cc1fcc123",
+      "updatedAt": "2026-12-23T11:18:59.474Z",
+      "issued-date-time": "2026-12-23T19:18:16.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                114.941,
+                -25.92
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "WOODLEIGH"
+      ],
+      "start-date-time": "2026-12-23T16:14:07.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF SHARK BAY"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-23T16:15:56.000+08:00",
+      "published-date-time": "2026-12-23T16:16:41.154+08:00",
+      "dfes-regions": [
+        "MIDWEST GASCOYNE"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836646",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -25.92,
+        "value": "WOODLEIGH",
+        "longitude": 114.941
+      },
+      "id": "6b2b832f5f620f423e9666a2",
+      "event": "6b2b832e5f620f423e96669a",
+      "updatedAt": "2026-12-23T08:16:41.563Z",
+      "issued-date-time": "2026-12-23T16:15:56.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                119.76504299,
+                -32.38520999
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "FORRESTANIA"
+      ],
+      "start-date-time": "2026-12-07T16:49:37.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF KONDININ"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-23T14:25:02.000+08:00",
+      "published-date-time": "2026-12-23T14:25:39.849+08:00",
+      "dfes-regions": [
+        "UPPER GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "834450",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -32.38520999,
+        "value": "LAKE CRONIN FORRESTANIA",
+        "longitude": 119.76504299
+      },
+      "id": "6b16735a3af24fa8f5a1f2ad",
+      "event": "6b1673593af24fa8f5a1f2a5",
+      "updatedAt": "2026-12-23T06:25:40.385Z",
+      "issued-date-time": "2026-12-23T14:25:02.000+08:00",
+      "issue-status": "Updated"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                120.74981,
+                -29.73852
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "ULARRING"
+      ],
+      "start-date-time": "2026-12-22T10:23:11.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF MENZIES"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-23T14:22:06.000+08:00",
+      "published-date-time": "2026-12-23T14:23:01.395+08:00",
+      "dfes-regions": [
+        "GOLDFIELDS MIDLANDS"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836457",
+      "nearest-cross-street": {
+        "latitude": -29.73852,
+        "value": "DAVYHURST RD",
+        "longitude": 120.74981
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -29.73852,
+        "value": "EVANSTON-MENZIES RD",
+        "longitude": 120.74981
+      },
+      "id": "6b29e01eec0cdedb0b47a928",
+      "event": "6b29e01cec0cdedb0b47a918",
+      "updatedAt": "2026-12-23T06:23:01.826Z",
+      "issued-date-time": "2026-12-23T14:22:06.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                118.395388,
+                -34.893143
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "CHEYNES"
+      ],
+      "start-date-time": "2026-12-18T18:19:48.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF ALBANY"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-20T15:55:15.000+08:00",
+      "published-date-time": "2026-12-20T15:56:57.391+08:00",
+      "dfes-regions": [
+        "GREAT SOUTHERN"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "836007",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -34.893143,
+        "value": "CHEYNES",
+        "longitude": 118.395388
+      },
+      "id": "6b2509037064366b2851a221",
+      "event": "6b2509027064366b2851a219",
+      "updatedAt": "2026-12-20T07:56:57.799Z",
+      "issued-date-time": "2026-12-20T15:55:15.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                114.156093,
+                -26.869516
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "NERREN NERREN"
+      ],
+      "start-date-time": "2026-12-18T12:06:22.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "SHIRE OF SHARK BAY"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-18T18:37:45.000+08:00",
+      "published-date-time": "2026-12-18T18:38:31.266+08:00",
+      "dfes-regions": [
+        "MIDWEST GASCOYNE"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "835931",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -26.869516,
+        "value": "NERREN NERREN",
+        "longitude": 114.156093
+      },
+      "id": "6b24b276303ee83f6e197de4",
+      "event": "6b24b274303ee83f6e197ddc",
+      "updatedAt": "2026-12-18T10:38:31.925Z",
+      "issued-date-time": "2026-12-18T18:37:45.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                125.868,
+                -30.212
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "RAWLINNA"
+      ],
+      "start-date-time": "2026-12-06T16:01:01.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF KALGOORLIE-BOULDER"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-08T11:47:42.000+08:00",
+      "published-date-time": "2026-12-08T11:48:27.856+08:00",
+      "dfes-regions": [
+        "GOLDFIELDS MIDLANDS"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "834289",
+      "name": "Bushfire",
+      "location": {
+        "latitude": -30.212,
+        "value": "RAWLINNA",
+        "longitude": 125.868
+      },
+      "id": "6b1516d18ec7a3b34bcfc801",
+      "event": "6b1516d18ec7a3b34bcfc7f9",
+      "updatedAt": "2026-12-08T03:48:28.232Z",
+      "issued-date-time": "2026-12-08T11:47:42.000+08:00"
+    }
+  ]
+}
