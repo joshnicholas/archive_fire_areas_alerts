@@ -22629,7 +22629,7 @@
         "category1": "Fire",
         "category2": "Bushfire",
         "created": "2026-12-28T02:26:00Z",
-        "updated": "2026-12-28T04:45:40.0134007Z",
+        "updated": "2026-12-28T05:53:11.2399236Z",
         "resources": 0,
         "size": 59.7,
         "sizeFmt": "59.7 Ha.",
@@ -22754,149 +22754,125 @@
     },
     {
       "properties": {
-        "status": "Request For Assistance",
-        "estaId": 127211007,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 628399,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261253903,
-        "id": "ESTA:261253903",
-        "suppress": false,
-        "category1": "Building Damage",
-        "category2": "Building Damage",
-        "created": "2026-12-28T05:30:41.000Z",
-        "updated": "2026-12-28T05:37:19.000Z",
-        "resources": 0,
-        "location": "Waterways",
-        "sesId": 628399
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.12783327449685,
-          -38.01136598311332
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
-        "estaId": 127211032,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 628400,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261253904,
-        "id": "ESTA:261253904",
-        "suppress": false,
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-28T05:32:19.000Z",
-        "updated": "2026-12-28T05:44:11.000Z",
-        "resources": 1,
-        "location": "Lavers Hill",
-        "sesId": 628400
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.3753345735485,
-          -38.68129378847527
-        ]
-      }
-    },
-    {
-      "properties": {
         "status": "Complete",
-        "estaId": 127210382,
+        "estaId": 127210480,
         "feedType": "incident",
         "source": "SES STRM",
         "sourceOrg": "VIC/SES",
-        "sourceId": 628395,
+        "sourceId": 628396,
         "sourceFeed": "ses-incident",
         "sourceTitle": "Undefined",
-        "eventId": 261253900,
-        "id": "ESTA:261253900",
+        "eventId": 261253901,
+        "id": "ESTA:261253901",
         "suppress": false,
         "category1": "Tree Down",
         "category2": "Tree Down",
-        "created": "2026-12-28T04:46:16.000Z",
-        "updated": "2026-12-28T05:34:58.000Z",
+        "created": "2026-12-28T04:53:55.000Z",
+        "updated": "2026-12-28T05:45:20.000Z",
         "resources": 0,
-        "location": "Anglesea",
-        "sesId": 628395
+        "location": "Steels Creek",
+        "sesId": 628396
       },
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          144.18320094597408,
-          -38.412660148411234
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Safe",
-        "estaId": 127208389,
-        "feedType": "incident",
-        "source": "000",
-        "sourceOrg": "VIC/ESTA",
-        "sourceId": 127208389,
-        "sourceFeed": "esta-cad-event",
-        "sourceTitle": "Gobur",
-        "eventId": "F261222354",
-        "id": "ESTA:261222354",
-        "suppress": false,
-        "category1": "Fire",
-        "category2": "Bushfire",
-        "created": "2026-12-28T02:20:25.000Z",
-        "updated": "2026-12-28T05:38:25.446Z",
-        "resources": 0,
-        "location": "Shaws Rd, Gobur"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.637420246776,
-          -36.9938069986143
+          145.37204820630956,
+          -37.57954540671223
         ]
       }
     },
     {
       "properties": {
         "status": "Responding",
-        "estaId": 127211119,
+        "estaId": 127211210,
         "feedType": "incident",
         "source": "000",
-        "sourceOrg": "VIC/ESTA",
-        "sourceId": 127211119,
-        "sourceFeed": "esta-cad-event",
-        "sourceTitle": "Mount Cottrell",
-        "eventId": "F261222435",
-        "id": "ESTA:261222435",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 309559,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "",
+        "eventId": 261222437,
+        "id": "ESTA:261222437",
         "suppress": false,
-        "category1": "Fire",
-        "category2": "Non Structure Fire",
-        "created": "2026-12-28T05:36:37.000Z",
-        "updated": "2026-12-28T05:41:24.151Z",
-        "resources": 0,
-        "location": "Mount Cottrell"
+        "category1": "Accident / Rescue",
+        "category2": "Road Accident",
+        "created": "2026-12-28T05:46:00.000Z",
+        "updated": "2026-12-28T05:46:00.000Z",
+        "resources": 2,
+        "location": "Narre Warren North",
+        "cfaId": 309559,
+        "size": "Small",
+        "sizeFmt": "Small"
       },
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          144.65949856164923,
-          -37.80094098366251
+          145.31149642487736,
+          -37.98527320562979
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "On Scene",
+        "estaId": 127211224,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 628402,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261253907,
+        "id": "ESTA:261253907",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-28T05:47:04.000Z",
+        "updated": "2026-12-28T05:54:23.000Z",
+        "resources": 1,
+        "location": "Kinglake",
+        "sesId": 628402
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.3596495704744,
+          -37.58050930831307
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "estaId": 127210479,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 309549,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Anglesey St",
+        "eventId": 261222412,
+        "id": "ESTA:261222412",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Bushfire",
+        "created": "2026-12-28T04:54:00.000Z",
+        "updated": "2026-12-28T05:09:00.000Z",
+        "resources": 0,
+        "location": "Anglesey St, Seymour",
+        "cfaId": 309549,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.13868459086248,
+          -37.03898436856371
         ]
       }
     },
@@ -22914,10 +22890,10 @@
         "id": "ESTA:261222426",
         "suppress": false,
         "category1": "Fire",
-        "category2": "Other",
+        "category2": "Building Fire",
         "created": "2026-12-28T05:18:00.000Z",
         "updated": "2026-12-28T05:23:00.000Z",
-        "resources": 1,
+        "resources": 0,
         "location": "Cambridge Cr, Werribee",
         "cfaId": 309554,
         "size": "Small",
@@ -22934,31 +22910,215 @@
     },
     {
       "properties": {
-        "status": "On Scene",
-        "estaId": 127210480,
+        "status": "Responding",
+        "estaId": 127211275,
         "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 628396,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261253901,
-        "id": "ESTA:261253901",
+        "source": "000",
+        "sourceOrg": "VIC/ESTA",
+        "sourceId": 127211275,
+        "sourceFeed": "esta-cad-event",
+        "sourceTitle": "Narre Warren North",
+        "eventId": "F261222444",
+        "id": "ESTA:261222444",
         "suppress": false,
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-28T04:53:55.000Z",
-        "updated": "2026-12-28T05:38:24.000Z",
-        "resources": 1,
-        "location": "Steels Creek",
-        "sesId": 628396
+        "category1": "Hazardous Material",
+        "category2": "Hazardous Material",
+        "created": "2026-12-28T05:46:53.000Z",
+        "updated": "2026-12-28T05:50:27.441Z",
+        "resources": 0,
+        "location": "Narre Warren North"
       },
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.37204820630956,
-          -37.57954540671223
+          145.27645628654182,
+          -37.99027163735846
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127211263,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 309563,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Warracknabeal-Birchip Rd",
+        "eventId": 261222443,
+        "id": "ESTA:261222443",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Bushfire",
+        "created": "2026-12-28T05:50:00.000Z",
+        "updated": "2026-12-28T05:50:00.000Z",
+        "resources": 2,
+        "location": "Warracknabeal-Birchip Rd, Wilkur",
+        "cfaId": 309563,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.6722130202063,
+          -36.101924873921675
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127211322,
+        "feedType": "incident",
+        "source": "FIP",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 309565,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Sun Valley Rd",
+        "eventId": 261222446,
+        "id": "ESTA:261222446",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Building Fire",
+        "created": "2026-12-28T05:54:00.000Z",
+        "updated": "2026-12-28T05:54:00.000Z",
+        "resources": 0,
+        "location": "Sun Valley Rd, Falls Creek",
+        "cfaId": 309565,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.27910277079215,
+          -36.878351485610416
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127211338,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 628403,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261253908,
+        "id": "ESTA:261253908",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-28T05:54:34.000Z",
+        "updated": "2026-12-28T05:55:30.000Z",
+        "resources": 0,
+        "location": "Ballyrogan",
+        "sesId": 628403
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.17584027821667,
+          -37.4718451592747
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127211320,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 309564,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Mcgowan Dr",
+        "eventId": 261222445,
+        "id": "ESTA:261222445",
+        "suppress": false,
+        "category1": "Other",
+        "category2": "Other",
+        "created": "2026-12-28T05:53:00.000Z",
+        "updated": "2026-12-28T05:53:00.000Z",
+        "resources": 0,
+        "location": "Mcgowan Dr, Skye",
+        "cfaId": 309564,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.19941896017315,
+          -38.11558738923594
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127211366,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 628404,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261253909,
+        "id": "ESTA:261253909",
+        "suppress": false,
+        "category1": "Building Damage",
+        "category2": "Building Damage",
+        "created": "2026-12-28T05:56:30.000Z",
+        "updated": "2026-12-28T05:56:30.000Z",
+        "resources": 0,
+        "location": "Skye",
+        "sesId": 628404
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.19941896017315,
+          -38.11558738923594
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127211374,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/ESTA",
+        "sourceId": 127211374,
+        "sourceFeed": "esta-cad-event",
+        "sourceTitle": "Skye",
+        "eventId": "S261253910",
+        "id": "ESTA:261253910",
+        "suppress": false,
+        "category1": "Building Damage",
+        "category2": "Building Damage",
+        "created": "2026-12-28T05:56:46.000Z",
+        "updated": "2026-12-28T05:56:56.810Z",
+        "resources": 0,
+        "location": "Mcgowan Dr, Skye"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.19943113019698,
+          -38.11557776815692
         ]
       }
     },
@@ -28152,7 +28312,7 @@
         "category2": "Bushfire",
         "created": "2026-12-28T02:23:00.000Z",
         "updated": "2026-12-28T04:06:00.000Z",
-        "resources": 21,
+        "resources": 20,
         "location": "Fire-Warracknabeal - Batchia W, Warracknabeal",
         "size": "Small",
         "sizeFmt": "Small"
@@ -28210,7 +28370,7 @@
         "category2": "Bushfire",
         "created": "2026-12-28T04:50:00.000Z",
         "updated": "2026-12-28T05:06:00.000Z",
-        "resources": 2,
+        "resources": 1,
         "location": "Old Main Creek Rd, Main Ridge",
         "size": "Small",
         "sizeFmt": "Small"
@@ -28250,35 +28410,6 @@
         "coordinates": [
           144.9899062424452,
           -38.483943258595154
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Safe",
-        "cfaId": 309549,
-        "feedType": "incident",
-        "sourceOrg": "VIC/CFA",
-        "sourceId": 309549,
-        "sourceFeed": "cfa-incident",
-        "sourceTitle": "Anglesey St",
-        "eventId": 261222412,
-        "id": "ESTA:261222412",
-        "category1": "Fire",
-        "category2": "Bushfire",
-        "created": "2026-12-28T04:54:00.000Z",
-        "updated": "2026-12-28T05:09:00.000Z",
-        "resources": 0,
-        "location": "Anglesey St, Seymour",
-        "size": "Small",
-        "sizeFmt": "Small"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.13868459086248,
-          -37.03898436856371
         ]
       }
     },
@@ -28371,35 +28502,6 @@
     },
     {
       "properties": {
-        "status": "Not Yet Under Control",
-        "cfaId": 309557,
-        "feedType": "incident",
-        "sourceOrg": "VIC/CFA",
-        "sourceId": 309557,
-        "sourceFeed": "cfa-incident",
-        "sourceTitle": "Greens Rd",
-        "eventId": 261222431,
-        "id": "ESTA:261222431",
-        "category1": "Fire",
-        "category2": "Building Fire",
-        "created": "2026-12-28T05:26:00.000Z",
-        "updated": "2026-12-28T05:26:00.000Z",
-        "resources": 3,
-        "location": "Greens Rd, Dandenong South",
-        "size": "Small",
-        "sizeFmt": "Small"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.21039522184932,
-          -38.014409164885
-        ]
-      }
-    },
-    {
-      "properties": {
         "status": "On Scene",
         "cfaId": 309555,
         "feedType": "incident",
@@ -28430,7 +28532,94 @@
     },
     {
       "properties": {
+        "status": "Not Yet Under Control",
+        "cfaId": 309560,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 309560,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Buffalo Cr",
+        "eventId": 261222439,
+        "id": "ESTA:261222439",
+        "category1": "Fire",
+        "category2": "Building Fire",
+        "created": "2026-12-28T05:46:00.000Z",
+        "updated": "2026-12-28T05:46:00.000Z",
+        "resources": 4,
+        "location": "Buffalo Cr, Wyndham Vale",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.6071449472537,
+          -37.87380037779589
+        ]
+      }
+    },
+    {
+      "properties": {
         "status": "Responding",
+        "cfaId": 309561,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 309561,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "St Andrews Pl",
+        "eventId": 261222440,
+        "id": "ESTA:261222440",
+        "category1": "Other",
+        "category2": "Other",
+        "created": "2026-12-28T05:47:00.000Z",
+        "updated": "2026-12-28T05:47:00.000Z",
+        "resources": 0,
+        "location": "St Andrews Pl, Lake Gardens",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.81171702550557,
+          -37.54666955537225
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "cfaId": 309562,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 309562,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Greta Rd",
+        "eventId": 261222442,
+        "id": "ESTA:261222442",
+        "category1": "Fire",
+        "category2": "Building Fire",
+        "created": "2026-12-28T05:49:00.000Z",
+        "updated": "2026-12-28T05:49:00.000Z",
+        "resources": 3,
+        "location": "Greta Rd, Wangaratta",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.31116014168822,
+          -36.37207883132892
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Under Control",
         "cfaId": 309558,
         "feedType": "incident",
         "sourceOrg": "VIC/CFA",
@@ -28442,8 +28631,8 @@
         "category1": "Accident / Rescue",
         "category2": "Road Accident",
         "created": "2026-12-28T05:37:00.000Z",
-        "updated": "2026-12-28T05:38:00.000Z",
-        "resources": 3,
+        "updated": "2026-12-28T05:51:00.000Z",
+        "resources": 1,
         "location": "Truganina",
         "size": "Small",
         "sizeFmt": "Small"
@@ -28483,11 +28672,66 @@
           -37.87231473744841
         ]
       }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "sesId": 628399,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 628399,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261253903,
+        "id": "ESTA:261253903",
+        "category1": "Building Damage",
+        "category2": "Building Damage",
+        "created": "2026-12-28T05:30:41.000Z",
+        "updated": "2026-12-28T05:37:19.000Z",
+        "resources": 0,
+        "location": "Waterways"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.12783327449685,
+          -38.01136598311332
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "sesId": 628400,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 628400,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261253904,
+        "id": "ESTA:261253904",
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-28T05:32:19.000Z",
+        "updated": "2026-12-28T05:44:11.000Z",
+        "resources": 1,
+        "location": "Lavers Hill"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.3753345735485,
+          -38.68129378847527
+        ]
+      }
     }
   ],
   "properties": {
     "conditions": {
       "fdr": {
+        "Mallee": "HIGH",
         "East Gippsland": "NO FORECAST",
         "West and South Gippsland": "MODERATE",
         "North East": "MODERATE",
@@ -28495,10 +28739,10 @@
         "North Central": "MODERATE",
         "Northern Country": "MODERATE",
         "South West": "HIGH",
-        "Wimmera": "HIGH",
-        "Mallee": "HIGH"
+        "Wimmera": "HIGH"
       },
       "tfb": {
+        "Mallee": "NO - RESTRICTIONS MAY APPLY",
         "East Gippsland": "NO - RESTRICTIONS MAY APPLY",
         "West and South Gippsland": "NO - RESTRICTIONS MAY APPLY",
         "North East": "NO - RESTRICTIONS MAY APPLY",
@@ -28506,12 +28750,12 @@
         "North Central": "NO - RESTRICTIONS MAY APPLY",
         "Northern Country": "NO - RESTRICTIONS MAY APPLY",
         "South West": "NO - RESTRICTIONS MAY APPLY",
-        "Wimmera": "NO - RESTRICTIONS MAY APPLY",
-        "Mallee": "NO - RESTRICTIONS MAY APPLY"
+        "Wimmera": "NO - RESTRICTIONS MAY APPLY"
       },
       "forecasts": [
         {
           "fdr": {
+            "Mallee": "HIGH",
             "East Gippsland": "NO FORECAST",
             "West and South Gippsland": "MODERATE",
             "North East": "MODERATE",
@@ -28519,10 +28763,10 @@
             "North Central": "MODERATE",
             "Northern Country": "MODERATE",
             "South West": "HIGH",
-            "Wimmera": "HIGH",
-            "Mallee": "HIGH"
+            "Wimmera": "HIGH"
           },
           "tfb": {
+            "Mallee": "NO - RESTRICTIONS MAY APPLY",
             "East Gippsland": "NO - RESTRICTIONS MAY APPLY",
             "West and South Gippsland": "NO - RESTRICTIONS MAY APPLY",
             "North East": "NO - RESTRICTIONS MAY APPLY",
@@ -28530,8 +28774,7 @@
             "North Central": "NO - RESTRICTIONS MAY APPLY",
             "Northern Country": "NO - RESTRICTIONS MAY APPLY",
             "South West": "NO - RESTRICTIONS MAY APPLY",
-            "Wimmera": "NO - RESTRICTIONS MAY APPLY",
-            "Mallee": "NO - RESTRICTIONS MAY APPLY"
+            "Wimmera": "NO - RESTRICTIONS MAY APPLY"
           },
           "date": "2026-12-27T13:00:00.000Z",
           "heat": {
@@ -28712,7 +28955,7 @@
       }
     },
     "notices": [],
-    "lastUpdated": "2026-12-28T05:45:25.615Z",
-    "featureCount": 207
+    "lastUpdated": "2026-12-28T05:57:06.993Z",
+    "featureCount": 215
   }
 }

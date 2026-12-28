@@ -3,47 +3,47 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1059581,
+      "id": 1059629,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          138.71126300000003,
-          -34.75639100000001
+          138.885493,
+          -34.35714999999999
         ]
       },
       "properties": {
-        "objectid": 1059581,
-        "ident": "F2612280058",
-        "atom_id": "F2612280058-2026-12-28T14:46:05+10:30",
-        "title": "GRASS FIRE : GREENWITH",
-        "sent": 1798431365000,
-        "updated": 1798431365000,
-        "effective": 1798431365000,
+        "objectid": 1059629,
+        "ident": "F2612280061",
+        "atom_id": "F2612280061-2026-12-28T15:03:38+10:30",
+        "title": "STRUCTURE FIRE : KAPUNDA",
+        "sent": 1798432418000,
+        "updated": 1798432418000,
+        "effective": 1798432418000,
         "expires": null,
-        "inc_name": "GREENWITH",
-        "location": "RIFLE RANGE, GREENWITH",
+        "inc_name": "KAPUNDA",
+        "location": "HAWKERS CREEK, KAPUNDA",
         "inc_level": 1,
         "inc_status": "Going",
         "warn_level": "Incident",
-        "event": "Grass Fire",
+        "event": "Structure Fire",
         "cat": "Fire",
-        "sub_cat": "Grass Fire",
+        "sub_cat": "Structure Fire",
         "authority": "South Australian Country Fire Service",
-        "fbd": "MOUNT LOFTY RANGES",
+        "fbd": "MID NORTH",
         "cta": null,
-        "headline": "GREENWITH : GRASS FIRE",
+        "headline": "KAPUNDA : STRUCTURE FIRE",
         "instruct": "An incident has occurred. Stay up to date in case the situation changes",
         "sender_name": "South Australian Country Fire Service",
         "response_type": "Monitor",
         "web": "https://www.cfs.sa.gov.au/incidents",
-        "lat": -34.756391,
-        "long": 138.711263,
-        "incs": "F-261228-0058 Greenwith, Rifle Range Rd (Grass Fire)"
+        "lat": -34.357150000000004,
+        "long": 138.885493,
+        "incs": "F-261228-0061 KAPUNDA, HAWKERS CREEK RD (STRUCTURE FIRE)"
       }
     },
     {
       "type": "Feature",
-      "id": 1059582,
+      "id": 1059630,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -52,7 +52,7 @@
         ]
       },
       "properties": {
-        "objectid": 1059582,
+        "objectid": 1059630,
         "ident": "F2612280057",
         "atom_id": "F2612280057-2026-12-28T14:13:23+10:30",
         "title": "STRUCTURE FIRE : COONALPYN",
@@ -83,47 +83,47 @@
     },
     {
       "type": "Feature",
-      "id": 1059583,
+      "id": 1059631,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          138.885493,
-          -34.35714999999999
+          138.71126300000003,
+          -34.75639100000001
         ]
       },
       "properties": {
-        "objectid": 1059583,
-        "ident": "F2612280061",
-        "atom_id": "F2612280061-2026-12-28T15:03:38+10:30",
-        "title": "STRUCTURE FIRE : KAPUNDA",
-        "sent": 1798432418000,
-        "updated": 1798432418000,
-        "effective": 1798432418000,
+        "objectid": 1059631,
+        "ident": "F2612280058",
+        "atom_id": "F2612280058-2026-12-28T14:46:05+10:30",
+        "title": "GRASS FIRE : GREENWITH",
+        "sent": 1798431365000,
+        "updated": 1798431365000,
+        "effective": 1798431365000,
         "expires": null,
-        "inc_name": "KAPUNDA",
-        "location": "HAWKERS CREEK, KAPUNDA",
+        "inc_name": "GREENWITH",
+        "location": "RIFLE RANGE, GREENWITH",
         "inc_level": 1,
         "inc_status": "Going",
         "warn_level": "Incident",
-        "event": "Structure Fire",
+        "event": "Grass Fire",
         "cat": "Fire",
-        "sub_cat": "Structure Fire",
+        "sub_cat": "Grass Fire",
         "authority": "South Australian Country Fire Service",
-        "fbd": "MID NORTH",
+        "fbd": "MOUNT LOFTY RANGES",
         "cta": null,
-        "headline": "KAPUNDA : STRUCTURE FIRE",
+        "headline": "GREENWITH : GRASS FIRE",
         "instruct": "An incident has occurred. Stay up to date in case the situation changes",
         "sender_name": "South Australian Country Fire Service",
         "response_type": "Monitor",
         "web": "https://www.cfs.sa.gov.au/incidents",
-        "lat": -34.357150000000004,
-        "long": 138.885493,
-        "incs": "F-261228-0061 Kapunda, Hawkers Creek Rd (Structure Fire)"
+        "lat": -34.756391,
+        "long": 138.711263,
+        "incs": "F-261228-0058 Greenwith, Rifle Range Rd (Grass Fire)"
       }
     },
     {
       "type": "Feature",
-      "id": 1059584,
+      "id": 1059632,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -132,7 +132,7 @@
         ]
       },
       "properties": {
-        "objectid": 1059584,
+        "objectid": 1059632,
         "ident": "F2612190085",
         "atom_id": "F2612190085-2026-12-19T14:58:30+10:30",
         "title": "GRASS FIRE : BRIMBAGO",
@@ -163,7 +163,7 @@
     },
     {
       "type": "Feature",
-      "id": 1059585,
+      "id": 1059633,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -172,7 +172,7 @@
         ]
       },
       "properties": {
-        "objectid": 1059585,
+        "objectid": 1059633,
         "ident": "F2612240078",
         "atom_id": "F2612240078-2026-12-24T15:42:13+10:30",
         "title": "GRASS FIRE : ROBE",
@@ -203,7 +203,7 @@
     },
     {
       "type": "Feature",
-      "id": 1059586,
+      "id": 1059634,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -212,7 +212,7 @@
         ]
       },
       "properties": {
-        "objectid": 1059586,
+        "objectid": 1059634,
         "ident": "F2612260065",
         "atom_id": "F2612260065-2026-12-26T15:07:30+10:30",
         "title": "Grass fire : CASSINI",
@@ -243,7 +243,7 @@
     },
     {
       "type": "Feature",
-      "id": 1059587,
+      "id": 1059635,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -252,7 +252,7 @@
         ]
       },
       "properties": {
-        "objectid": 1059587,
+        "objectid": 1059635,
         "ident": "F2612160173",
         "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
         "title": "GRASS FIRE : OOLDEA",
@@ -283,7 +283,7 @@
     },
     {
       "type": "Feature",
-      "id": 1059588,
+      "id": 1059636,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -292,7 +292,7 @@
         ]
       },
       "properties": {
-        "objectid": 1059588,
+        "objectid": 1059636,
         "ident": "F2612110115",
         "atom_id": "F2612110115-2026-12-11T16:28:45+10:30",
         "title": "GRASS FIRE : BLACKFELLOWS CAVES",
