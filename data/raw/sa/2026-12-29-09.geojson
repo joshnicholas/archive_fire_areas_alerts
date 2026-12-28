@@ -1,0 +1,325 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1064390,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.25419599999998,
+          -35.69428499999998
+        ]
+      },
+      "properties": {
+        "objectid": 1064390,
+        "ident": "F2612260065",
+        "atom_id": "F2612260065-2026-12-26T15:07:30+10:30",
+        "title": "Grass fire : CASSINI",
+        "sent": 1798259850000,
+        "updated": 1798259850000,
+        "effective": 1798259850000,
+        "expires": null,
+        "inc_name": "CASSINI",
+        "location": "BARK HUT, CASSINI",
+        "inc_level": 1,
+        "inc_status": "Controlled",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "KANGAROO ISLAND",
+        "cta": null,
+        "headline": "CASSINI : Grass fire",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -35.694285,
+        "long": 137.254196,
+        "incs": "F-261226-0065 Cassini, Bark Hut Rd (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1064391,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.473744,
+          -37.95082100000002
+        ]
+      },
+      "properties": {
+        "objectid": 1064391,
+        "ident": "F2612110115",
+        "atom_id": "F2612110115-2026-12-11T16:28:45+10:30",
+        "title": "GRASS FIRE : BLACKFELLOWS CAVES",
+        "sent": 1796968725000,
+        "updated": 1796968725000,
+        "effective": 1796968725000,
+        "expires": null,
+        "inc_name": "BLACKFELLOWS CAVES",
+        "location": "COASTAL, BLACKFELLOWS CAVES",
+        "inc_level": 1,
+        "inc_status": "Controlled",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "LOWER SOUTH EAST",
+        "cta": null,
+        "headline": "BLACKFELLOWS CAVES : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -37.950821,
+        "long": 140.473744,
+        "incs": "F-261211-0115 Blackfellows Caves, Coastal Rd (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1064384,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.716453,
+          -35.134371999999985
+        ]
+      },
+      "properties": {
+        "objectid": 1064384,
+        "ident": "F2612290054",
+        "atom_id": "F2612290054-2026-12-29T10:10:51+10:30",
+        "title": "GRASS FIRE : EDITHBURGH",
+        "sent": 1798501251000,
+        "updated": 1798501251000,
+        "effective": 1798501251000,
+        "expires": null,
+        "inc_name": "EDITHBURGH",
+        "location": "HEEL RD / WATTLE POINT RD, EDITHBURGH",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "YORKE PENINSULA",
+        "cta": null,
+        "headline": "EDITHBURGH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -35.134372000000006,
+        "long": 137.716453,
+        "incs": "F-261229-0054 EDITHBURGH, HEEL RD / WATTLE POINT RD  (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1064385,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.68566499999997,
+          -34.770714999999996
+        ]
+      },
+      "properties": {
+        "objectid": 1064385,
+        "ident": "F2612290053",
+        "atom_id": "F2612290053-2026-12-29T09:52:15+10:30",
+        "title": "GRASS FIRE : SALISBURY HEIGHTS",
+        "sent": 1798500135000,
+        "updated": 1798500135000,
+        "effective": 1798500135000,
+        "expires": null,
+        "inc_name": "SALISBURY HEIGHTS",
+        "location": "BOWEY AV / GREEN VALLEY DR, SALISBURY HEIGHTS",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "ADELAIDE METROPOLITAN",
+        "cta": null,
+        "headline": "SALISBURY HEIGHTS : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.770714999999996,
+        "long": 138.685665,
+        "incs": "F-261229-0053 SALISBURY HEIGHTS, BOWEY AV / GREEN VALLEY DR  (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1064386,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.71126300000003,
+          -34.75639100000001
+        ]
+      },
+      "properties": {
+        "objectid": 1064386,
+        "ident": "F2612280058",
+        "atom_id": "F2612280058-2026-12-28T14:46:05+10:30",
+        "title": "GRASS FIRE : GREENWITH",
+        "sent": 1798431365000,
+        "updated": 1798431365000,
+        "effective": 1798431365000,
+        "expires": null,
+        "inc_name": "GREENWITH",
+        "location": "RIFLE RANGE, GREENWITH",
+        "inc_level": 1,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MOUNT LOFTY RANGES",
+        "cta": null,
+        "headline": "GREENWITH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.756391,
+        "long": 138.711263,
+        "incs": "F-261228-0058 GREENWITH, RIFLE RANGE RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1064387,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.692269,
+          -34.544556
+        ]
+      },
+      "properties": {
+        "objectid": 1064387,
+        "ident": "F2612290009",
+        "atom_id": "F2612290009-2026-12-29T01:36:36+10:30",
+        "title": "Grass fire : KANGAROO FLAT",
+        "sent": 1798470396000,
+        "updated": 1798470396000,
+        "effective": 1798470396000,
+        "expires": null,
+        "inc_name": "KANGAROO FLAT",
+        "location": "MUDLA WIRRA, KANGAROO FLAT",
+        "inc_level": 1,
+        "inc_status": "Controlled",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MID NORTH",
+        "cta": null,
+        "headline": "KANGAROO FLAT : Grass fire",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.544556,
+        "long": 138.692269,
+        "incs": "F-261229-0009 Kangaroo Flat, Mudla Wirra Rd (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1064388,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.60351500000002,
+          -31.528458
+        ]
+      },
+      "properties": {
+        "objectid": 1064388,
+        "ident": "F2612270082",
+        "atom_id": "F2612270082-2026-12-27T15:55:09+10:30",
+        "title": "GRASS FIRE : FLINDERS RANGES",
+        "sent": 1798349109000,
+        "updated": 1798349109000,
+        "effective": 1798349109000,
+        "expires": null,
+        "inc_name": "FLINDERS RANGES",
+        "location": "WILPENA POUND RESORT, FLINDERS RANGES",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "FLINDERS",
+        "cta": null,
+        "headline": "FLINDERS RANGES : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -31.528458,
+        "long": 138.603515,
+        "incs": "F-261227-0082 Flinders Ranges, Wilpena Pound Resort  (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1064389,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.33489999999995,
+          -29.916600000000017
+        ]
+      },
+      "properties": {
+        "objectid": 1064389,
+        "ident": "F2612160173",
+        "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
+        "title": "GRASS FIRE : OOLDEA",
+        "sent": 1797416908000,
+        "updated": 1797416908000,
+        "effective": 1797416908000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "OOLDEA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -29.9166,
+        "long": 131.3349,
+        "incs": "F-261216-0173 Ooldea,   (Grass Fire)"
+      }
+    }
+  ]
+}
