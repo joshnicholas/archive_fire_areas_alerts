@@ -1,0 +1,365 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1065092,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.663503,
+          -34.655107999999984
+        ]
+      },
+      "properties": {
+        "objectid": 1065092,
+        "ident": "F2612290121",
+        "atom_id": "F2612290121-2026-12-29T14:03:18+10:30",
+        "title": "GRASS FIRE : NILDOTTIE",
+        "sent": 1798515198000,
+        "updated": 1798515198000,
+        "effective": 1798515198000,
+        "expires": null,
+        "inc_name": "NILDOTTIE",
+        "location": "HUNTER, NILDOTTIE",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": null,
+        "headline": "NILDOTTIE : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.655108,
+        "long": 139.663503,
+        "incs": "F-261229-0121 NILDOTTIE, HUNTER RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1065093,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.58466999999996,
+          -34.884990000000016
+        ]
+      },
+      "properties": {
+        "objectid": 1065093,
+        "ident": "F2612290120",
+        "atom_id": "F2612290120-2026-12-29T14:03:10+10:30",
+        "title": "STRUCTURE FIRE : PROSPECT",
+        "sent": 1798515190000,
+        "updated": 1798515190000,
+        "effective": 1798515190000,
+        "expires": null,
+        "inc_name": "PROSPECT",
+        "location": "WINTER, PROSPECT",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Structure Fire",
+        "cat": "Fire",
+        "sub_cat": "Structure Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "ADELAIDE METROPOLITAN",
+        "cta": null,
+        "headline": "PROSPECT : STRUCTURE FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.88499,
+        "long": 138.58467,
+        "incs": "F-261229-0120 PROSPECT, WINTER TCE (STRUCTURE FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1065094,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.61992599999996,
+          -34.557140000000004
+        ]
+      },
+      "properties": {
+        "objectid": 1065094,
+        "ident": "F2612290118",
+        "atom_id": "F2612290118-2026-12-29T13:57:36+10:30",
+        "title": "GRASS FIRE : SWAN REACH",
+        "sent": 1798514856000,
+        "updated": 1798514856000,
+        "effective": 1798514856000,
+        "expires": null,
+        "inc_name": "SWAN REACH",
+        "location": "STOTT, SWAN REACH",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": null,
+        "headline": "SWAN REACH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.55714,
+        "long": 139.619926,
+        "incs": "F-261229-0118 SWAN REACH, STOTT HWY (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1065095,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.257967,
+          -35.51478500000002
+        ]
+      },
+      "properties": {
+        "objectid": 1065095,
+        "ident": "F2612290109",
+        "atom_id": "F2612290109-2026-12-29T13:43:50+10:30-20261229134545",
+        "title": "GRASS FIRE : WIRRINA COVE",
+        "sent": 1798514976000,
+        "updated": 1798514976000,
+        "effective": 1798514976000,
+        "expires": 1798517700000,
+        "inc_name": "WIRRINA COVE",
+        "location": "MAIN SOUTH, WIRRINA COVE",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Advice",
+        "event": "grass fire",
+        "cat": "Fire",
+        "sub_cat": "grass fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MOUNT LOFTY RANGES",
+        "cta": "Incident Notification",
+        "headline": "Advice:Bushfire WIRRINA COVE - Incident Notification",
+        "instruct": "Incident Notification",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Prepare",
+        "web": "https://data.eso.sa.gov.au/notifications/prod/CFS-Bushfire-Advice-Incident-Notification-Wirrina-Cove-20261229134545.html",
+        "lat": -35.514784999999996,
+        "long": 138.257967,
+        "incs": "F-261229-0109 Wirrina Cove, Main South Rd (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1065096,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.61927500000002,
+          -33.965913
+        ]
+      },
+      "properties": {
+        "objectid": 1065096,
+        "ident": "F2612290093",
+        "atom_id": "F2612290093-2026-12-29T13:10:21+10:30",
+        "title": "GRASS FIRE : WALLAROO",
+        "sent": 1798512021000,
+        "updated": 1798512021000,
+        "effective": 1798512021000,
+        "expires": null,
+        "inc_name": "WALLAROO",
+        "location": "SPENCER, WALLAROO",
+        "inc_level": 1,
+        "inc_status": "Contained",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "YORKE PENINSULA",
+        "cta": null,
+        "headline": "WALLAROO : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -33.965913,
+        "long": 137.61927500000002,
+        "incs": "F-261229-0093 WALLAROO, SPENCER HWY (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1065097,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.69621199999995,
+          -34.62421999999998
+        ]
+      },
+      "properties": {
+        "objectid": 1065097,
+        "ident": "F2612290102",
+        "atom_id": "F2612290102-2026-12-29T13:31:31+10:30",
+        "title": "Grass fire : HILLIER",
+        "sent": 1798513291000,
+        "updated": 1798513291000,
+        "effective": 1798513291000,
+        "expires": null,
+        "inc_name": "HILLIER",
+        "location": "PEARSON, HILLIER",
+        "inc_level": 1,
+        "inc_status": "Contained",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MOUNT LOFTY RANGES",
+        "cta": null,
+        "headline": "HILLIER : Grass fire",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.62422,
+        "long": 138.696212,
+        "incs": "F-261229-0102 Hillier, Pearson Rd (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1065098,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.65594899999996,
+          -34.115196000000026
+        ]
+      },
+      "properties": {
+        "objectid": 1065098,
+        "ident": "F2612290092",
+        "atom_id": "F2612290092-2026-12-29T13:05:53+10:30",
+        "title": "GRASS FIRE : MORGAN",
+        "sent": 1798511753000,
+        "updated": 1798511753000,
+        "effective": 1798511753000,
+        "expires": null,
+        "inc_name": "MORGAN",
+        "location": "PELICAN POINT, MORGAN",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "RIVERLAND",
+        "cta": null,
+        "headline": "MORGAN : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.115196,
+        "long": 139.655949,
+        "incs": "F-261229-0092 MORGAN, PELICAN POINT RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1065099,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.25419599999998,
+          -35.69428499999998
+        ]
+      },
+      "properties": {
+        "objectid": 1065099,
+        "ident": "F2612260065",
+        "atom_id": "F2612260065-2026-12-26T15:07:30+10:30",
+        "title": "GRASS FIRE : CASSINI",
+        "sent": 1798259850000,
+        "updated": 1798259850000,
+        "effective": 1798259850000,
+        "expires": null,
+        "inc_name": "CASSINI",
+        "location": "BARK HUT, CASSINI",
+        "inc_level": 1,
+        "inc_status": "Controlled",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "KANGAROO ISLAND",
+        "cta": null,
+        "headline": "CASSINI : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -35.694285,
+        "long": 137.254196,
+        "incs": "F-261226-0065 CASSINI, BARK HUT RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1065100,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.33489999999995,
+          -29.916600000000017
+        ]
+      },
+      "properties": {
+        "objectid": 1065100,
+        "ident": "F2612160173",
+        "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
+        "title": "GRASS FIRE : OOLDEA",
+        "sent": 1797416908000,
+        "updated": 1797416908000,
+        "effective": 1797416908000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "OOLDEA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -29.9166,
+        "long": 131.3349,
+        "incs": "F-261216-0173 Ooldea,   (Grass Fire)"
+      }
+    }
+  ]
+}
