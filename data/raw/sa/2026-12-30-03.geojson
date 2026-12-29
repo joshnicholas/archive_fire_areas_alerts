@@ -3,25 +3,25 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1068575,
+      "id": 1068596,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          138.672458,
-          -34.70186699999999
+          138.673047,
+          -34.698414000000014
         ]
       },
       "properties": {
-        "objectid": 1068575,
-        "ident": "F2612300003",
-        "atom_id": "F2612300003-2026-12-30T04:02:25+10:30",
+        "objectid": 1068596,
+        "ident": "F2612300004",
+        "atom_id": "F2612300004-2026-12-30T04:15:07+10:30",
         "title": "RUBBISH OR WASTE : ELIZABETH NORTH",
-        "sent": 1798565545000,
-        "updated": 1798565545000,
-        "effective": 1798565545000,
+        "sent": 1798566307000,
+        "updated": 1798566307000,
+        "effective": 1798566307000,
         "expires": null,
         "inc_name": "ELIZABETH NORTH",
-        "location": "AMPORT, ELIZABETH NORTH",
+        "location": "TISBURY, ELIZABETH NORTH",
         "inc_level": 1,
         "inc_status": "Going",
         "warn_level": "Incident",
@@ -36,14 +36,14 @@
         "sender_name": "South Australian Metropolitan Fire Service",
         "response_type": "Monitor",
         "web": "https://www.cfs.sa.gov.au/incidents",
-        "lat": -34.701867,
-        "long": 138.672458,
-        "incs": "F-261230-0003 ELIZABETH NORTH, AMPORT ST (RUBBISH OR WASTE)"
+        "lat": -34.698414,
+        "long": 138.673047,
+        "incs": "F-261230-0004 ELIZABETH NORTH, TISBURY ST (RUBBISH OR WASTE)"
       }
     },
     {
       "type": "Feature",
-      "id": 1068576,
+      "id": 1068597,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -52,7 +52,7 @@
         ]
       },
       "properties": {
-        "objectid": 1068576,
+        "objectid": 1068597,
         "ident": "F2612290118",
         "atom_id": "F2612290118-2026-12-29T13:57:36+10:30",
         "title": "GRASS FIRE : SWAN REACH",
@@ -83,47 +83,7 @@
     },
     {
       "type": "Feature",
-      "id": 1068577,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          137.25419599999998,
-          -35.69428499999998
-        ]
-      },
-      "properties": {
-        "objectid": 1068577,
-        "ident": "F2612260065",
-        "atom_id": "F2612260065-2026-12-26T15:07:30+10:30",
-        "title": "GRASS FIRE : CASSINI",
-        "sent": 1798259850000,
-        "updated": 1798259850000,
-        "effective": 1798259850000,
-        "expires": null,
-        "inc_name": "CASSINI",
-        "location": "BARK HUT, CASSINI",
-        "inc_level": 1,
-        "inc_status": "Safe",
-        "warn_level": "Incident",
-        "event": "Grass Fire",
-        "cat": "Fire",
-        "sub_cat": "Grass Fire",
-        "authority": "South Australian Country Fire Service",
-        "fbd": "KANGAROO ISLAND",
-        "cta": null,
-        "headline": "CASSINI : GRASS FIRE",
-        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
-        "sender_name": "South Australian Country Fire Service",
-        "response_type": "Monitor",
-        "web": "https://www.cfs.sa.gov.au/incidents",
-        "lat": -35.694285,
-        "long": 137.254196,
-        "incs": "F-261226-0065 CASSINI, BARK HUT RD (GRASS FIRE)"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1068578,
+      "id": 1068598,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -132,7 +92,7 @@
         ]
       },
       "properties": {
-        "objectid": 1068578,
+        "objectid": 1068598,
         "ident": "F2612290109",
         "atom_id": "F2612290109-2026-12-29T13:42:02+10:30",
         "title": "GRASS FIRE : WIRRINA COVE",
@@ -163,7 +123,47 @@
     },
     {
       "type": "Feature",
-      "id": 1068579,
+      "id": 1068599,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.25419599999998,
+          -35.69428499999998
+        ]
+      },
+      "properties": {
+        "objectid": 1068599,
+        "ident": "F2612260065",
+        "atom_id": "F2612260065-2026-12-26T15:07:30+10:30",
+        "title": "GRASS FIRE : CASSINI",
+        "sent": 1798259850000,
+        "updated": 1798259850000,
+        "effective": 1798259850000,
+        "expires": null,
+        "inc_name": "CASSINI",
+        "location": "BARK HUT, CASSINI",
+        "inc_level": 1,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "KANGAROO ISLAND",
+        "cta": null,
+        "headline": "CASSINI : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -35.694285,
+        "long": 137.254196,
+        "incs": "F-261226-0065 CASSINI, BARK HUT RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1068600,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -172,7 +172,7 @@
         ]
       },
       "properties": {
-        "objectid": 1068579,
+        "objectid": 1068600,
         "ident": "F2612290118",
         "atom_id": "F2612290118-2026-12-29T20:28:47+10:30-20261229203729",
         "title": "GRASS FIRE : SWAN REACH",
@@ -203,7 +203,7 @@
     },
     {
       "type": "Feature",
-      "id": 1068580,
+      "id": 1068601,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -212,7 +212,7 @@
         ]
       },
       "properties": {
-        "objectid": 1068580,
+        "objectid": 1068601,
         "ident": "F2612290144",
         "atom_id": "F2612290144-2026-12-29T14:55:25+10:30",
         "title": "GRASS FIRE : GAWLER RIVER",
@@ -243,7 +243,7 @@
     },
     {
       "type": "Feature",
-      "id": 1068581,
+      "id": 1068602,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -252,7 +252,7 @@
         ]
       },
       "properties": {
-        "objectid": 1068581,
+        "objectid": 1068602,
         "ident": "F2612160173",
         "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
         "title": "GRASS FIRE : OOLDEA",

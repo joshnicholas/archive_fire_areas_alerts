@@ -16344,6 +16344,25 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.07690100000002,
+          -34.02899499999995
+        ]
+      },
+      "properties": {
+        "title": "Waratah St, Kirrawee",
+        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
+        "category": "Advice",
+        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/692207",
+        "guid_isPermaLink": "true",
+        "pubDate": "29/12/2026 5:49:00 PM",
+        "description": "ALERT LEVEL: Advice <br />LOCATION: Waratah St, Kirrawee, NSW 2232 <br />COUNCIL AREA: Sutherland <br />STATUS: Not yet controlled <br />TYPE: Bush Fire <br />FIRE: Yes <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Fire and Rescue NSW <br />UPDATED: 30 Dec 2026 04:49"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "GeometryCollection",
         "geometries": [
           {
@@ -16589,6 +16608,25 @@
         "guid_isPermaLink": "true",
         "pubDate": "29/12/2026 8:28:00 AM",
         "description": "ALERT LEVEL: Not Applicable <br />LOCATION: COTSWOLD RD, MATHOURA 2710 <br />COUNCIL AREA: Murray River <br />STATUS: Under control <br />TYPE: Haystack fire <br />FIRE: Yes <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 29 Dec 2026 19:28"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.83392200000003,
+          -33.83668499999993
+        ]
+      },
+      "properties": {
+        "title": "DELAWARE RD, HORSLEY PARK",
+        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
+        "category": "Not Applicable",
+        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/692206",
+        "guid_isPermaLink": "true",
+        "pubDate": "29/12/2026 5:47:00 PM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: DELAWARE RD, HORSLEY PARK 2175 <br />COUNCIL AREA: Fairfield <br />STATUS: Responding <br />TYPE: Structure Fire <br />FIRE: Yes <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 30 Dec 2026 04:47"
       }
     },
     {
@@ -17027,25 +17065,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          149.98793000000012,
-          -33.45312999999993
-        ]
-      },
-      "properties": {
-        "title": "GREAT WESTERN HWY, MOUNT LAMBIE",
-        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
-        "category": "Not Applicable",
-        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/692200",
-        "guid_isPermaLink": "true",
-        "pubDate": "29/12/2026 5:01:00 PM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: GREAT WESTERN HWY, MOUNT LAMBIE 2790 <br />COUNCIL AREA: Lithgow <br />STATUS: Under control <br />TYPE: MVA/Transport <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 30 Dec 2026 04:01"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           143.56616900000006,
           -34.61110099999996
         ]
@@ -17153,25 +17172,6 @@
         "guid_isPermaLink": "true",
         "pubDate": "29/12/2026 9:30:00 AM",
         "description": "ALERT LEVEL: Not Applicable <br />LOCATION: THE GIPPS WAY, CONDOBOLIN 2877 <br />COUNCIL AREA: Lachlan <br />STATUS: Being controlled <br />TYPE: Truck Fire <br />FIRE: Yes <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 29 Dec 2026 20:30"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.53340900000012,
-          -33.06501599999996
-        ]
-      },
-      "properties": {
-        "title": "WANGI RD, MYUNA BAY",
-        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
-        "category": "Not Applicable",
-        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/692205",
-        "guid_isPermaLink": "true",
-        "pubDate": "29/12/2026 5:32:00 PM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: WANGI RD, MYUNA BAY 2264 <br />COUNCIL AREA: Lake Macquarie <br />STATUS: Responding <br />TYPE: MVA/Transport <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 30 Dec 2026 04:32"
       }
     },
     {

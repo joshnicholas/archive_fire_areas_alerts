@@ -6,6 +6,59 @@
           {
             "geometry": {
               "coordinates": [
+                115.342206,
+                -33.653281
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-active-alarm",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "BUSSELTON"
+      ],
+      "start-date-time": "2026-12-30T01:49:35.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_other",
+      "lga": [
+        "CITY OF BUSSELTON"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-30T01:49:47.000+08:00",
+      "published-date-time": "2026-12-30T01:51:04.130+08:00",
+      "dfes-regions": [
+        "LOWER SOUTH WEST"
+      ],
+      "incident-type": "Other Incident",
+      "incident-icon": "ew-other-active-alarm",
+      "incident-status": "Responding",
+      "cad-id": "837380",
+      "name": "Active Alarm",
+      "location": {
+        "latitude": -33.653281,
+        "value": "BUSSELTON",
+        "longitude": 115.342206
+      },
+      "id": "6b33f305d37cf93f8274e73b",
+      "event": "6b33f304d37cf93f8274e733",
+      "updatedAt": "2026-12-29T17:51:05.166Z",
+      "issued-date-time": "2026-12-30T01:49:47.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
                 115.85059,
                 -32.20991
               ],
@@ -33,8 +86,8 @@
         "CITY OF KWINANA"
       ],
       "publishing-status": "Published",
-      "updated-date-time": "2026-12-30T01:43:30.000+08:00",
-      "published-date-time": "2026-12-30T01:44:56.058+08:00",
+      "updated-date-time": "2026-12-30T01:44:15.000+08:00",
+      "published-date-time": "2026-12-30T01:45:39.784+08:00",
       "dfes-regions": [
         "METRO SOUTH COASTAL"
       ],
@@ -55,8 +108,8 @@
       },
       "id": "6b33f194d37cf93f8274e71a",
       "event": "6b33f193d37cf93f8274e70a",
-      "updatedAt": "2026-12-29T17:44:57.139Z",
-      "issued-date-time": "2026-12-30T01:43:30.000+08:00"
+      "updatedAt": "2026-12-29T17:45:40.288Z",
+      "issued-date-time": "2026-12-30T01:44:15.000+08:00"
     },
     {
       "geo-source": {

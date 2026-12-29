@@ -1681,6 +1681,38 @@
       }
     },
     {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127233812,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310139,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Pipers Creek Rd",
+        "eventId": 261223534,
+        "id": "ESTA:261223534",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Building Fire",
+        "created": "2026-12-29T17:48:00.000Z",
+        "updated": "2026-12-29T17:48:00.000Z",
+        "resources": 0,
+        "location": "Pipers Creek Rd, Kyneton",
+        "cfaId": 310139,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.47642571950374,
+          -37.24526083685404
+        ]
+      }
+    },
+    {
       "type": "Feature",
       "properties": {
         "status": "Warning",
@@ -3538,35 +3570,6 @@
     },
     {
       "properties": {
-        "status": "Safe",
-        "cfaId": 310130,
-        "feedType": "incident",
-        "sourceOrg": "VIC/CFA",
-        "sourceId": 310130,
-        "sourceFeed": "cfa-incident",
-        "sourceTitle": "Harry Goods Rd",
-        "eventId": 261223509,
-        "id": "ESTA:261223509",
-        "category1": "Fire",
-        "category2": "Bushfire",
-        "created": "2026-12-29T15:40:00.000Z",
-        "updated": "2026-12-29T16:47:00.000Z",
-        "resources": 0,
-        "location": "Harry Goods Rd, Winslow",
-        "size": "Small",
-        "sizeFmt": "Small"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.48478871381747,
-          -38.24389046583219
-        ]
-      }
-    },
-    {
-      "properties": {
         "status": "Responding",
         "cfaId": 310138,
         "feedType": "incident",
@@ -5066,7 +5069,7 @@
       }
     },
     "notices": [],
-    "lastUpdated": "2026-12-29T17:45:20.276Z",
+    "lastUpdated": "2026-12-29T17:51:40.443Z",
     "featureCount": 261
   }
 }
