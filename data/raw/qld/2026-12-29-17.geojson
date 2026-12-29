@@ -1,0 +1,247 @@
+{
+  "type": "FeatureCollection",
+  "name": "QFDWarnings",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:3857"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16056333.956442984,
+          -2220370.3361933483
+        ]
+      },
+      "properties": {
+        "OBJECTID": 62271,
+        "UniqueID": "QF1-26-177872",
+        "WarningTitle": "Information - LYNDHURST",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "LYNDHURST",
+        "CurrentStatus": "Patrolled",
+        "Location": "Kennedy Developmental Rd & Dulthara Rd",
+        "Jurisdiction": "1 Northern Region",
+        "Latitude": -19.554847,
+        "Longitude": 144.236502,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "LYNDHURST",
+        "ItemDateTimeUTM": "20261226192948",
+        "ItemDateTimeLocal_ISO": "2026-12-27T05:29:48+10:00",
+        "PublishDateLocal_ISO": "2026-12-29T17:40:56+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-28T05:29:48+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13701967",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "*LU* BLACKBRAES NP",
+        "Location_Name": "SMOKE VISIBLE FROM LOOKOUT",
+        "Cross_Street": null,
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16507184.684644682,
+          -3324043.8498240104
+        ]
+      },
+      "properties": {
+        "OBJECTID": 62282,
+        "UniqueID": "QF3-26-177892",
+        "WarningTitle": "Information - DIRRANBANDI",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "DIRRANBANDI",
+        "CurrentStatus": "Going",
+        "Location": "Saint George Dirranbandi Rd",
+        "Jurisdiction": "3 South Western Region",
+        "Latitude": -28.593777,
+        "Longitude": 148.286563,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "DIRRANBANDI",
+        "ItemDateTimeUTM": "20261226200116",
+        "ItemDateTimeLocal_ISO": "2026-12-27T06:01:16+10:00",
+        "PublishDateLocal_ISO": "2026-12-29T17:40:57+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-28T06:01:16+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13701986",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "MANURE PILE SELF COMBUSTED",
+        "Location_Name": "CASTLEREAGH HWY",
+        "Cross_Street": "NARINE RD/RAILWAY ST",
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16843239.7483141,
+          -3378355.4175112806
+        ]
+      },
+      "properties": {
+        "OBJECTID": 62812,
+        "UniqueID": "QF3-26-178745",
+        "WarningTitle": "Information - BONSHAW",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "BONSHAW",
+        "CurrentStatus": "Patrolled",
+        "Location": "PINNACLE RD & RIVERTON RD",
+        "Jurisdiction": "3 South Western Region",
+        "Latitude": -29.021285,
+        "Longitude": 151.305397,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "BONSHAW",
+        "ItemDateTimeUTM": "20261228155242",
+        "ItemDateTimeLocal_ISO": "2026-12-29T01:52:42+10:00",
+        "PublishDateLocal_ISO": "2026-12-29T17:40:57+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-30T01:52:42+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13702866",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "**LU** FIRE CAUSED BY LIGHTNING STRIKE",
+        "Location_Name": null,
+        "Cross_Street": null,
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16182175.07481024,
+          -1945576.1959790932
+        ]
+      },
+      "properties": {
+        "OBJECTID": 62888,
+        "UniqueID": "QF7-26-178872",
+        "WarningTitle": "Information - MUTCHILBA",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "MUTCHILBA",
+        "CurrentStatus": "Going",
+        "Location": "Lemontree Dr & Oaky Creex",
+        "Jurisdiction": "7 Far Northern Region",
+        "Latitude": -17.212507,
+        "Longitude": 145.366952,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 0,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "MUTCHILBA",
+        "ItemDateTimeUTM": "20261228212503",
+        "ItemDateTimeLocal_ISO": "2026-12-29T07:25:03+10:00",
+        "PublishDateLocal_ISO": "2026-12-29T17:40:57+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-30T07:25:03+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13702996",
+        "Incident_Type": "FIRE BUSHFIRE",
+        "MIN_Details": "GRASS FIRE - LIGHTNING STRIKE",
+        "Location_Name": null,
+        "Cross_Street": null,
+        "LGA": null,
+        "Command_Channel": null,
+        "Primary_TAC_Channel": null,
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17020100.815701734,
+          -3200555.1658421876
+        ]
+      },
+      "properties": {
+        "OBJECTID": 62889,
+        "UniqueID": "QF6-26-178874",
+        "WarningTitle": "Information - GOODNA",
+        "WarningLevel": "Information",
+        "CallToAction": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningText": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "Header": "There is a vegetation fire at this location. Smoke may affect residents and motorists in the area. Residents should close their doors and windows and keep medication close by if suffering from a respiratory condition. Motorists should use caution and drive to conditions. If you believe your property is under threat, you should call Triple Zero (000) immediately.",
+        "WarningLevelSort": 100,
+        "WarningArea": "GOODNA",
+        "CurrentStatus": "Going",
+        "Location": "QUEEN ST",
+        "Jurisdiction": "6 South Eastern Region",
+        "Latitude": -27.615278,
+        "Longitude": 152.894167,
+        "VehiclesAssigned": 0,
+        "VehiclesOnRoute": 1,
+        "VehiclesOnScene": 0,
+        "GroupedType": "FIRE VEGETATION",
+        "Locality": "GOODNA",
+        "ItemDateTimeUTM": "20261228212959.09",
+        "ItemDateTimeLocal_ISO": "2026-12-29T07:29:59+10:00",
+        "PublishDateLocal_ISO": "2026-12-29T17:40:57+10:00",
+        "ItemExpiryDateTimeLocal_ISO": "2026-12-30T07:29:59.09+10:00",
+        "EventType": "Fire",
+        "MIN_ID": "13702998",
+        "Incident_Type": "FIRE VEGETATION",
+        "MIN_Details": "SMALL FIRE IN FRONT GARDEN",
+        "Location_Name": "EDU - GOODNA SPECIAL SCHOOL",
+        "Cross_Street": "MARIE ST/GOODNA SPECIAL SCHOOL ACCS",
+        "LGA": null,
+        "Command_Channel": "1110-INC",
+        "Primary_TAC_Channel": "2201-TAC",
+        "SubType": "VEGETATION",
+        "MajorType": "FIRE",
+        "IsPubliclyShared": "YES"
+      }
+    }
+  ]
+}
