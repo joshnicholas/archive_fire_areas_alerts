@@ -6,6 +6,116 @@
           {
             "geometry": {
               "coordinates": [
+                115.9622,
+                -31.78546
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "ELLENBROOK"
+      ],
+      "start-date-time": "2026-12-30T13:54:35.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF SWAN"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-30T13:56:11.000+08:00",
+      "published-date-time": "2026-12-30T13:57:03.833+08:00",
+      "dfes-regions": [
+        "METRO NORTH EAST"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Responding",
+      "cad-id": "837450",
+      "nearest-cross-street": {
+        "latitude": -31.78546,
+        "value": "VERDANT VSTA",
+        "longitude": 115.9622
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -31.78546,
+        "value": "LIBRARY AV",
+        "longitude": 115.9622
+      },
+      "id": "6b349d2e7223445de85f3a4d",
+      "event": "6b349d2e7223445de85f3a45",
+      "updatedAt": "2026-12-30T05:57:04.367Z",
+      "issued-date-time": "2026-12-30T13:56:11.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.939858,
+                -31.991063
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-other-active-alarm",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "WELSHPOOL"
+      ],
+      "start-date-time": "2026-12-30T13:47:16.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_other",
+      "lga": [
+        "CITY OF CANNING"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-30T13:53:42.000+08:00",
+      "published-date-time": "2026-12-30T13:54:29.830+08:00",
+      "dfes-regions": [
+        "METRO SOUTH EAST"
+      ],
+      "incident-type": "Other Incident",
+      "incident-icon": "ew-other-active-alarm",
+      "incident-status": "On scene",
+      "cad-id": "837449",
+      "name": "Active Alarm",
+      "location": {
+        "latitude": -31.991063,
+        "value": "WELSHPOOL",
+        "longitude": 115.939858
+      },
+      "id": "6b349b1a7223445de85f39f2",
+      "event": "6b349b197223445de85f39ea",
+      "updatedAt": "2026-12-30T05:54:30.220Z",
+      "issued-date-time": "2026-12-30T13:53:42.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
                 115.788723,
                 -31.807038
               ],
@@ -33,13 +143,13 @@
         "CITY OF JOONDALUP"
       ],
       "publishing-status": "Published",
-      "updated-date-time": "2026-12-30T13:44:23.000+08:00",
-      "published-date-time": "2026-12-30T13:44:59.930+08:00",
+      "updated-date-time": "2026-12-30T13:51:54.000+08:00",
+      "published-date-time": "2026-12-30T13:52:31.087+08:00",
       "dfes-regions": [
         "METRO NORTH COASTAL"
       ],
       "incident-type": "Bushfire",
-      "incident-status": "Responding",
+      "incident-status": "On scene",
       "cad-id": "837448",
       "name": "Bushfire",
       "location": {
@@ -49,8 +159,65 @@
       },
       "id": "6b3498657223445de85f395e",
       "event": "6b3498647223445de85f3956",
-      "updatedAt": "2026-12-30T05:45:00.488Z",
-      "issued-date-time": "2026-12-30T13:44:23.000+08:00"
+      "updatedAt": "2026-12-30T05:52:31.503Z",
+      "issued-date-time": "2026-12-30T13:51:54.000+08:00"
+    },
+    {
+      "geo-source": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                115.80804,
+                -32.43452
+              ],
+              "type": "Point"
+            },
+            "type": "Feature",
+            "properties": {
+              "icon-name": "ew-bushfire",
+              "stroke-width": 2,
+              "fill": "#000000",
+              "fill-opacity": 0.25,
+              "stroke": "#000000"
+            }
+          }
+        ],
+        "type": "FeatureCollection"
+      },
+      "suburbs": [
+        "KERALUP"
+      ],
+      "start-date-time": "2026-12-30T10:38:40.000+08:00",
+      "entityType": "incidents",
+      "entitySubType": "incidents_bushfire",
+      "lga": [
+        "CITY OF ROCKINGHAM"
+      ],
+      "publishing-status": "Published",
+      "updated-date-time": "2026-12-30T13:46:09.000+08:00",
+      "published-date-time": "2026-12-30T13:47:34.368+08:00",
+      "dfes-regions": [
+        "METRO SOUTH COASTAL"
+      ],
+      "incident-type": "Bushfire",
+      "incident-status": "Monitoring",
+      "cad-id": "837421",
+      "nearest-cross-street": {
+        "latitude": -32.43452,
+        "value": "PAGANONI RD",
+        "longitude": 115.80804
+      },
+      "name": "Bushfire",
+      "location": {
+        "latitude": -32.43452,
+        "value": "VINE RD",
+        "longitude": 115.80804
+      },
+      "id": "6b346fb79513b448a88fc16e",
+      "event": "6b346fb79513b448a88fc166",
+      "updatedAt": "2026-12-30T05:47:34.888Z",
+      "issued-date-time": "2026-12-30T13:46:09.000+08:00"
     },
     {
       "geo-source": {
@@ -825,63 +992,6 @@
       "event": "6b347b3d9513b448a88fc2ce",
       "updatedAt": "2026-12-30T03:33:12.622Z",
       "issued-date-time": "2026-12-30T11:31:07.000+08:00"
-    },
-    {
-      "geo-source": {
-        "features": [
-          {
-            "geometry": {
-              "coordinates": [
-                115.80804,
-                -32.43452
-              ],
-              "type": "Point"
-            },
-            "type": "Feature",
-            "properties": {
-              "icon-name": "ew-bushfire",
-              "stroke-width": 2,
-              "fill": "#000000",
-              "fill-opacity": 0.25,
-              "stroke": "#000000"
-            }
-          }
-        ],
-        "type": "FeatureCollection"
-      },
-      "suburbs": [
-        "KERALUP"
-      ],
-      "start-date-time": "2026-12-30T10:38:40.000+08:00",
-      "entityType": "incidents",
-      "entitySubType": "incidents_bushfire",
-      "lga": [
-        "CITY OF ROCKINGHAM"
-      ],
-      "publishing-status": "Published",
-      "updated-date-time": "2026-12-30T11:28:43.000+08:00",
-      "published-date-time": "2026-12-30T11:29:29.453+08:00",
-      "dfes-regions": [
-        "METRO SOUTH COASTAL"
-      ],
-      "incident-type": "Bushfire",
-      "incident-status": "On scene",
-      "cad-id": "837421",
-      "nearest-cross-street": {
-        "latitude": -32.43452,
-        "value": "PAGANONI RD",
-        "longitude": 115.80804
-      },
-      "name": "Bushfire",
-      "location": {
-        "latitude": -32.43452,
-        "value": "VINE RD",
-        "longitude": 115.80804
-      },
-      "id": "6b346fb79513b448a88fc16e",
-      "event": "6b346fb79513b448a88fc166",
-      "updatedAt": "2026-12-30T03:29:29.854Z",
-      "issued-date-time": "2026-12-30T11:28:43.000+08:00"
     },
     {
       "geo-source": {

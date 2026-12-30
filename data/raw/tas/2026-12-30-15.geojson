@@ -3,7 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": 141644,
+      "id": 141658,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -132,7 +132,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 141644,
+        "OBJECTID": 141658,
         "NAME": "Bushfire Advice - Underwood, Nunamara, Drivers Run, and surrounds - Stay informed Bushfire",
         "ISSUED": 1798621060000,
         "UPDATED": 1798642883000,
@@ -147,12 +147,12 @@
         "INCIDENT_LEVEL": "advice",
         "AGENCY": null,
         "INCIDENT_AREA": "Underwood, Nunamara, Drivers Run, and surrounds",
-        "REPLICATED_DATE": 1798649103000
+        "REPLICATED_DATE": 1798649702000
       }
     },
     {
       "type": "Feature",
-      "id": 141645,
+      "id": 141659,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -257,7 +257,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 141645,
+        "OBJECTID": 141659,
         "NAME": "Bushfire Watch and Act - Five Mile Jim Road, Lughrata, Markana Park, and surrounds - Monitor conditions as they are changing Bushfire",
         "ISSUED": 1798461533000,
         "UPDATED": 1798642819000,
@@ -272,12 +272,12 @@
         "INCIDENT_LEVEL": "watch_and_act",
         "AGENCY": null,
         "INCIDENT_AREA": "Five Mile Jim Road, Lughrata, Markana Park, and surrounds",
-        "REPLICATED_DATE": 1798649103000
+        "REPLICATED_DATE": 1798649702000
       }
     },
     {
       "type": "Feature",
-      "id": 141646,
+      "id": 141660,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -486,7 +486,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 141646,
+        "OBJECTID": 141660,
         "NAME": "Bushfire Advice - North Flinders Island - Monitor conditions Bushfire",
         "ISSUED": 1797950480000,
         "UPDATED": 1798642849000,
@@ -501,12 +501,12 @@
         "INCIDENT_LEVEL": "advice",
         "AGENCY": null,
         "INCIDENT_AREA": "North Flinders Island",
-        "REPLICATED_DATE": 1798649103000
+        "REPLICATED_DATE": 1798649702000
       }
     },
     {
       "type": "Feature",
-      "id": 141647,
+      "id": 141661,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -563,7 +563,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 141647,
+        "OBJECTID": 141661,
         "NAME": "Bushfire Advice - West End, Pine Scrub and Leeka - Monitor conditions Bushfire",
         "ISSUED": 1798627720000,
         "UPDATED": 1798642840000,
@@ -578,12 +578,12 @@
         "INCIDENT_LEVEL": "advice",
         "AGENCY": null,
         "INCIDENT_AREA": "West End, Pine Scrub and Leeka",
-        "REPLICATED_DATE": 1798649103000
+        "REPLICATED_DATE": 1798649702000
       }
     },
     {
       "type": "Feature",
-      "id": 141648,
+      "id": 141662,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -684,7 +684,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 141648,
+        "OBJECTID": 141662,
         "NAME": "Bushfire Advice - Emita, Wybalenna, Sawyers Bay and surrounds - Monitor conditions Bushfire",
         "ISSUED": 1798627521000,
         "UPDATED": 1798642831000,
@@ -699,12 +699,12 @@
         "INCIDENT_LEVEL": "advice",
         "AGENCY": null,
         "INCIDENT_AREA": "Emita, Wybalenna, Sawyers Bay and surrounds",
-        "REPLICATED_DATE": 1798649103000
+        "REPLICATED_DATE": 1798649702000
       }
     },
     {
       "type": "Feature",
-      "id": 141649,
+      "id": 141663,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -757,7 +757,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 141649,
+        "OBJECTID": 141663,
         "NAME": "Bushfire Advice - Ray Range, South West - Avoid the area Bushfire",
         "ISSUED": 1798633557000,
         "UPDATED": 1798642904000,
@@ -772,12 +772,12 @@
         "INCIDENT_LEVEL": "advice",
         "AGENCY": null,
         "INCIDENT_AREA": "Ray Range, Ironbound Range. Louisa River, and surrounds",
-        "REPLICATED_DATE": 1798649103000
+        "REPLICATED_DATE": 1798649702000
       }
     },
     {
       "type": "Feature",
-      "id": 141643,
+      "id": 141657,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -826,7 +826,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 141643,
+        "OBJECTID": 141657,
         "NAME": "Bushfire Advice  - Wingaroo, Foochow Conservation Area, and surrounds - Avoid the area Bushfire",
         "ISSUED": 1798645342000,
         "UPDATED": 1798645455000,
@@ -841,7 +841,7 @@
         "INCIDENT_LEVEL": "advice",
         "AGENCY": null,
         "INCIDENT_AREA": "Wingaroo, Foochow Conservation Area, and surrounds",
-        "REPLICATED_DATE": 1798649103000
+        "REPLICATED_DATE": 1798649702000
       }
     }
   ]

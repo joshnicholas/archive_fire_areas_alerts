@@ -3,7 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1070492,
+      "id": 1070533,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -12,10 +12,10 @@
         ]
       },
       "properties": {
-        "objectid": 1070492,
+        "objectid": 1070533,
         "ident": "F2612290118",
         "atom_id": "F2612290118-2026-12-30T12:20:43+10:30-20261230122340",
-        "title": "Grass fire : SWAN REACH",
+        "title": "GRASS FIRE : SWAN REACH",
         "sent": 1798595738000,
         "updated": 1798595738000,
         "effective": 1798595738000,
@@ -43,7 +43,7 @@
     },
     {
       "type": "Feature",
-      "id": 1070493,
+      "id": 1070534,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -52,7 +52,7 @@
         ]
       },
       "properties": {
-        "objectid": 1070493,
+        "objectid": 1070534,
         "ident": "F2612300068",
         "atom_id": "F2612300068-2026-12-30T15:05:41+10:30",
         "title": "GRASS FIRE : WIRRINA COVE",
@@ -78,12 +78,12 @@
         "web": "https://www.cfs.sa.gov.au/incidents",
         "lat": -35.514784999999996,
         "long": 138.257967,
-        "incs": "F-261230-0068 Wirrina Cove, Main South Rd (Grass Fire)"
+        "incs": "F-261230-0068 WIRRINA COVE, MAIN SOUTH RD (GRASS FIRE)"
       }
     },
     {
       "type": "Feature",
-      "id": 1070494,
+      "id": 1070535,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -92,7 +92,7 @@
         ]
       },
       "properties": {
-        "objectid": 1070494,
+        "objectid": 1070535,
         "ident": "F2612290109",
         "atom_id": "F2612290109-2026-12-29T13:42:02+10:30",
         "title": "GRASS FIRE : WIRRINA COVE",
@@ -123,7 +123,7 @@
     },
     {
       "type": "Feature",
-      "id": 1070495,
+      "id": 1070536,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -132,7 +132,7 @@
         ]
       },
       "properties": {
-        "objectid": 1070495,
+        "objectid": 1070536,
         "ident": "F2612290144",
         "atom_id": "F2612290144-2026-12-29T14:55:25+10:30",
         "title": "GRASS FIRE : GAWLER RIVER",
@@ -163,7 +163,7 @@
     },
     {
       "type": "Feature",
-      "id": 1070496,
+      "id": 1070537,
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -172,7 +172,7 @@
         ]
       },
       "properties": {
-        "objectid": 1070496,
+        "objectid": 1070537,
         "ident": "F2612160173",
         "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
         "title": "GRASS FIRE : OOLDEA",

@@ -52,46 +52,46 @@
           "category": "Fire",
           "event": "Grass Fire",
           "eventCode": "grassFire",
-          "urgency": "Expected",
-          "severity": "Minor",
-          "certainty": "Unknown",
+          "urgency": "Unknown",
+          "severity": "Unknown",
+          "certainty": "Observed",
           "contact": "ben.trevena@cfa.vic.gov.au",
           "senderName": "Country Fire Authority",
-          "responseType": "Monitor"
+          "responseType": "None"
         },
         "sourceOrg": "EMV",
-        "sourceId": "44334",
+        "sourceId": "44335",
         "sourceFeed": "cop-cap",
-        "sourceTitle": "Advice",
-        "id": "44334",
-        "category1": "Advice",
+        "sourceTitle": "Community Information",
+        "id": "44335",
+        "category1": "Community Update",
         "category2": "Fire",
-        "status": "Minor",
-        "name": "Advice",
+        "status": "Unknown",
+        "name": "Community Information",
         "action": "Stay Informed",
         "statewide": "N",
         "location": "Violet Town",
-        "created": "2026-12-30T16:38:33+11:00",
-        "updated": "2026-12-30T16:38:34+11:00",
+        "created": "2026-12-30T16:52:38+11:00",
+        "updated": "2026-12-30T16:52:39+11:00",
         "webHeadline": null,
-        "webBody": "<div style=\"margin-bottom:20px\">This <b>Advice</b> message is being issued for&nbsp;<span title=\"warning_locality\" class=\"param\" contenteditable=\"false\">Violet Town</span>.<div><div><ul><li>There is a grassfire at <span title=\"warning_incident_location\" class=\"param\" contenteditable=\"false\">Violet Town</span>&nbsp;that is&nbsp;<span class=\"editable editable-click editable-unsaved\" data-type=\"select\" data-emptytext=\"[status]\" data-value=\"2\" contenteditable=\"false\" style=\"display: inline;\" data-source=\"{&quot;0&quot;:&quot;safe&quot;,&quot;1&quot;:&quot;under control&quot;,&quot;2&quot;:&quot;not yet under control&quot;}\" data-original-title=\"\" title=\"\">not yet under control</span>.</li><li>This grassfire is travelling along the Highway&nbsp;in a <span class=\"editable editable-click editable-unsaved\" data-type=\"select\" data-emptytext=\"[direction]\" data-value=\"1\" contenteditable=\"false\" style=\"display: inline;\" data-source=\"{&quot;0&quot;:&quot;northerly&quot;,&quot;1&quot;:&quot;north-easterly&quot;,&quot;2&quot;:&quot;easterly&quot;,&quot;3&quot;:&quot;south-easterly&quot;,&quot;4&quot;:&quot;southerly&quot;,&quot;5&quot;:&quot;south-westerly&quot;,&quot;6&quot;:&quot;westerly&quot;,&quot;7&quot;:&quot;north-westerly&quot;}\" data-original-title=\"\" title=\"\">north-easterly</span>&nbsp;direction.&nbsp;</li></ul></div></div></div><div style=\"font-size: 120%; font-weight: bold; margin-bottom:20px\">There is currently no threat to you, but you should stay informed and\nmonitor conditions. </div><div style=\"margin-bottom:20px\"><b>What you should do:&nbsp;</b><div><ul><li>Keep the roads clear so emergency\nservices can respond.</li></ul></div></div><div style=\"margin-bottom:20px\"><div><b>Impacts in your area:&nbsp;</b></div><div><ul><li>Firefighters are attending to this fire.&nbsp;</li><li>Smoke may be visible from nearby communities and roads.&nbsp;</li></ul></div></div><div style=\"margin-bottom:20px\"><div>This message was issued\nby <span title=\"warning_issuing_agency\" class=\"param\" contenteditable=\"false\">Country Fire Authority</span>. </div><div><br></div><b>The next update is expected by </b><span title=\"warning_next_update\" class=\"param\" contenteditable=\"false\">30/12/2026 07:40 pm</span><b>&nbsp;or\nas the situation changes.</b><div><br></div><div><b>Use multiple sources to stay informed:&nbsp;</b></div><div><div><ul><li><a href=\"http://emergency.vic.gov.au/respond/\" title=\"\" target=\"_blank\">www.emergency.vic.gov.au</a></li><li><a href=\"https://vicemergency.zendesk.com/hc/en-gb/articles/115001055007-What-is-the-VicEmergency-Hotline-\" title=\"\" target=\"_blank\" style=\"background-color: white;\">VicEmergency Hotline</a>&nbsp;-\nfreecall 1800 226 226</li><li><a href=\"https://vicemergency.zendesk.com/hc/en-gb/articles/230492607-What-is-the-VicEmergency-app-\" title=\"\" target=\"_blank\" style=\"background-color: white;\">VicEmergency app</a></li><li><a href=\"https://www.facebook.com/vicemergency\" title=\"\" target=\"_blank\"> Facebook</a></li><li>Tune in to ABC Local Radio, commercial and designated community radio stations, or News24 TV. </li></ul><div><b>Accessibility:</b></div></div></div><div>The following services can\nhelp you, or someone you know, access information during an emergency. </div><div><ul><li>To access this information in other languages, call the <a href=\"https://www.tisnational.gov.au/\" title=\"\" target=\"_blank\">Translating\nand Interpreting Service</a>&nbsp;on&nbsp;131\n450&nbsp;(freecall) and ask them to call VicEmergency Hotline.</li><li>If you are deaf, hard of\nhearing, or have a speech/communication impairment, contact <a href=\"https://www.accesshub.gov.au/about-the-nrs/nrs-call-numbers-and-links\" title=\"\" target=\"_blank\">National\nRelay Service</a>&nbsp;for assistance\nand ask them to call the VicEmergency Hotline.</li></ul></div></div>",
-        "text": "ADVICE - GRASS FIRE - Stay Informed\nIncident Location: Violet Town\nIssue Date: Wednesday 30 December 2026, 04:38 pm\nNext Update: Wednesday 30 December 2026, 07:40 pm\n\nMore details at http://emergency.vic.gov.au/respond/#!/warning/44334/moreinfo\n\nThis Advice message is being issued for Violet Town.\n- There is a grassfire at Violet Town that is not yet under control.\n- This grassfire is travelling along the Highway in a north-easterly direction. \n\n\nThere is currently no threat to you, but you should stay informed and monitor conditions. \n\n",
+        "webBody": "<div style=\"margin-bottom:20px\">This <b>Community Information&nbsp;</b>is being issued for&nbsp;<span title=\"warning_locality\" class=\"param\" contenteditable=\"false\">Violet Town</span>.<div><div><ul><li>There is a grassfire at <span title=\"warning_incident_location\" class=\"param\" contenteditable=\"false\">Violet Town</span>&nbsp;which is now under control.</li><li>Firefighters are responding to this fire.&nbsp;</li><li>Smoke may be visible from nearby communities and roads.&nbsp;</li></ul></div></div></div><div style=\"font-size: 120%; font-weight: bold; margin-bottom:20px\">There is no immediate threat to the community and\nno action is required. </div><div style=\"margin-bottom:20px\"><div>This message was issued\nby <span title=\"warning_issuing_agency\" class=\"param\" contenteditable=\"false\">Country Fire Authority</span>. </div><div><br></div><div><b>Unless the situation changes, this will be the last message issued for this fire</b></div><div><br></div><b>Use multiple sources to stay informed:&nbsp;</b><div><ul><li><a href=\"http://emergency.vic.gov.au/respond/\" title=\"\" target=\"_blank\">www.emergency.vic.gov.au</a></li><li><a href=\"https://vicemergency.zendesk.com/hc/en-gb/articles/115001055007-What-is-the-VicEmergency-Hotline-\" title=\"\" target=\"_blank\">VicEmergency Hotline</a>&nbsp;- freecall 1800 226 226</li><li><a href=\"https://vicemergency.zendesk.com/hc/en-gb/articles/230492607-What-is-the-VicEmergency-app-\" title=\"\" target=\"_blank\">VicEmergency app</a></li><li><a href=\"https://www.facebook.com/vicemergency\" title=\"\" target=\"_blank\"> Facebook</a></li><li>Tune in to ABC Local Radio, commercial and designated community radio stations, or News24 TV.</li></ul></div><div><b>Accessibility:</b></div><div>The following service can help you,&nbsp;or someone you know, access information during an emergency.</div><div><ul><li>To access this information in other&nbsp;languages, call the <a href=\"https://www.tisnational.gov.au/\" title=\"\" target=\"_blank\">Translating and Interpreting Services</a> on 131 450 (freecall) and ask them to&nbsp;call&nbsp;VicEmergency Hotline.</li><li>If you are&nbsp;deaf, hard of hearing, or have a speech/communication impairment , contact <a href=\"https://www.accesshub.gov.au/about-the-nrs/nrs-call-numbers-and-links\" title=\"\" target=\"_blank\">National Relay Service</a>&nbsp;for assistance\nand ask them to call the VicEmergency Hotline.</li></ul></div></div>",
+        "text": "COMMUNITY INFORMATION - GRASS FIRE - Stay Informed\nIncident Location: Violet Town\nIssue Date: Wednesday 30 December 2026, 04:52 pm\nNext Update: Wednesday 30 December 2026, 06:00 pm\n\nMore details at http://emergency.vic.gov.au/respond/#!/warning/44335/moreinfo\n\nThis Community Information is being issued for Violet Town.\n- There is a grassfire at Violet Town which is now under control.\n- Firefighters are responding to this fire. \n- Smoke may be visible from nearby communities and roads. \n\n\nThere is no immediate threat to the community and no action is required. \n\n",
         "sizeFmt": null,
         "incidentFeatures": [
           {
             "properties": {
               "feedType": "incident",
               "sourceOrg": "EMV",
-              "sourceId": "44334",
+              "sourceId": "44335",
               "sourceFeed": "cop-cap",
-              "sourceTitle": "Advice",
-              "id": "44334",
+              "sourceTitle": "Community Information",
+              "id": "44335",
               "category1": "Fire",
               "category2": "Grass Fire",
-              "name": "Advice",
+              "name": "Community Information",
               "location": "Violet Town",
-              "created": "2026-12-30T16:38:33+11:00",
-              "updated": "2026-12-30T16:38:34+11:00",
+              "created": "2026-12-30T16:52:38+11:00",
+              "updated": "2026-12-30T16:52:39+11:00",
               "webHeadline": null,
               "sizeFmt": null
             }
@@ -844,282 +844,6 @@
     },
     {
       "properties": {
-        "status": "Request For Assistance",
-        "estaId": 127241026,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 630260,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261255753,
-        "id": "ESTA:261255753",
-        "suppress": false,
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-30T05:29:57.000Z",
-        "updated": "2026-12-30T05:38:19.000Z",
-        "resources": 1,
-        "location": "Skenes Creek North",
-        "sesId": 630260
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.70999637525935,
-          -38.69312291027384
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "On Scene",
-        "estaId": 127240748,
-        "feedType": "incident",
-        "source": "000",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 630257,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261223810,
-        "id": "ESTA:261223810",
-        "suppress": false,
-        "category1": "Rescue",
-        "category2": "Rescue Road Trap",
-        "created": "2026-12-30T05:11:36.000Z",
-        "updated": "2026-12-30T05:29:18.000Z",
-        "resources": 6,
-        "location": "Longford",
-        "cfaId": 310230,
-        "size": "Small",
-        "sizeFmt": "Small",
-        "sesId": 630257
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.12633382578687,
-          -38.17741120733686
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Responding",
-        "estaId": 127240847,
-        "feedType": "incident",
-        "source": "000",
-        "sourceOrg": "VIC/ESTA",
-        "sourceId": 127240847,
-        "sourceFeed": "esta-cad-event",
-        "sourceTitle": "Longford",
-        "eventId": "F261223821",
-        "id": "ESTA:261223821",
-        "suppress": false,
-        "category1": "Other",
-        "category2": "Other",
-        "created": "2026-12-30T05:17:51.000Z",
-        "updated": "2026-12-30T05:33:07.675Z",
-        "resources": 0,
-        "location": "Longford-Loch Sport Rd, Longford"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.1263078593432,
-          -38.17743893819105
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
-        "estaId": 127241081,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 630261,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261255754,
-        "id": "ESTA:261255754",
-        "suppress": false,
-        "category1": "Building Damage",
-        "category2": "Building Damage",
-        "created": "2026-12-30T05:33:58.000Z",
-        "updated": "2026-12-30T05:39:08.000Z",
-        "resources": 0,
-        "location": "Marshall",
-        "sesId": 630261
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.35914884293635,
-          -38.19937102055385
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Safe",
-        "estaId": 127240203,
-        "feedType": "incident",
-        "source": "000",
-        "sourceOrg": "VIC/CFA",
-        "sourceId": 310221,
-        "sourceFeed": "cfa-incident",
-        "sourceTitle": "Myall St",
-        "eventId": 261223794,
-        "id": "ESTA:261223794",
-        "suppress": false,
-        "category1": "Fire",
-        "category2": "Other",
-        "created": "2026-12-30T04:34:00.000Z",
-        "updated": "2026-12-30T04:53:00.000Z",
-        "resources": 0,
-        "location": "Myall St, Red Cliffs",
-        "cfaId": 310221,
-        "size": "Small",
-        "sizeFmt": "Small"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.1676277852601,
-          -34.298500977728885
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
-        "estaId": 127241112,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 630262,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261255755,
-        "id": "ESTA:261255755",
-        "suppress": false,
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-30T05:35:32.000Z",
-        "updated": "2026-12-30T05:37:40.000Z",
-        "resources": 0,
-        "location": "Whitlands",
-        "sesId": 630262
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          146.37988044573663,
-          -36.775359235505576
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
-        "estaId": 127241119,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 630263,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261255756,
-        "id": "ESTA:261255756",
-        "suppress": false,
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-30T05:35:53.000Z",
-        "updated": "2026-12-30T05:40:00.000Z",
-        "resources": 0,
-        "location": "Hamilton",
-        "sesId": 630263
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.01578019806234,
-          -37.727474387233
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Responding",
-        "estaId": 127241175,
-        "feedType": "incident",
-        "source": "000",
-        "sourceOrg": "VIC/CFA",
-        "sourceId": 310235,
-        "sourceFeed": "cfa-incident",
-        "sourceTitle": "",
-        "eventId": 261223829,
-        "id": "ESTA:261223829",
-        "suppress": false,
-        "category1": "Fire",
-        "category2": "Other",
-        "created": "2026-12-30T05:40:00.000Z",
-        "updated": "2026-12-30T05:40:00.000Z",
-        "resources": 0,
-        "location": "Hallora",
-        "cfaId": 310235,
-        "size": "Small",
-        "sizeFmt": "Small"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.839407854328,
-          -38.25620542377932
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
-        "estaId": 127241200,
-        "feedType": "incident",
-        "source": "SES STRM",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 630265,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261255758,
-        "id": "ESTA:261255758",
-        "suppress": false,
-        "category1": "Building Damage",
-        "category2": "Building Damage",
-        "created": "2026-12-30T05:42:05.000Z",
-        "updated": "2026-12-30T05:42:43.000Z",
-        "resources": 0,
-        "location": "Oakleigh",
-        "sesId": 630265
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.10534758858313,
-          -37.89360049318697
-        ]
-      }
-    },
-    {
-      "properties": {
         "status": "Safe",
         "estaId": 127240825,
         "feedType": "incident",
@@ -1147,6 +871,309 @@
         "coordinates": [
           145.49969962317013,
           -37.63073502875371
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Under Control",
+        "estaId": 127240836,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310233,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "",
+        "eventId": 261223820,
+        "id": "ESTA:261223820",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Bushfire",
+        "created": "2026-12-30T05:17:00.000Z",
+        "updated": "2026-12-30T05:49:00.000Z",
+        "resources": 6,
+        "location": "Violet Town",
+        "cfaId": 310233,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.72668905561986,
+          -36.643258506655606
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Complete",
+        "estaId": 127241119,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630263,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261255756,
+        "id": "ESTA:261255756",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-30T05:35:53.000Z",
+        "updated": "2026-12-30T05:50:15.000Z",
+        "resources": 0,
+        "location": "Hamilton",
+        "sesId": 630263
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.01578019806234,
+          -37.727474387233
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "estaId": 127208429,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/ESTA",
+        "sourceId": 127208429,
+        "sourceFeed": "esta-cad-event",
+        "sourceTitle": "Warracknabeal",
+        "eventId": "F261222356",
+        "id": "ESTA:261222356",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Bushfire",
+        "created": "2026-12-28T02:22:22.000Z",
+        "updated": "2026-12-30T05:50:32.819Z",
+        "resources": 0,
+        "location": "Batchica West Rd, Warracknabeal"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.3224902798322,
+          -36.164435635141295
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127241339,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630268,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261255761,
+        "id": "ESTA:261255761",
+        "suppress": false,
+        "category1": "Building Damage",
+        "category2": "Building Damage",
+        "created": "2026-12-30T05:53:12.000Z",
+        "updated": "2026-12-30T05:55:47.000Z",
+        "resources": 0,
+        "location": "Kilmore",
+        "sesId": 630268
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.94132980298525,
+          -37.2899684228971
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "estaId": 127241305,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310236,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Sarsfield St",
+        "eventId": 261223833,
+        "id": "ESTA:261223833",
+        "suppress": false,
+        "category1": "Other",
+        "category2": "Other",
+        "created": "2026-12-30T05:51:00.000Z",
+        "updated": "2026-12-30T05:55:00.000Z",
+        "resources": 0,
+        "location": "Sarsfield St, Separation Creek",
+        "cfaId": 310236,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.89834551396459,
+          -38.62875404416697
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127241379,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310237,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Lillicur Rd",
+        "eventId": 261223837,
+        "id": "ESTA:261223837",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Other",
+        "created": "2026-12-30T05:56:00.000Z",
+        "updated": "2026-12-30T05:56:00.000Z",
+        "resources": 0,
+        "location": "Lillicur Rd, Amherst",
+        "cfaId": 310237,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.63190487707152,
+          -37.144539960567116
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Complete",
+        "estaId": 127241234,
+        "feedType": "incident",
+        "source": "",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630266,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261255759,
+        "id": "ESTA:261255759",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-30T05:45:30.000Z",
+        "updated": "2026-12-30T05:57:20.000Z",
+        "resources": 0,
+        "location": "Cranbourne",
+        "sesId": 630266
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.2687782028676,
+          -38.1113943780162
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127241392,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630269,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261255762,
+        "id": "ESTA:261255762",
+        "suppress": false,
+        "category1": "Building Damage",
+        "category2": "Building Damage",
+        "created": "2026-12-30T05:57:28.000Z",
+        "updated": "2026-12-30T05:57:28.000Z",
+        "resources": 0,
+        "location": "South Morang",
+        "sesId": 630269
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.07288706085018,
+          -37.6309419382746
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "estaId": 127241266,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/ESTA",
+        "sourceId": 127241266,
+        "sourceFeed": "esta-cad-event",
+        "sourceTitle": "Abbotsford",
+        "eventId": "F261223831",
+        "id": "ESTA:261223831",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Structure Fire",
+        "created": "2026-12-30T05:46:45.000Z",
+        "updated": "2026-12-30T05:57:42.580Z",
+        "resources": 4,
+        "location": "Clarke St, Abbotsford"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.0016501284075,
+          -37.80238423954839
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127241396,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/ESTA",
+        "sourceId": 127241396,
+        "sourceFeed": "esta-cad-event",
+        "sourceTitle": "Launching Place",
+        "eventId": "F261223838",
+        "id": "ESTA:261223838",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Other",
+        "created": "2026-12-30T05:56:47.000Z",
+        "updated": "2026-12-30T05:58:06.369Z",
+        "resources": 0,
+        "location": "Dalry Rd, Launching Place"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.5702467014989,
+          -37.75811459399094
         ]
       }
     },
@@ -2208,6 +2235,65 @@
     },
     {
       "properties": {
+        "status": "On Scene",
+        "cfaId": 310230,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630257,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261223810,
+        "id": "ESTA:261223810",
+        "category1": "Rescue",
+        "category2": "Rescue Road Trap",
+        "created": "2026-12-30T05:11:36.000Z",
+        "updated": "2026-12-30T05:29:18.000Z",
+        "resources": 6,
+        "location": "Longford",
+        "size": "Small",
+        "sizeFmt": "Small",
+        "sesId": 630257
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.12633382578687,
+          -38.17741120733686
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "cfaId": 310235,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310235,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "",
+        "eventId": 261223829,
+        "id": "ESTA:261223829",
+        "category1": "Fire",
+        "category2": "Other",
+        "created": "2026-12-30T05:40:00.000Z",
+        "updated": "2026-12-30T05:40:00.000Z",
+        "resources": 3,
+        "location": "Hallora",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.839407854328,
+          -38.25620542377932
+        ]
+      }
+    },
+    {
+      "properties": {
         "status": "Safe",
         "cfaId": 310228,
         "feedType": "incident",
@@ -2354,151 +2440,6 @@
     {
       "properties": {
         "status": "Safe",
-        "cfaId": 310224,
-        "feedType": "incident",
-        "sourceOrg": "VIC/CFA",
-        "sourceId": 310224,
-        "sourceFeed": "cfa-incident",
-        "sourceTitle": "Darlot St",
-        "eventId": 261223797,
-        "id": "ESTA:261223797",
-        "category1": "Accident / Rescue",
-        "category2": "Rescue",
-        "created": "2026-12-30T04:40:00.000Z",
-        "updated": "2026-12-30T04:47:00.000Z",
-        "resources": 0,
-        "location": "Darlot St, Horsham",
-        "size": "Small",
-        "sizeFmt": "Small"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.19685676885155,
-          -36.71498518719423
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Safe",
-        "cfaId": 310223,
-        "feedType": "incident",
-        "sourceOrg": "VIC/CFA",
-        "sourceId": 310223,
-        "sourceFeed": "cfa-incident",
-        "sourceTitle": "Carr St",
-        "eventId": 261223796,
-        "id": "ESTA:261223796",
-        "category1": "Fire",
-        "category2": "Building Fire",
-        "created": "2026-12-30T04:40:00.000Z",
-        "updated": "2026-12-30T04:50:00.000Z",
-        "resources": 0,
-        "location": "Carr St, East Geelong",
-        "size": "Small",
-        "sizeFmt": "Small"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.3691926752105,
-          -38.165222141872086
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Safe",
-        "cfaId": 310213,
-        "feedType": "incident",
-        "sourceOrg": "VIC/CFA",
-        "sourceId": 310213,
-        "sourceFeed": "cfa-incident",
-        "sourceTitle": "Bardwell Dr",
-        "eventId": 261223773,
-        "id": "ESTA:261223773",
-        "category1": "Fire",
-        "category2": "Other",
-        "created": "2026-12-30T03:55:00.000Z",
-        "updated": "2026-12-30T04:53:00.000Z",
-        "resources": 0,
-        "location": "Bardwell Dr, Mickleham",
-        "size": "Small",
-        "sizeFmt": "Small"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.87250439962008,
-          -37.546912936381105
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Safe",
-        "cfaId": 310227,
-        "feedType": "incident",
-        "sourceOrg": "VIC/CFA",
-        "sourceId": 310227,
-        "sourceFeed": "cfa-incident",
-        "sourceTitle": "Hughes St",
-        "eventId": 261223802,
-        "id": "ESTA:261223802",
-        "category1": "Other",
-        "category2": "Other",
-        "created": "2026-12-30T04:55:00.000Z",
-        "updated": "2026-12-30T04:57:00.000Z",
-        "resources": 0,
-        "location": "Hughes St, Upwey",
-        "size": "Small",
-        "sizeFmt": "Small"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.32800521120248,
-          -37.89193700354118
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Safe",
-        "cfaId": 310225,
-        "feedType": "incident",
-        "sourceOrg": "VIC/CFA",
-        "sourceId": 310225,
-        "sourceFeed": "cfa-incident",
-        "sourceTitle": "Callistemon Cr",
-        "eventId": 261223799,
-        "id": "ESTA:261223799",
-        "category1": "Fire",
-        "category2": "Other",
-        "created": "2026-12-30T04:45:00.000Z",
-        "updated": "2026-12-30T04:57:00.000Z",
-        "resources": 0,
-        "location": "Callistemon Cr, Springvale",
-        "size": "Small",
-        "sizeFmt": "Small"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.17978097715815,
-          -37.950198557871495
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Safe",
         "cfaId": 310226,
         "feedType": "incident",
         "sourceOrg": "VIC/CFA",
@@ -2522,89 +2463,6 @@
         "coordinates": [
           144.71643194056045,
           -37.621487926778315
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Not Yet Under Control",
-        "cfaId": 310233,
-        "feedType": "incident",
-        "sourceOrg": "VIC/CFA",
-        "sourceId": 310233,
-        "sourceFeed": "cfa-incident",
-        "sourceTitle": "",
-        "eventId": 261223820,
-        "id": "ESTA:261223820",
-        "category1": "Fire",
-        "category2": "Bushfire",
-        "created": "2026-12-30T05:17:00.000Z",
-        "updated": "2026-12-30T05:37:00.000Z",
-        "resources": 5,
-        "location": "Violet Town",
-        "size": "Small",
-        "sizeFmt": "Small"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.72668905561986,
-          -36.643258506655606
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Request For Assistance",
-        "sesId": 630259,
-        "feedType": "incident",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 630259,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261255752,
-        "id": "ESTA:261255752",
-        "category1": "Building Damage",
-        "category2": "Building Damage",
-        "created": "2026-12-30T05:29:44.000Z",
-        "updated": "2026-12-30T05:34:03.000Z",
-        "resources": 0,
-        "location": "Essendon"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.91200974105823,
-          -37.74589843413894
-        ]
-      }
-    },
-    {
-      "properties": {
-        "status": "Complete",
-        "sesId": 630255,
-        "feedType": "incident",
-        "sourceOrg": "VIC/SES",
-        "sourceId": 630255,
-        "sourceFeed": "ses-incident",
-        "sourceTitle": "Undefined",
-        "eventId": 261255749,
-        "id": "ESTA:261255749",
-        "category1": "Tree Down",
-        "category2": "Tree Down",
-        "created": "2026-12-30T05:05:38.000Z",
-        "updated": "2026-12-30T05:35:05.000Z",
-        "resources": 0,
-        "location": "Blairgowrie"
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.7609032244102,
-          -38.3616218902299
         ]
       }
     },
@@ -2907,6 +2765,168 @@
     },
     {
       "properties": {
+        "status": "Request For Assistance",
+        "sesId": 630262,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630262,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261255755,
+        "id": "ESTA:261255755",
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-30T05:35:32.000Z",
+        "updated": "2026-12-30T05:37:40.000Z",
+        "resources": 0,
+        "location": "Whitlands"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.37988044573663,
+          -36.775359235505576
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "sesId": 630260,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630260,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261255753,
+        "id": "ESTA:261255753",
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-30T05:29:57.000Z",
+        "updated": "2026-12-30T05:38:19.000Z",
+        "resources": 1,
+        "location": "Skenes Creek North"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.70999637525935,
+          -38.69312291027384
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "sesId": 630261,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630261,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261255754,
+        "id": "ESTA:261255754",
+        "category1": "Building Damage",
+        "category2": "Building Damage",
+        "created": "2026-12-30T05:33:58.000Z",
+        "updated": "2026-12-30T05:39:08.000Z",
+        "resources": 0,
+        "location": "Marshall"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.35914884293635,
+          -38.19937102055385
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "sesId": 630265,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630265,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261255758,
+        "id": "ESTA:261255758",
+        "category1": "Building Damage",
+        "category2": "Building Damage",
+        "created": "2026-12-30T05:42:05.000Z",
+        "updated": "2026-12-30T05:45:24.000Z",
+        "resources": 0,
+        "location": "Oakleigh"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.10534758858313,
+          -37.89360049318697
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "sesId": 630259,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630259,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261255752,
+        "id": "ESTA:261255752",
+        "category1": "Building Damage",
+        "category2": "Building Damage",
+        "created": "2026-12-30T05:29:44.000Z",
+        "updated": "2026-12-30T05:54:15.000Z",
+        "resources": 2,
+        "location": "Essendon"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.91200974105823,
+          -37.74589843413894
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "sesId": 630267,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630267,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 261255760,
+        "id": "ESTA:261255760",
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2026-12-30T05:49:26.000Z",
+        "updated": "2026-12-30T05:54:46.000Z",
+        "resources": 0,
+        "location": "Separation Creek"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.89834551396459,
+          -38.62875404416697
+        ]
+      }
+    },
+    {
+      "properties": {
         "status": "On Scene",
         "sesId": 630250,
         "feedType": "incident",
@@ -2919,8 +2939,8 @@
         "category1": "Tree Down",
         "category2": "Tree Down",
         "created": "2026-12-30T04:59:35.000Z",
-        "updated": "2026-12-30T05:25:45.000Z",
-        "resources": 1,
+        "updated": "2026-12-30T05:56:26.000Z",
+        "resources": 2,
         "location": "Montmorency"
       },
       "type": "Feature",
@@ -2936,7 +2956,6 @@
   "properties": {
     "conditions": {
       "fdr": {
-        "Mallee": "HIGH",
         "East Gippsland": "MODERATE",
         "West and South Gippsland": "MODERATE",
         "North East": "MODERATE",
@@ -2944,7 +2963,8 @@
         "North Central": "MODERATE",
         "Northern Country": "HIGH",
         "South West": "MODERATE",
-        "Wimmera": "HIGH"
+        "Wimmera": "HIGH",
+        "Mallee": "HIGH"
       },
       "tfb": {
         "East Gippsland": "NO - RESTRICTIONS MAY APPLY",
@@ -2960,7 +2980,6 @@
       "forecasts": [
         {
           "fdr": {
-            "Mallee": "HIGH",
             "East Gippsland": "MODERATE",
             "West and South Gippsland": "MODERATE",
             "North East": "MODERATE",
@@ -2968,7 +2987,8 @@
             "North Central": "MODERATE",
             "Northern Country": "HIGH",
             "South West": "MODERATE",
-            "Wimmera": "HIGH"
+            "Wimmera": "HIGH",
+            "Mallee": "HIGH"
           },
           "tfb": {
             "East Gippsland": "NO - RESTRICTIONS MAY APPLY",
@@ -3160,7 +3180,7 @@
       }
     },
     "notices": [],
-    "lastUpdated": "2026-12-30T05:45:20.852Z",
-    "featureCount": 236
+    "lastUpdated": "2026-12-30T05:58:20.173Z",
+    "featureCount": 237
   }
 }

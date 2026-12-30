@@ -928,25 +928,6 @@
     {
       "type": "Feature",
       "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.57225000000005,
-          -30.969765999999936
-        ]
-      },
-      "properties": {
-        "title": "DARJEELING RD, WALCHA",
-        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
-        "category": "Advice",
-        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/692294",
-        "guid_isPermaLink": "true",
-        "pubDate": "30/12/2026 5:05:00 AM",
-        "description": "ALERT LEVEL: Advice <br />LOCATION: DARJEELING RD, WALCHA 2354 <br />COUNCIL AREA: Walcha <br />STATUS: Under control <br />TYPE: Grass Fire <br />FIRE: Yes <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 30 Dec 2026 16:05"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
         "type": "GeometryCollection",
         "geometries": [
           {
@@ -16607,17 +16588,176 @@
         "category": "Advice",
         "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/690937",
         "guid_isPermaLink": "true",
-        "pubDate": "29/12/2026 11:07:00 PM",
-        "description": "ALERT LEVEL: Advice <br />LOCATION: MOUNT CARL RD, GOONOO FOREST 2830 <br />COUNCIL AREA: Dubbo Regional <br />STATUS: Under control <br />TYPE: Bush Fire <br />FIRE: Yes <br />SIZE: 2105 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 30 Dec 2026 10:07"
+        "pubDate": "30/12/2026 4:34:00 AM",
+        "description": "ALERT LEVEL: Advice <br />LOCATION: MOUNT CARL RD, GOONOO FOREST 2830 <br />COUNCIL AREA: Dubbo Regional <br />STATUS: Under control <br />TYPE: Bush Fire <br />FIRE: Yes <br />SIZE: 2105 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 30 Dec 2026 15:34"
       }
     },
     {
       "type": "Feature",
       "geometry": {
-        "type": "Point",
-        "coordinates": [
-          150.61056375500004,
-          -32.96781628799994
+        "type": "GeometryCollection",
+        "geometries": [
+          {
+            "type": "Point",
+            "coordinates": [
+              150.61056375500004,
+              -32.96781628799994
+            ]
+          },
+          {
+            "type": "GeometryCollection",
+            "geometries": [
+              {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      150.609845616,
+                      -32.9661048089999
+                    ],
+                    [
+                      150.611017222,
+                      -32.966643748
+                    ],
+                    [
+                      150.612682844,
+                      -32.9671910239999
+                    ],
+                    [
+                      150.61327771,
+                      -32.9678572729999
+                    ],
+                    [
+                      150.61415811,
+                      -32.9683331649999
+                    ],
+                    [
+                      150.61570476,
+                      -32.969261155
+                    ],
+                    [
+                      150.615324046,
+                      -32.9698322259999
+                    ],
+                    [
+                      150.614729181,
+                      -32.970688832
+                    ],
+                    [
+                      150.614752976,
+                      -32.971688205
+                    ],
+                    [
+                      150.614515029,
+                      -32.9724972229999
+                    ],
+                    [
+                      150.614181905,
+                      -32.973187266
+                    ],
+                    [
+                      150.613920164,
+                      -32.9739248989999
+                    ],
+                    [
+                      150.613111148,
+                      -32.973782131
+                    ],
+                    [
+                      150.612611459,
+                      -32.9731396769999
+                    ],
+                    [
+                      150.611969007,
+                      -32.972354454
+                    ],
+                    [
+                      150.611707265,
+                      -32.9719499459999
+                    ],
+                    [
+                      150.611374141,
+                      -32.9711409289999
+                    ],
+                    [
+                      150.610969631,
+                      -32.970117761
+                    ],
+                    [
+                      150.610565124,
+                      -32.9693087439999
+                    ],
+                    [
+                      150.610065437,
+                      -32.968642495
+                    ],
+                    [
+                      150.60961334,
+                      -32.967952452
+                    ],
+                    [
+                      150.609470572,
+                      -32.9672386129999
+                    ],
+                    [
+                      150.609779902,
+                      -32.966477186
+                    ],
+                    [
+                      150.609845616,
+                      -32.9661048089999
+                    ]
+                  ]
+                ]
+              },
+              {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      150.609845616,
+                      -32.9661048089999
+                    ],
+                    [
+                      150.60982749,
+                      -32.966096471
+                    ],
+                    [
+                      150.609851286,
+                      -32.9660726769999
+                    ],
+                    [
+                      150.609845616,
+                      -32.9661048089999
+                    ]
+                  ]
+                ]
+              },
+              {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      150.609968354,
+                      -32.966031691
+                    ],
+                    [
+                      150.609898875,
+                      -32.966001294
+                    ],
+                    [
+                      150.609970259,
+                      -32.966025088
+                    ],
+                    [
+                      150.609968354,
+                      -32.966031691
+                    ]
+                  ]
+                ]
+              }
+            ]
+          }
         ]
       },
       "properties": {
@@ -17897,25 +18037,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          149.0189361570001,
-          -32.814868926999964
-        ]
-      },
-      "properties": {
-        "title": "CANOBLA RD, STUART TOWN",
-        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
-        "category": "Not Applicable",
-        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/692243",
-        "guid_isPermaLink": "true",
-        "pubDate": "30/12/2026 2:04:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: CANOBLA RD, STUART TOWN 2820 <br />COUNCIL AREA: Dubbo Regional <br />STATUS: Under control <br />TYPE: Bush Fire <br />FIRE: Yes <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 30 Dec 2026 13:04"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           149.05380000000002,
           -32.80196999899994
         ]
@@ -17928,6 +18049,25 @@
         "guid_isPermaLink": "true",
         "pubDate": "29/12/2026 4:37:00 PM",
         "description": "ALERT LEVEL: Not Applicable <br />LOCATION: CANOBLA RD, STUART TOWN 2820 <br />COUNCIL AREA: Dubbo Regional <br />STATUS: Under control <br />TYPE: Bush Fire <br />FIRE: Yes <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 30 Dec 2026 03:37"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.0189361570001,
+          -32.814868926999964
+        ]
+      },
+      "properties": {
+        "title": "CANOBLA RD, STUART TOWN",
+        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
+        "category": "Not Applicable",
+        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/692243",
+        "guid_isPermaLink": "true",
+        "pubDate": "30/12/2026 2:04:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: CANOBLA RD, STUART TOWN 2820 <br />COUNCIL AREA: Dubbo Regional <br />STATUS: Under control <br />TYPE: Bush Fire <br />FIRE: Yes <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 30 Dec 2026 13:04"
       }
     },
     {
@@ -17985,25 +18125,6 @@
         "guid_isPermaLink": "true",
         "pubDate": "29/12/2026 8:28:00 AM",
         "description": "ALERT LEVEL: Not Applicable <br />LOCATION: COTSWOLD RD, MATHOURA 2710 <br />COUNCIL AREA: Murray River <br />STATUS: Under control <br />TYPE: Haystack fire <br />FIRE: Yes <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 29 Dec 2026 19:28"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          149.8433100000001,
-          -29.46457799999996
-        ]
-      },
-      "properties": {
-        "title": "FROME ST, MOREE",
-        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
-        "category": "Not Applicable",
-        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/692289",
-        "guid_isPermaLink": "true",
-        "pubDate": "30/12/2026 5:40:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: MOREE POLICE STATION, FROME ST, MOREE 2400 <br />COUNCIL AREA: Moree Plains <br />STATUS: Under control <br />TYPE: Fire Alarm <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Fire and Rescue NSW <br />UPDATED: 30 Dec 2026 16:40"
       }
     },
     {
@@ -18374,8 +18495,8 @@
         "category": "Not Applicable",
         "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/690214",
         "guid_isPermaLink": "true",
-        "pubDate": "29/12/2026 9:48:00 PM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: GOAN CREEK RD, BALLIMORE 2830 <br />COUNCIL AREA: Dubbo Regional <br />STATUS: Under control <br />TYPE: Bush Fire <br />FIRE: Yes <br />SIZE: 449 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 30 Dec 2026 08:48"
+        "pubDate": "30/12/2026 5:56:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: GOAN CREEK RD, BALLIMORE 2830 <br />COUNCIL AREA: Dubbo Regional <br />STATUS: Under control <br />TYPE: Bush Fire <br />FIRE: Yes <br />SIZE: 449 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 30 Dec 2026 16:56"
       }
     },
     {
@@ -18547,25 +18668,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          152.9935610000001,
-          -30.95128699999998
-        ]
-      },
-      "properties": {
-        "title": "PLUMMERS LANE, RAINBOW REACH",
-        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
-        "category": "Not Applicable",
-        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/692266",
-        "guid_isPermaLink": "true",
-        "pubDate": "30/12/2026 3:26:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: PLUMMERS LANE, RAINBOW REACH 2440 <br />COUNCIL AREA: Kempsey <br />STATUS: Under control <br />TYPE: Vehicle/Equipment Fire <br />FIRE: Yes <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 30 Dec 2026 14:26"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           151.77185058600003,
           -32.744716643999936
         ]
@@ -18578,25 +18680,6 @@
         "guid_isPermaLink": "true",
         "pubDate": "30/12/2026 1:29:00 AM",
         "description": "ALERT LEVEL: Not Applicable <br />LOCATION: PORT STEPHENS SES STATION RAYMOND TERRACE 2318 <br />COUNCIL AREA: Port Stephens <br />STATUS: Under control <br />TYPE: Assist Other Agency <br />FIRE: No <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: State Emergency Service <br />UPDATED: 30 Dec 2026 12:29"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          152.8856300000001,
-          -30.368149999999957
-        ]
-      },
-      "properties": {
-        "title": "PROMISED LAND GLENIFFER",
-        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
-        "category": "Not Applicable",
-        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/692284",
-        "guid_isPermaLink": "true",
-        "pubDate": "30/12/2026 4:21:00 AM",
-        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: PROMISED LAND GLENIFFER 2454 <br />COUNCIL AREA: Bellingen <br />STATUS: Responding <br />TYPE: Bush Fire <br />FIRE: Yes <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 30 Dec 2026 15:21"
       }
     },
     {
@@ -18635,6 +18718,25 @@
         "guid_isPermaLink": "true",
         "pubDate": "30/12/2026 4:56:00 AM",
         "description": "ALERT LEVEL: Not Applicable <br />LOCATION: TOOSE RD, COMARA 2440 <br />COUNCIL AREA: Kempsey <br />STATUS: Responding <br />TYPE: Bush Fire <br />FIRE: Yes <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 30 Dec 2026 15:56"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.82215000000008,
+          -33.603129999999965
+        ]
+      },
+      "properties": {
+        "title": "WILBERFORCE RD, WINDSOR",
+        "link": "https://www.rfs.nsw.gov.au/fire-information/fires-near-me",
+        "category": "Not Applicable",
+        "guid": "https://incidents.rfs.nsw.gov.au/api/v1/incidents/692299",
+        "guid_isPermaLink": "true",
+        "pubDate": "30/12/2026 5:36:00 AM",
+        "description": "ALERT LEVEL: Not Applicable <br />LOCATION: WILBERFORCE RD, WINDSOR 2756 <br />COUNCIL AREA: Hawkesbury <br />STATUS: Responding <br />TYPE: Grass Fire <br />FIRE: Yes <br />SIZE: 0 ha <br />RESPONSIBLE AGENCY: Rural Fire Service <br />UPDATED: 30 Dec 2026 16:36"
       }
     },
     {
