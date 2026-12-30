@@ -1,0 +1,205 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1072311,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.61992599999996,
+          -34.557140000000004
+        ]
+      },
+      "properties": {
+        "objectid": 1072311,
+        "ident": "F2612290118",
+        "atom_id": "F2612290118-2026-12-29T13:57:36+10:30",
+        "title": "GRASS FIRE : SWAN REACH",
+        "sent": 1798514856000,
+        "updated": 1798514856000,
+        "effective": 1798514856000,
+        "expires": null,
+        "inc_name": "SWAN REACH",
+        "location": "STOTT, SWAN REACH",
+        "inc_level": 2,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": null,
+        "headline": "SWAN REACH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.55714,
+        "long": 139.619926,
+        "incs": "F-261229-0118 SWAN REACH, STOTT HWY (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1072312,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.33489999999995,
+          -29.916600000000017
+        ]
+      },
+      "properties": {
+        "objectid": 1072312,
+        "ident": "F2612160173",
+        "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
+        "title": "GRASS FIRE : OOLDEA",
+        "sent": 1797416908000,
+        "updated": 1797416908000,
+        "effective": 1797416908000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "OOLDEA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -29.9166,
+        "long": 131.3349,
+        "incs": "F-261216-0173 OOLDEA,   (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1072313,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.61992599999996,
+          -34.557140000000004
+        ]
+      },
+      "properties": {
+        "objectid": 1072313,
+        "ident": "F2612290118",
+        "atom_id": "F2612290118-2026-12-30T12:20:43+10:30-20261230122340",
+        "title": "GRASS FIRE : SWAN REACH",
+        "sent": 1798595738000,
+        "updated": 1798595738000,
+        "effective": 1798595738000,
+        "expires": 1798684200000,
+        "inc_name": "SWAN REACH",
+        "location": "STOTT, SWAN REACH",
+        "inc_level": 2,
+        "inc_status": "Safe",
+        "warn_level": "Advice",
+        "event": "grass fire",
+        "cat": "Fire",
+        "sub_cat": "grass fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": "Return with Caution",
+        "headline": "Advice:Bushfire SWAN REACH - Return with Caution",
+        "instruct": "Return with Caution",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Prepare",
+        "web": "https://data.eso.sa.gov.au/notifications/prod/CFS-Bushfire-Advice-Return-with-Caution-Swan-Reach-20261230122340.html",
+        "lat": -34.55714,
+        "long": 139.619926,
+        "incs": "F-261229-0118 Swan Reach, Stott Hwy (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1072314,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.257967,
+          -35.51478500000002
+        ]
+      },
+      "properties": {
+        "objectid": 1072314,
+        "ident": "F2612290109",
+        "atom_id": "F2612290109-2026-12-29T13:42:02+10:30",
+        "title": "GRASS FIRE : WIRRINA COVE",
+        "sent": 1798513922000,
+        "updated": 1798513922000,
+        "effective": 1798513922000,
+        "expires": null,
+        "inc_name": "WIRRINA COVE",
+        "location": "MAIN SOUTH, WIRRINA COVE",
+        "inc_level": 1,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MOUNT LOFTY RANGES",
+        "cta": null,
+        "headline": "WIRRINA COVE : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -35.514784999999996,
+        "long": 138.257967,
+        "incs": "F-261229-0109 Wirrina Cove, Main South Rd (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1072315,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.64580999999998,
+          -34.622217999999975
+        ]
+      },
+      "properties": {
+        "objectid": 1072315,
+        "ident": "F2612290144",
+        "atom_id": "F2612290144-2026-12-29T14:55:25+10:30",
+        "title": "GRASS FIRE : GAWLER RIVER",
+        "sent": 1798518325000,
+        "updated": 1798518325000,
+        "effective": 1798518325000,
+        "expires": null,
+        "inc_name": "GAWLER RIVER",
+        "location": "GAWLER RIVER RD / HEASLIP RD, GAWLER RIVER",
+        "inc_level": 1,
+        "inc_status": "Contained",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MID NORTH",
+        "cta": null,
+        "headline": "GAWLER RIVER : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.622218,
+        "long": 138.64581,
+        "incs": "F-261229-0144 Gawler River, Gawler River Rd / Heaslip Rd  (Grass Fire)"
+      }
+    }
+  ]
+}
