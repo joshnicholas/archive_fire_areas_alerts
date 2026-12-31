@@ -1,0 +1,525 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1076696,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.78565300000002,
+          -35.51681500000001
+        ]
+      },
+      "properties": {
+        "objectid": 1076696,
+        "ident": "F2701010010",
+        "atom_id": "F2701010010-2027-01-01T00:06:17+10:30",
+        "title": "GRASS FIRE : GOOLWA SOUTH",
+        "sent": 1798724177000,
+        "updated": 1798724177000,
+        "effective": 1798724177000,
+        "expires": null,
+        "inc_name": "GOOLWA SOUTH",
+        "location": "BARRAGE, GOOLWA SOUTH",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MOUNT LOFTY RANGES",
+        "cta": null,
+        "headline": "GOOLWA SOUTH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -35.516815,
+        "long": 138.785653,
+        "incs": "F-270101-0010 GOOLWA SOUTH, BARRAGE RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1076697,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.62659599999995,
+          -34.73985499999998
+        ]
+      },
+      "properties": {
+        "objectid": 1076697,
+        "ident": "F2701010009",
+        "atom_id": "F2701010009-2027-01-01T00:05:01+10:30",
+        "title": "GRASS FIRE : SALISBURY NORTH",
+        "sent": 1798724101000,
+        "updated": 1798724101000,
+        "effective": 1798724101000,
+        "expires": null,
+        "inc_name": "SALISBURY NORTH",
+        "location": "NANGARI, SALISBURY NORTH",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "ADELAIDE METROPOLITAN",
+        "cta": null,
+        "headline": "SALISBURY NORTH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.739855000000006,
+        "long": 138.626596,
+        "incs": "F-270101-0009 SALISBURY NORTH, NANGARI RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1076698,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.448131,
+          -35.334925999999996
+        ]
+      },
+      "properties": {
+        "objectid": 1076698,
+        "ident": "F2701010008",
+        "atom_id": "F2701010008-2027-01-01T00:04:18+10:30",
+        "title": "GRASS FIRE : SELLICKS BEACH",
+        "sent": 1798724058000,
+        "updated": 1798724058000,
+        "effective": 1798724058000,
+        "expires": null,
+        "inc_name": "SELLICKS BEACH",
+        "location": "GISBORNE AV / ESPLANADE, SELLICKS BEACH",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MOUNT LOFTY RANGES",
+        "cta": null,
+        "headline": "SELLICKS BEACH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -35.334925999999996,
+        "long": 138.44813100000002,
+        "incs": "F-270101-0008 SELLICKS BEACH, GISBORNE AV / ESPLANADE  (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1076699,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.67418499999997,
+          -34.034853
+        ]
+      },
+      "properties": {
+        "objectid": 1076699,
+        "ident": "F2701010007",
+        "atom_id": "F2701010007-2027-01-01T00:04:03+10:30",
+        "title": "GRASS FIRE : MORGAN",
+        "sent": 1798724043000,
+        "updated": 1798724043000,
+        "effective": 1798724043000,
+        "expires": null,
+        "inc_name": "MORGAN",
+        "location": "RAILWAY, MORGAN",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "RIVERLAND",
+        "cta": null,
+        "headline": "MORGAN : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.034853,
+        "long": 139.67418500000002,
+        "incs": "F-270101-0007 MORGAN, RAILWAY TCE (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1076700,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.48481900000002,
+          -35.17568399999999
+        ]
+      },
+      "properties": {
+        "objectid": 1076700,
+        "ident": "F2701010005",
+        "atom_id": "F2701010005-2027-01-01T00:03:34+10:30",
+        "title": "GRASS FIRE : SEAFORD MEADOWS",
+        "sent": 1798724014000,
+        "updated": 1798724014000,
+        "effective": 1798724014000,
+        "expires": null,
+        "inc_name": "SEAFORD MEADOWS",
+        "location": "CORDAGE, SEAFORD MEADOWS",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "ADELAIDE METROPOLITAN",
+        "cta": null,
+        "headline": "SEAFORD MEADOWS : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -35.175684000000004,
+        "long": 138.48481900000002,
+        "incs": "F-270101-0005 SEAFORD MEADOWS, CORDAGE CT (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1076701,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.89366099999995,
+          -34.49797100000001
+        ]
+      },
+      "properties": {
+        "objectid": 1076701,
+        "ident": "F2701010004",
+        "atom_id": "F2701010004-2027-01-01T00:03:19+10:30",
+        "title": "GRASS FIRE : ROGUES POINT",
+        "sent": 1798723999000,
+        "updated": 1798723999000,
+        "effective": 1798723999000,
+        "expires": null,
+        "inc_name": "ROGUES POINT",
+        "location": "CHAPMAN, ROGUES POINT",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "YORKE PENINSULA",
+        "cta": null,
+        "headline": "ROGUES POINT : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.497971,
+        "long": 137.89366099999998,
+        "incs": "F-270101-0004 ROGUES POINT, CHAPMAN RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1076702,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.68081600000005,
+          -34.68065899999999
+        ]
+      },
+      "properties": {
+        "objectid": 1076702,
+        "ident": "F2612310178",
+        "atom_id": "F2612310178-2026-12-31T23:59:15+10:30",
+        "title": "GRASS FIRE : SMITHFIELD PLAINS",
+        "sent": 1798723755000,
+        "updated": 1798723755000,
+        "effective": 1798723755000,
+        "expires": null,
+        "inc_name": "SMITHFIELD PLAINS",
+        "location": "COVENTRY RD / BEAUMONT RD, SMITHFIELD PLAINS",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "ADELAIDE METROPOLITAN",
+        "cta": null,
+        "headline": "SMITHFIELD PLAINS : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.680659,
+        "long": 138.680816,
+        "incs": "F-261231-0178 SMITHFIELD PLAINS, COVENTRY RD / BEAUMONT RD  (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1076703,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.50479399999995,
+          -34.902840000000026
+        ]
+      },
+      "properties": {
+        "objectid": 1076703,
+        "ident": "F2612310177",
+        "atom_id": "F2612310177-2026-12-31T23:58:04+10:30",
+        "title": "RUBBISH OR WASTE : GRANGE",
+        "sent": 1798723684000,
+        "updated": 1798723684000,
+        "effective": 1798723684000,
+        "expires": null,
+        "inc_name": "GRANGE",
+        "location": "WESTMORELAND, GRANGE",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Rubbish Or Waste",
+        "cat": "Fire",
+        "sub_cat": "Rubbish Or Waste",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "ADELAIDE METROPOLITAN",
+        "cta": null,
+        "headline": "GRANGE : RUBBISH OR WASTE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.90284,
+        "long": 138.504794,
+        "incs": "F-261231-0177 GRANGE, WESTMORELAND RD (RUBBISH OR WASTE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1076704,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.72624800000006,
+          -34.59898199999998
+        ]
+      },
+      "properties": {
+        "objectid": 1076704,
+        "ident": "F2701010011",
+        "atom_id": "F2701010011-2027-01-01T00:09:54+10:30",
+        "title": "GRASS FIRE : WARD BELT",
+        "sent": 1798724394000,
+        "updated": 1798724394000,
+        "effective": 1798724394000,
+        "expires": null,
+        "inc_name": "WARD BELT",
+        "location": "GAWLER, WARD BELT",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "MID NORTH",
+        "cta": null,
+        "headline": "WARD BELT : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.598982,
+        "long": 138.726248,
+        "incs": "F-270101-0011 WARD BELT, GAWLER BYPA (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1076705,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.021203,
+          -33.17884600000002
+        ]
+      },
+      "properties": {
+        "objectid": 1076705,
+        "ident": "F2612310144",
+        "atom_id": "F2612310144-2026-12-31T21:38:11+10:30",
+        "title": "GRASS FIRE : GERMEIN BAY",
+        "sent": 1798715291000,
+        "updated": 1798715291000,
+        "effective": 1798715291000,
+        "expires": null,
+        "inc_name": "GERMEIN BAY",
+        "location": "UNNAMED, GERMEIN BAY",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "MID NORTH",
+        "cta": null,
+        "headline": "GERMEIN BAY : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -33.178846,
+        "long": 138.02120299999999,
+        "incs": "F-261231-0144 GERMEIN BAY, UNNAMED  (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1076706,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.176284,
+          -26.263593000000014
+        ]
+      },
+      "properties": {
+        "objectid": 1076706,
+        "ident": "F2612310115",
+        "atom_id": "F2612310115-2026-12-31T19:50:21+10:30",
+        "title": "GRASS FIRE : PUKATJA",
+        "sent": 1798708821000,
+        "updated": 1798708821000,
+        "effective": 1798708821000,
+        "expires": null,
+        "inc_name": "PUKATJA",
+        "location": "ERNABELLA VICTORY DOWNS, PUKATJA",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "PUKATJA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -26.263593,
+        "long": 132.17628399999998,
+        "incs": "F-261231-0115 PUKATJA, ERNABELLA VICTORY DOWNS RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1076707,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.61992599999996,
+          -34.557140000000004
+        ]
+      },
+      "properties": {
+        "objectid": 1076707,
+        "ident": "F2612290118",
+        "atom_id": "F2612290118-2026-12-29T13:57:36+10:30",
+        "title": "GRASS FIRE : SWAN REACH",
+        "sent": 1798514856000,
+        "updated": 1798514856000,
+        "effective": 1798514856000,
+        "expires": null,
+        "inc_name": "SWAN REACH",
+        "location": "STOTT, SWAN REACH",
+        "inc_level": 2,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": null,
+        "headline": "SWAN REACH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.55714,
+        "long": 139.619926,
+        "incs": "F-261229-0118 Swan Reach, Stott Hwy (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1076708,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.33489999999995,
+          -29.916600000000017
+        ]
+      },
+      "properties": {
+        "objectid": 1076708,
+        "ident": "F2612160173",
+        "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
+        "title": "GRASS FIRE : OOLDEA",
+        "sent": 1797416908000,
+        "updated": 1797416908000,
+        "effective": 1797416908000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "OOLDEA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -29.9166,
+        "long": 131.3349,
+        "incs": "F-261216-0173 Ooldea,   (Grass Fire)"
+      }
+    }
+  ]
+}
