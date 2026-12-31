@@ -1,0 +1,245 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1078465,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.95506799999998,
+          -34.71828799999997
+        ]
+      },
+      "properties": {
+        "objectid": 1078465,
+        "ident": "F2701010048",
+        "atom_id": "F2701010048-2027-01-01T09:34:49+10:30",
+        "title": "GRASS FIRE : MOUNT CRAWFORD",
+        "sent": 1798758289000,
+        "updated": 1798758289000,
+        "effective": 1798758289000,
+        "expires": null,
+        "inc_name": "MOUNT CRAWFORD",
+        "location": "MURRAY VALE, MOUNT CRAWFORD",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MOUNT LOFTY RANGES",
+        "cta": null,
+        "headline": "MOUNT CRAWFORD : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.718288,
+        "long": 138.955068,
+        "incs": "F-270101-0048 MOUNT CRAWFORD, MURRAY VALE RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1078466,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.58727299999998,
+          -34.77693900000003
+        ]
+      },
+      "properties": {
+        "objectid": 1078466,
+        "ident": "F2701010046",
+        "atom_id": "F2701010046-2027-01-01T08:24:09+10:30",
+        "title": "BOLIVAR : HAZARDOUS MATERIALS",
+        "sent": 1798754049000,
+        "updated": 1798754049000,
+        "effective": 1798754049000,
+        "expires": null,
+        "inc_name": "BOLIVAR",
+        "location": "NORTH SOUTH, BOLIVAR",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Hazardous materials",
+        "cat": "Hazardous materials",
+        "sub_cat": "Hazardous materials",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MOUNT LOFTY RANGES",
+        "cta": null,
+        "headline": "BOLIVAR : HAZARDOUS MATERIALS",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.776939,
+        "long": 138.58727299999998,
+        "incs": "F-270101-0046 BOLIVAR, NORTH SOUTH MTWY (MINOR CLEANUP)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1078467,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.02634799999998,
+          -26.764268000000015
+        ]
+      },
+      "properties": {
+        "objectid": 1078467,
+        "ident": "F2701010021",
+        "atom_id": "F2701010021-2027-01-01T01:27:44+10:30",
+        "title": "GRASS FIRE : KALTJITI",
+        "sent": 1798729064000,
+        "updated": 1798729064000,
+        "effective": 1798729064000,
+        "expires": null,
+        "inc_name": "KALTJITI",
+        "location": "FREGON, KALTJITI",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "KALTJITI : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -26.764267999999998,
+        "long": 132.02634799999998,
+        "incs": "F-270101-0021 KALTJITI, FREGON RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1078468,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.176284,
+          -26.263593000000014
+        ]
+      },
+      "properties": {
+        "objectid": 1078468,
+        "ident": "F2612310115",
+        "atom_id": "F2612310115-2026-12-31T19:50:21+10:30",
+        "title": "GRASS FIRE : PUKATJA",
+        "sent": 1798708821000,
+        "updated": 1798708821000,
+        "effective": 1798708821000,
+        "expires": null,
+        "inc_name": "PUKATJA",
+        "location": "ERNABELLA VICTORY DOWNS, PUKATJA",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "PUKATJA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -26.263593,
+        "long": 132.17628399999998,
+        "incs": "F-261231-0115 PUKATJA, ERNABELLA VICTORY DOWNS RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1078469,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.61992599999996,
+          -34.557140000000004
+        ]
+      },
+      "properties": {
+        "objectid": 1078469,
+        "ident": "F2612290118",
+        "atom_id": "F2612290118-2026-12-29T13:57:36+10:30",
+        "title": "GRASS FIRE : SWAN REACH",
+        "sent": 1798514856000,
+        "updated": 1798514856000,
+        "effective": 1798514856000,
+        "expires": null,
+        "inc_name": "SWAN REACH",
+        "location": "STOTT, SWAN REACH",
+        "inc_level": 2,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": null,
+        "headline": "SWAN REACH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.55714,
+        "long": 139.619926,
+        "incs": "F-261229-0118 Swan Reach, Stott Hwy (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1078470,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.33489999999995,
+          -29.916600000000017
+        ]
+      },
+      "properties": {
+        "objectid": 1078470,
+        "ident": "F2612160173",
+        "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
+        "title": "GRASS FIRE : OOLDEA",
+        "sent": 1797416908000,
+        "updated": 1797416908000,
+        "effective": 1797416908000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "OOLDEA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -29.9166,
+        "long": 131.3349,
+        "incs": "F-261216-0173 Ooldea,   (Grass Fire)"
+      }
+    }
+  ]
+}
