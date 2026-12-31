@@ -1,0 +1,245 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1075452,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.021203,
+          -33.17884600000002
+        ]
+      },
+      "properties": {
+        "objectid": 1075452,
+        "ident": "F2612310144",
+        "atom_id": "F2612310144-2026-12-31T21:38:11+10:30",
+        "title": "GRASS FIRE : GERMEIN BAY",
+        "sent": 1798715291000,
+        "updated": 1798715291000,
+        "effective": 1798715291000,
+        "expires": null,
+        "inc_name": "GERMEIN BAY",
+        "location": "UNNAMED, GERMEIN BAY",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "MID NORTH",
+        "cta": null,
+        "headline": "GERMEIN BAY : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -33.178846,
+        "long": 138.02120299999999,
+        "incs": "F-261231-0144 GERMEIN BAY, UNNAMED  (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1075453,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.57603500000005,
+          -34.99128999999999
+        ]
+      },
+      "properties": {
+        "objectid": 1075453,
+        "ident": "F2612310125",
+        "atom_id": "F2612310125-2026-12-31T21:03:55+10:30",
+        "title": "STRUCTURE FIRE : MELROSE PARK",
+        "sent": 1798713235000,
+        "updated": 1798713235000,
+        "effective": 1798713235000,
+        "expires": null,
+        "inc_name": "MELROSE PARK",
+        "location": "ALLAN, MELROSE PARK",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Structure Fire",
+        "cat": "Fire",
+        "sub_cat": "Structure Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "ADELAIDE METROPOLITAN",
+        "cta": null,
+        "headline": "MELROSE PARK : STRUCTURE FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.99129,
+        "long": 138.576035,
+        "incs": "F-261231-0125 MELROSE PARK, ALLAN ST (STRUCTURE FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1075454,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.28018299999997,
+          -35.11264699999998
+        ]
+      },
+      "properties": {
+        "objectid": 1075454,
+        "ident": "F2612310147",
+        "atom_id": "F2612310147-2026-12-31T21:41:11+10:30",
+        "title": "GRASS FIRE : MURRAY BRIDGE EAST",
+        "sent": 1798715471000,
+        "updated": 1798715471000,
+        "effective": 1798715471000,
+        "expires": null,
+        "inc_name": "MURRAY BRIDGE EAST",
+        "location": "SIESTA, MURRAY BRIDGE EAST",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": null,
+        "headline": "MURRAY BRIDGE EAST : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -35.112647,
+        "long": 139.280183,
+        "incs": "F-261231-0147 MURRAY BRIDGE EAST, SIESTA DR (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1075455,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.176284,
+          -26.263593000000014
+        ]
+      },
+      "properties": {
+        "objectid": 1075455,
+        "ident": "F2612310115",
+        "atom_id": "F2612310115-2026-12-31T19:50:21+10:30",
+        "title": "GRASS FIRE : PUKATJA",
+        "sent": 1798708821000,
+        "updated": 1798708821000,
+        "effective": 1798708821000,
+        "expires": null,
+        "inc_name": "PUKATJA",
+        "location": "ERNABELLA VICTORY DOWNS, PUKATJA",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "PUKATJA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -26.263593,
+        "long": 132.17628399999998,
+        "incs": "F-261231-0115 PUKATJA, ERNABELLA VICTORY DOWNS RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1075456,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.61992599999996,
+          -34.557140000000004
+        ]
+      },
+      "properties": {
+        "objectid": 1075456,
+        "ident": "F2612290118",
+        "atom_id": "F2612290118-2026-12-29T13:57:36+10:30",
+        "title": "GRASS FIRE : SWAN REACH",
+        "sent": 1798514856000,
+        "updated": 1798514856000,
+        "effective": 1798514856000,
+        "expires": null,
+        "inc_name": "SWAN REACH",
+        "location": "STOTT, SWAN REACH",
+        "inc_level": 2,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": null,
+        "headline": "SWAN REACH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.55714,
+        "long": 139.619926,
+        "incs": "F-261229-0118 Swan Reach, Stott Hwy (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1075457,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.33489999999995,
+          -29.916600000000017
+        ]
+      },
+      "properties": {
+        "objectid": 1075457,
+        "ident": "F2612160173",
+        "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
+        "title": "GRASS FIRE : OOLDEA",
+        "sent": 1797416908000,
+        "updated": 1797416908000,
+        "effective": 1797416908000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "OOLDEA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -29.9166,
+        "long": 131.3349,
+        "incs": "F-261216-0173 Ooldea,   (Grass Fire)"
+      }
+    }
+  ]
+}
