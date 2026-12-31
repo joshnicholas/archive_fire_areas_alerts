@@ -1,0 +1,245 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1074239,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.58480999999995,
+          -34.89580799999999
+        ]
+      },
+      "properties": {
+        "objectid": 1074239,
+        "ident": "F2612310059",
+        "atom_id": "F2612310059-2026-12-31T12:43:50+10:30",
+        "title": "RUBBISH OR WASTE : OVINGHAM",
+        "sent": 1798683230000,
+        "updated": 1798683230000,
+        "effective": 1798683230000,
+        "expires": null,
+        "inc_name": "OVINGHAM",
+        "location": "DEVONPORT, OVINGHAM",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Rubbish Or Waste",
+        "cat": "Fire",
+        "sub_cat": "Rubbish Or Waste",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "ADELAIDE METROPOLITAN",
+        "cta": null,
+        "headline": "OVINGHAM : RUBBISH OR WASTE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.895808,
+        "long": 138.58481,
+        "incs": "F-261231-0059 OVINGHAM, DEVONPORT TCE (RUBBISH OR WASTE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1074240,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.82252400000004,
+          -32.97061400000001
+        ]
+      },
+      "properties": {
+        "objectid": 1074240,
+        "ident": "F2612310053",
+        "atom_id": "F2612310053-2026-12-31T12:05:47+10:30",
+        "title": "GRASS FIRE : PETERBOROUGH",
+        "sent": 1798680947000,
+        "updated": 1798680947000,
+        "effective": 1798680947000,
+        "expires": null,
+        "inc_name": "PETERBOROUGH",
+        "location": "FOWLERS, PETERBOROUGH",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "FLINDERS",
+        "cta": null,
+        "headline": "PETERBOROUGH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -32.970614,
+        "long": 138.822524,
+        "incs": "F-261231-0053 Peterborough, Fowlers Rd (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1074241,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.579429,
+          -34.68210800000003
+        ]
+      },
+      "properties": {
+        "objectid": 1074241,
+        "ident": "F2612310037",
+        "atom_id": "F2612310037-2026-12-31T10:36:58+10:30",
+        "title": "STRUCTURE FIRE : VIRGINIA",
+        "sent": 1798675618000,
+        "updated": 1798675618000,
+        "effective": 1798675618000,
+        "expires": null,
+        "inc_name": "VIRGINIA",
+        "location": "KING, VIRGINIA",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Structure Fire",
+        "cat": "Fire",
+        "sub_cat": "Structure Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MOUNT LOFTY RANGES",
+        "cta": null,
+        "headline": "VIRGINIA : STRUCTURE FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.682108,
+        "long": 138.579429,
+        "incs": "F-261231-0037 Virginia, King Rd (Structure Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1074242,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.61992599999996,
+          -34.557140000000004
+        ]
+      },
+      "properties": {
+        "objectid": 1074242,
+        "ident": "F2612290118",
+        "atom_id": "F2612290118-2026-12-29T13:57:36+10:30",
+        "title": "GRASS FIRE : SWAN REACH",
+        "sent": 1798514856000,
+        "updated": 1798514856000,
+        "effective": 1798514856000,
+        "expires": null,
+        "inc_name": "SWAN REACH",
+        "location": "STOTT, SWAN REACH",
+        "inc_level": 2,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": null,
+        "headline": "SWAN REACH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.55714,
+        "long": 139.619926,
+        "incs": "F-261229-0118 SWAN REACH, STOTT HWY (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1074243,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.33489999999995,
+          -29.916600000000017
+        ]
+      },
+      "properties": {
+        "objectid": 1074243,
+        "ident": "F2612160173",
+        "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
+        "title": "GRASS FIRE : OOLDEA",
+        "sent": 1797416908000,
+        "updated": 1797416908000,
+        "effective": 1797416908000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "OOLDEA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -29.9166,
+        "long": 131.3349,
+        "incs": "F-261216-0173 Ooldea,   (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1074244,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.61992599999996,
+          -34.557140000000004
+        ]
+      },
+      "properties": {
+        "objectid": 1074244,
+        "ident": "F2612290118",
+        "atom_id": "F2612290118-2026-12-30T12:20:43+10:30-20261230122340",
+        "title": "GRASS FIRE : SWAN REACH",
+        "sent": 1798595738000,
+        "updated": 1798595738000,
+        "effective": 1798595738000,
+        "expires": 1798684200000,
+        "inc_name": "SWAN REACH",
+        "location": "STOTT, SWAN REACH",
+        "inc_level": 2,
+        "inc_status": "Safe",
+        "warn_level": "Advice",
+        "event": "grass fire",
+        "cat": "Fire",
+        "sub_cat": "grass fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": "Return with Caution",
+        "headline": "Advice:Bushfire SWAN REACH - Return with Caution",
+        "instruct": "Return with Caution",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Prepare",
+        "web": "https://data.eso.sa.gov.au/notifications/prod/CFS-Bushfire-Advice-Return-with-Caution-Swan-Reach-20261230122340.html",
+        "lat": -34.55714,
+        "long": 139.619926,
+        "incs": "F-261229-0118 Swan Reach, Stott Hwy (Grass Fire)"
+      }
+    }
+  ]
+}
