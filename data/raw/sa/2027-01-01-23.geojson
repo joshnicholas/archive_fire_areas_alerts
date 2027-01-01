@@ -1,0 +1,245 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1080677,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.70225200000004,
+          -34.662058
+        ]
+      },
+      "properties": {
+        "objectid": 1080677,
+        "ident": "F2701010107",
+        "atom_id": "F2701010107-2027-01-01T23:52:43+10:30",
+        "title": "GRASS FIRE : MUNNO PARA",
+        "sent": 1798809763000,
+        "updated": 1798809763000,
+        "effective": 1798809763000,
+        "expires": null,
+        "inc_name": "MUNNO PARA",
+        "location": "ALAWOONA, MUNNO PARA",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "ADELAIDE METROPOLITAN",
+        "cta": null,
+        "headline": "MUNNO PARA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.662058,
+        "long": 138.70225200000002,
+        "incs": "F-270101-0107 MUNNO PARA, ALAWOONA RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1080678,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.98497699999996,
+          -35.226579000000015
+        ]
+      },
+      "properties": {
+        "objectid": 1080678,
+        "ident": "F2612310163",
+        "atom_id": "F2612310163-2026-12-31T22:44:58+10:30",
+        "title": "Grass fire : MARION BAY",
+        "sent": 1798719298000,
+        "updated": 1798719298000,
+        "effective": 1798719298000,
+        "expires": null,
+        "inc_name": "MARION BAY",
+        "location": "BRONZEWING, MARION BAY",
+        "inc_level": 1,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "YORKE PENINSULA",
+        "cta": null,
+        "headline": "MARION BAY : Grass fire",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -35.226579,
+        "long": 136.98497700000001,
+        "incs": "F-261231-0163 Marion Bay, Bronzewing Way (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1080679,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.02634799999998,
+          -26.764268000000015
+        ]
+      },
+      "properties": {
+        "objectid": 1080679,
+        "ident": "F2701010021",
+        "atom_id": "F2701010021-2027-01-01T01:27:44+10:30",
+        "title": "Grass fire : KALTJITI",
+        "sent": 1798729064000,
+        "updated": 1798729064000,
+        "effective": 1798729064000,
+        "expires": null,
+        "inc_name": "KALTJITI",
+        "location": "FREGON, KALTJITI",
+        "inc_level": 1,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "KALTJITI : Grass fire",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -26.764267999999998,
+        "long": 132.02634799999998,
+        "incs": "F-270101-0021 Kaltjiti, Fregon Rd (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1080680,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.176284,
+          -26.263593000000014
+        ]
+      },
+      "properties": {
+        "objectid": 1080680,
+        "ident": "F2612310115",
+        "atom_id": "F2612310115-2026-12-31T19:50:21+10:30",
+        "title": "Grass fire : PUKATJA",
+        "sent": 1798708821000,
+        "updated": 1798708821000,
+        "effective": 1798708821000,
+        "expires": null,
+        "inc_name": "PUKATJA",
+        "location": "ERNABELLA VICTORY DOWNS, PUKATJA",
+        "inc_level": 1,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "PUKATJA : Grass fire",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -26.263593,
+        "long": 132.17628399999998,
+        "incs": "F-261231-0115 Pukatja, Ernabella Victory Downs Rd (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1080681,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.61992599999996,
+          -34.557140000000004
+        ]
+      },
+      "properties": {
+        "objectid": 1080681,
+        "ident": "F2612290118",
+        "atom_id": "F2612290118-2026-12-29T13:57:36+10:30",
+        "title": "GRASS FIRE : SWAN REACH",
+        "sent": 1798514856000,
+        "updated": 1798514856000,
+        "effective": 1798514856000,
+        "expires": null,
+        "inc_name": "SWAN REACH",
+        "location": "STOTT, SWAN REACH",
+        "inc_level": 2,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": null,
+        "headline": "SWAN REACH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.55714,
+        "long": 139.619926,
+        "incs": "F-261229-0118 Swan Reach, Stott Hwy (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1080682,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.33489999999995,
+          -29.916600000000017
+        ]
+      },
+      "properties": {
+        "objectid": 1080682,
+        "ident": "F2612160173",
+        "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
+        "title": "GRASS FIRE : OOLDEA",
+        "sent": 1797416908000,
+        "updated": 1797416908000,
+        "effective": 1797416908000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "OOLDEA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -29.9166,
+        "long": 131.3349,
+        "incs": "F-261216-0173 Ooldea,   (Grass Fire)"
+      }
+    }
+  ]
+}
