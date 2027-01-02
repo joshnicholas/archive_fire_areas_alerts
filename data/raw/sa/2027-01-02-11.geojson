@@ -1,0 +1,285 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1082719,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.60042799999997,
+          -35.08086900000001
+        ]
+      },
+      "properties": {
+        "objectid": 1082719,
+        "ident": "F2701020051",
+        "atom_id": "F2701020051-2027-01-02T11:50:47+10:30",
+        "title": "ABERFOYLE PARK : HAZARDOUS MATERIALS",
+        "sent": 1798852847000,
+        "updated": 1798852847000,
+        "effective": 1798852847000,
+        "expires": null,
+        "inc_name": "ABERFOYLE PARK",
+        "location": "WINDEBANKS, ABERFOYLE PARK",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Hazardous materials",
+        "cat": "Hazardous materials",
+        "sub_cat": "Hazardous materials",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MOUNT LOFTY RANGES",
+        "cta": null,
+        "headline": "ABERFOYLE PARK : HAZARDOUS MATERIALS",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -35.08086900000001,
+        "long": 138.600428,
+        "incs": "F-270102-0051 ABERFOYLE PARK, WINDEBANKS RD (HAZMAT)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1082720,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.65580899999998,
+          -34.95181100000002
+        ]
+      },
+      "properties": {
+        "objectid": 1082720,
+        "ident": "F2701020021",
+        "atom_id": "F2701020021-2027-01-02T07:44:10+10:30",
+        "title": "STRUCTURE FIRE : BEAUMONT",
+        "sent": 1798838050000,
+        "updated": 1798838050000,
+        "effective": 1798838050000,
+        "expires": null,
+        "inc_name": "BEAUMONT",
+        "location": "TENNYSON, BEAUMONT",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Structure Fire",
+        "cat": "Fire",
+        "sub_cat": "Structure Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "MOUNT LOFTY RANGES",
+        "cta": null,
+        "headline": "BEAUMONT : STRUCTURE FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.951811,
+        "long": 138.655809,
+        "incs": "F-270102-0021 BEAUMONT, TENNYSON DR (STRUCTURE FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1082721,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.03744200000006,
+          -35.86996399999998
+        ]
+      },
+      "properties": {
+        "objectid": 1082721,
+        "ident": "F2701020049",
+        "atom_id": "F2701020049-2027-01-02T11:31:10+10:30",
+        "title": "GRASS FIRE : TINTINARA",
+        "sent": 1798851670000,
+        "updated": 1798851670000,
+        "effective": 1798851670000,
+        "expires": null,
+        "inc_name": "TINTINARA",
+        "location": "DUKES, TINTINARA",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "UPPER SOUTH EAST",
+        "cta": null,
+        "headline": "TINTINARA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -35.869964,
+        "long": 140.037442,
+        "incs": "F-270102-0049 TINTINARA, DUKES HWY (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1082722,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.774358,
+          -37.81111299999998
+        ]
+      },
+      "properties": {
+        "objectid": 1082722,
+        "ident": "F2701020044",
+        "atom_id": "F2701020044-2027-01-02T11:14:03+10:30",
+        "title": "STRUCTURE FIRE : MOUNT GAMBIER",
+        "sent": 1798850643000,
+        "updated": 1798850643000,
+        "effective": 1798850643000,
+        "expires": null,
+        "inc_name": "MOUNT GAMBIER",
+        "location": "NOOLAN, MOUNT GAMBIER",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Structure Fire",
+        "cat": "Fire",
+        "sub_cat": "Structure Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "LOWER SOUTH EAST",
+        "cta": null,
+        "headline": "MOUNT GAMBIER : STRUCTURE FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -37.811113000000006,
+        "long": 140.774358,
+        "incs": "F-270102-0044 MOUNT GAMBIER, NOOLAN ST (STRUCTURE FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1082723,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.35360000000003,
+          -35.14509700000002
+        ]
+      },
+      "properties": {
+        "objectid": 1082723,
+        "ident": "F2701020046",
+        "atom_id": "F2701020046-2027-01-02T11:27:39+10:30",
+        "title": "GRASS FIRE : KEPA",
+        "sent": 1798851459000,
+        "updated": 1798851459000,
+        "effective": 1798851459000,
+        "expires": null,
+        "inc_name": "KEPA",
+        "location": "KEPA, KEPA",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": null,
+        "headline": "KEPA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -35.145097,
+        "long": 139.3536,
+        "incs": "F-270102-0046 KEPA, KEPA RD (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1082724,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.61992599999996,
+          -34.557140000000004
+        ]
+      },
+      "properties": {
+        "objectid": 1082724,
+        "ident": "F2612290118",
+        "atom_id": "F2612290118-2026-12-29T13:57:36+10:30",
+        "title": "GRASS FIRE : SWAN REACH",
+        "sent": 1798514856000,
+        "updated": 1798514856000,
+        "effective": 1798514856000,
+        "expires": null,
+        "inc_name": "SWAN REACH",
+        "location": "STOTT, SWAN REACH",
+        "inc_level": 2,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": null,
+        "headline": "SWAN REACH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.55714,
+        "long": 139.619926,
+        "incs": "F-261229-0118 SWAN REACH, STOTT HWY (GRASS FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1082725,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.33489999999995,
+          -29.916600000000017
+        ]
+      },
+      "properties": {
+        "objectid": 1082725,
+        "ident": "F2612160173",
+        "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
+        "title": "GRASS FIRE : OOLDEA",
+        "sent": 1797416908000,
+        "updated": 1797416908000,
+        "effective": 1797416908000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "OOLDEA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -29.9166,
+        "long": 131.3349,
+        "incs": "F-261216-0173 Ooldea,   (Grass Fire)"
+      }
+    }
+  ]
+}
