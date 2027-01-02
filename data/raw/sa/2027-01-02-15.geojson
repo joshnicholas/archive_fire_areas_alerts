@@ -1,0 +1,205 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1083340,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.93400999999994,
+          -33.69518099999999
+        ]
+      },
+      "properties": {
+        "objectid": 1083340,
+        "ident": "F2701020076",
+        "atom_id": "F2701020076-2027-01-02T15:40:50+10:30-20270102154653",
+        "title": "GRASS FIRE : BURRA",
+        "sent": 1798867113000,
+        "updated": 1798867113000,
+        "effective": 1798867113000,
+        "expires": 1798870560000,
+        "inc_name": "BURRA",
+        "location": "MCBRIDE STOCK, BURRA",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Advice",
+        "event": "grass fire",
+        "cat": "Fire",
+        "sub_cat": "grass fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MID NORTH",
+        "cta": "Incident Notification",
+        "headline": "Advice:Bushfire BURRA - Incident Notification",
+        "instruct": "Incident Notification",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Prepare",
+        "web": "https://data.eso.sa.gov.au/notifications/prod/CFS-Bushfire-Advice-Incident-Notification-Burra-20270102154653.html",
+        "lat": -33.695181,
+        "long": 138.93401,
+        "incs": "F-270102-0076 Burra, Mcbride Stock Rd (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1083341,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.774358,
+          -37.81111299999998
+        ]
+      },
+      "properties": {
+        "objectid": 1083341,
+        "ident": "F2701020044",
+        "atom_id": "F2701020044-2027-01-02T11:14:03+10:30",
+        "title": "STRUCTURE FIRE : MOUNT GAMBIER",
+        "sent": 1798850643000,
+        "updated": 1798850643000,
+        "effective": 1798850643000,
+        "expires": null,
+        "inc_name": "MOUNT GAMBIER",
+        "location": "NOOLAN, MOUNT GAMBIER",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Structure Fire",
+        "cat": "Fire",
+        "sub_cat": "Structure Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "LOWER SOUTH EAST",
+        "cta": null,
+        "headline": "MOUNT GAMBIER : STRUCTURE FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -37.811113000000006,
+        "long": 140.774358,
+        "incs": "F-270102-0044 MOUNT GAMBIER, NOOLAN ST (STRUCTURE FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1083342,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.70148700000004,
+          -33.58435800000001
+        ]
+      },
+      "properties": {
+        "objectid": 1083342,
+        "ident": "F2701020061",
+        "atom_id": "F2701020061-2027-01-02T12:53:42+10:30",
+        "title": "GRASS FIRE : MILTALIE",
+        "sent": 1798856622000,
+        "updated": 1798856622000,
+        "effective": 1798856622000,
+        "expires": null,
+        "inc_name": "MILTALIE",
+        "location": "COWELL MANGALO, MILTALIE",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "EASTERN EYRE",
+        "cta": null,
+        "headline": "MILTALIE : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -33.584358,
+        "long": 136.70148700000001,
+        "incs": "F-270102-0061 Miltalie, Cowell Mangalo Rd (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1083343,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.61992599999996,
+          -34.557140000000004
+        ]
+      },
+      "properties": {
+        "objectid": 1083343,
+        "ident": "F2612290118",
+        "atom_id": "F2612290118-2026-12-29T13:57:36+10:30",
+        "title": "GRASS FIRE : SWAN REACH",
+        "sent": 1798514856000,
+        "updated": 1798514856000,
+        "effective": 1798514856000,
+        "expires": null,
+        "inc_name": "SWAN REACH",
+        "location": "STOTT, SWAN REACH",
+        "inc_level": 2,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": null,
+        "headline": "SWAN REACH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.55714,
+        "long": 139.619926,
+        "incs": "F-261229-0118 Swan Reach, Stott Hwy (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1083344,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.33489999999995,
+          -29.916600000000017
+        ]
+      },
+      "properties": {
+        "objectid": 1083344,
+        "ident": "F2612160173",
+        "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
+        "title": "GRASS FIRE : OOLDEA",
+        "sent": 1797416908000,
+        "updated": 1797416908000,
+        "effective": 1797416908000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "OOLDEA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -29.9166,
+        "long": 131.3349,
+        "incs": "F-261216-0173 Ooldea,   (Grass Fire)"
+      }
+    }
+  ]
+}
