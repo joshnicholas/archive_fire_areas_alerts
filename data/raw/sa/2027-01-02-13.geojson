@@ -1,0 +1,245 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1083110,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.61992599999996,
+          -34.557140000000004
+        ]
+      },
+      "properties": {
+        "objectid": 1083110,
+        "ident": "F2612290118",
+        "atom_id": "F2612290118-2026-12-29T13:57:36+10:30",
+        "title": "GRASS FIRE : SWAN REACH",
+        "sent": 1798514856000,
+        "updated": 1798514856000,
+        "effective": 1798514856000,
+        "expires": null,
+        "inc_name": "SWAN REACH",
+        "location": "STOTT, SWAN REACH",
+        "inc_level": 2,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": null,
+        "headline": "SWAN REACH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.55714,
+        "long": 139.619926,
+        "incs": "F-261229-0118 Swan Reach, Stott Hwy (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1083111,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.33489999999995,
+          -29.916600000000017
+        ]
+      },
+      "properties": {
+        "objectid": 1083111,
+        "ident": "F2612160173",
+        "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
+        "title": "GRASS FIRE : OOLDEA",
+        "sent": 1797416908000,
+        "updated": 1797416908000,
+        "effective": 1797416908000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "OOLDEA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -29.9166,
+        "long": 131.3349,
+        "incs": "F-261216-0173 Ooldea,   (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1083106,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.70148700000004,
+          -33.58435800000001
+        ]
+      },
+      "properties": {
+        "objectid": 1083106,
+        "ident": "F2701020061",
+        "atom_id": "F2701020061-2027-01-02T12:53:42+10:30",
+        "title": "GRASS FIRE : MILTALIE",
+        "sent": 1798856622000,
+        "updated": 1798856622000,
+        "effective": 1798856622000,
+        "expires": null,
+        "inc_name": "MILTALIE",
+        "location": "COWELL MANGALO, MILTALIE",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "EASTERN EYRE",
+        "cta": null,
+        "headline": "MILTALIE : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -33.584358,
+        "long": 136.70148700000001,
+        "incs": "F-270102-0061 Miltalie, Cowell Mangalo Rd (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1083107,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.641754,
+          -34.815203
+        ]
+      },
+      "properties": {
+        "objectid": 1083107,
+        "ident": "F2701020067",
+        "atom_id": "F2701020067-2027-01-02T13:20:33+10:30",
+        "title": "VEHICLE FIRE : PARA HILLS WEST",
+        "sent": 1798858233000,
+        "updated": 1798858233000,
+        "effective": 1798858233000,
+        "expires": null,
+        "inc_name": "PARA HILLS WEST",
+        "location": "MAXWELL RD / BRIDGE RD, PARA HILLS WEST",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Vehicle Fire",
+        "cat": "Fire",
+        "sub_cat": "Vehicle Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "ADELAIDE METROPOLITAN",
+        "cta": null,
+        "headline": "PARA HILLS WEST : VEHICLE FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.815203,
+        "long": 138.641754,
+        "incs": "F-270102-0067 PARA HILLS WEST, MAXWELL RD / BRIDGE RD  (VEHICLE FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1083108,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.98497699999996,
+          -35.226579000000015
+        ]
+      },
+      "properties": {
+        "objectid": 1083108,
+        "ident": "F2612310163",
+        "atom_id": "F2612310163-2026-12-31T22:44:58+10:30",
+        "title": "Grass fire : MARION BAY",
+        "sent": 1798719298000,
+        "updated": 1798719298000,
+        "effective": 1798719298000,
+        "expires": null,
+        "inc_name": "MARION BAY",
+        "location": "BRONZEWING, MARION BAY",
+        "inc_level": 1,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "YORKE PENINSULA",
+        "cta": null,
+        "headline": "MARION BAY : Grass fire",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -35.226579,
+        "long": 136.98497700000001,
+        "incs": "F-261231-0163 Marion Bay, Bronzewing Way (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1083109,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.774358,
+          -37.81111299999998
+        ]
+      },
+      "properties": {
+        "objectid": 1083109,
+        "ident": "F2701020044",
+        "atom_id": "F2701020044-2027-01-02T11:14:03+10:30",
+        "title": "STRUCTURE FIRE : MOUNT GAMBIER",
+        "sent": 1798850643000,
+        "updated": 1798850643000,
+        "effective": 1798850643000,
+        "expires": null,
+        "inc_name": "MOUNT GAMBIER",
+        "location": "NOOLAN, MOUNT GAMBIER",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Structure Fire",
+        "cat": "Fire",
+        "sub_cat": "Structure Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "LOWER SOUTH EAST",
+        "cta": null,
+        "headline": "MOUNT GAMBIER : STRUCTURE FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -37.811113000000006,
+        "long": 140.774358,
+        "incs": "F-270102-0044 MOUNT GAMBIER, NOOLAN ST (STRUCTURE FIRE)"
+      }
+    }
+  ]
+}
