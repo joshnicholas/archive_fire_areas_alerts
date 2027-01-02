@@ -1,0 +1,1675 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [
+          {
+            "type": "Point",
+            "coordinates": [
+              143.85858541696507,
+              -37.96616260677728
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  143.83790022104014,
+                  -37.98233503841563
+                ],
+                [
+                  143.87927061289,
+                  -37.98274094805876
+                ],
+                [
+                  143.87875562876098,
+                  -37.9495842654958
+                ],
+                [
+                  143.83893018930718,
+                  -37.94971962932392
+                ],
+                [
+                  143.83790022104014,
+                  -37.98233503841563
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      "properties": {
+        "feedType": "warning",
+        "cap": {
+          "category": "Fire",
+          "event": "Grass Fire",
+          "eventCode": "grassFire",
+          "urgency": "Unknown",
+          "severity": "Unknown",
+          "certainty": "Observed",
+          "contact": "lydia.walker@emv.vic.gov.au",
+          "senderName": "Country Fire Authority",
+          "responseType": "None"
+        },
+        "sourceOrg": "EMV",
+        "sourceId": "44353",
+        "sourceFeed": "cop-cap",
+        "sourceTitle": "Community Information",
+        "id": "44353",
+        "category1": "Community Update",
+        "category2": "Fire",
+        "status": "Unknown",
+        "name": "Community Information",
+        "action": "Stay Informed",
+        "statewide": "N",
+        "location": "Barunah Park, Shelford",
+        "created": "2027-01-02T16:06:24+11:00",
+        "updated": "2027-01-02T16:06:25+11:00",
+        "webHeadline": null,
+        "webBody": "<div style=\"margin-bottom:20px\">This <b>Community Information&nbsp;</b>is being issued for&nbsp;<span title=\"warning_locality\" class=\"param\" contenteditable=\"false\">Barunah Park, Shelford</span>.<div><div><ul><li>There is a grassfire at <span title=\"warning_incident_location\" class=\"param\" contenteditable=\"false\">Wingeel Road, Shelford</span>, that is now contained.</li><li>Smoke may be visible from nearby communities and roads.&nbsp;</li><li>Firefighters are responding to this fire.&nbsp;</li><li>This Community Information message replaces the Advice issued at 2:23 PM, Saturday.</li></ul></div></div></div><div style=\"font-size: 120%; font-weight: bold; margin-bottom:20px\">There is no immediate threat to the community and\nno action is required. </div><div style=\"margin-bottom:20px\"><div>This message was issued\nby <span title=\"warning_issuing_agency\" class=\"param\" contenteditable=\"false\">Country Fire Authority</span>. </div><div><br></div><div><b>Unless the situation changes, this will be the last message issued for this fire</b></div><div><br></div><b>Use multiple sources to stay informed:&nbsp;</b><div><ul><li><a href=\"http://emergency.vic.gov.au/respond/\" title=\"\" target=\"_blank\">www.emergency.vic.gov.au</a></li><li><a href=\"https://vicemergency.zendesk.com/hc/en-gb/articles/115001055007-What-is-the-VicEmergency-Hotline-\" title=\"\" target=\"_blank\">VicEmergency Hotline</a>&nbsp;- freecall 1800 226 226</li><li><a href=\"https://vicemergency.zendesk.com/hc/en-gb/articles/230492607-What-is-the-VicEmergency-app-\" title=\"\" target=\"_blank\">VicEmergency app</a></li><li><a href=\"https://www.facebook.com/vicemergency\" title=\"\" target=\"_blank\"> Facebook</a></li><li>Tune in to ABC Local Radio, commercial and designated community radio stations, or News24 TV.</li></ul></div><div><b>Accessibility:</b></div><div>The following service can help you,&nbsp;or someone you know, access information during an emergency.</div><div><ul><li>To access this information in other&nbsp;languages, call the <a href=\"https://www.tisnational.gov.au/\" title=\"\" target=\"_blank\">Translating and Interpreting Services</a> on 131 450 (freecall) and ask them to&nbsp;call&nbsp;VicEmergency Hotline.</li><li>If you are&nbsp;deaf, hard of hearing, or have a speech/communication impairment , contact <a href=\"https://www.accesshub.gov.au/about-the-nrs/nrs-call-numbers-and-links\" title=\"\" target=\"_blank\">National Relay Service</a>&nbsp;for assistance\nand ask them to call the VicEmergency Hotline.</li></ul></div></div>",
+        "text": "COMMUNITY INFORMATION - GRASS FIRE - Stay Informed\nIncident Location: Wingeel Road, Shelford\nIssue Date: Saturday 02 January 2027, 04:06 pm\nNext Update: Sunday 03 January 2027, 08:00 am\n\nMore details at http://emergency.vic.gov.au/respond/#!/warning/44353/moreinfo\n\nThis Community Information is being issued for Barunah Park, Shelford.\n- There is a grassfire at Wingeel Road, Shelford, that is now contained.\n- Smoke may be visible from nearby communities and roads. \n- Firefighters are responding to this fire. \n- This Community Information message replaces the Advice issued at 2:23 PM, Saturday.\n\n\nThere is no immediate threat to the community and no action is required. \n\n",
+        "sizeFmt": null,
+        "incidentFeatures": [
+          {
+            "properties": {
+              "feedType": "incident",
+              "sourceOrg": "EMV",
+              "sourceId": "44353",
+              "sourceFeed": "cop-cap",
+              "sourceTitle": "Community Information",
+              "id": "44353",
+              "category1": "Fire",
+              "category2": "Grass Fire",
+              "name": "Community Information",
+              "location": "Wingeel Road, Shelford",
+              "created": "2027-01-02T16:06:24+11:00",
+              "updated": "2027-01-02T16:06:25+11:00",
+              "webHeadline": null,
+              "sizeFmt": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [
+          {
+            "type": "Point",
+            "coordinates": [
+              143.72873835013962,
+              -37.83316766119033
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  143.7080960695655,
+                  -37.79611257823822
+                ],
+                [
+                  143.7127309267356,
+                  -37.79587519694432
+                ],
+                [
+                  143.73036913321928,
+                  -37.80379314701887
+                ],
+                [
+                  143.73315863059148,
+                  -37.80889612966763
+                ],
+                [
+                  143.73985342429557,
+                  -37.812422237227665
+                ],
+                [
+                  143.75350050376375,
+                  -37.81559219979429
+                ],
+                [
+                  143.74693445609412,
+                  -37.82715208630233
+                ],
+                [
+                  143.74568991110897,
+                  -37.83633768435294
+                ],
+                [
+                  143.74895147727736,
+                  -37.84591185968815
+                ],
+                [
+                  143.75324301169474,
+                  -37.86827500059464
+                ],
+                [
+                  143.7502818529462,
+                  -37.87046012543633
+                ],
+                [
+                  143.74350122855844,
+                  -37.86381985541417
+                ],
+                [
+                  143.7312703554518,
+                  -37.86378597495169
+                ],
+                [
+                  143.7235455934897,
+                  -37.850520577017654
+                ],
+                [
+                  143.72345976279703,
+                  -37.82789782325925
+                ],
+                [
+                  143.71663622306744,
+                  -37.82681311246678
+                ],
+                [
+                  143.71788076804364,
+                  -37.82138931934065
+                ],
+                [
+                  143.70397619651547,
+                  -37.81201538725703
+                ],
+                [
+                  143.7080960695655,
+                  -37.79611257823822
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      "properties": {
+        "feedType": "warning",
+        "cap": {
+          "category": "Fire",
+          "event": "Grass Fire",
+          "eventCode": "grassFire",
+          "urgency": "Unknown",
+          "severity": "Unknown",
+          "certainty": "Observed",
+          "contact": "carmel.henderson@delwp.vic.gov.au",
+          "senderName": "Country Fire Authority",
+          "responseType": "None"
+        },
+        "sourceOrg": "EMV",
+        "sourceId": "44347",
+        "sourceFeed": "cop-cap",
+        "sourceTitle": "Community Information",
+        "id": "44347",
+        "category1": "Community Update",
+        "category2": "Fire",
+        "status": "Unknown",
+        "name": "Community Information",
+        "action": "Stay Informed",
+        "statewide": "N",
+        "location": "Corindhap, Dereel, Rokewood Junction",
+        "created": "2027-01-01T14:42:48+11:00",
+        "updated": "2027-01-01T14:42:49+11:00",
+        "webHeadline": null,
+        "webBody": "<div style=\"margin-bottom:20px\">This <b>Community Information&nbsp;</b>is being issued for&nbsp;<span title=\"warning_locality\" class=\"param\" contenteditable=\"false\">Corindhap, Dereel, Rokewood Junction</span>.<div><br></div><div>Two fires started in Enfield State Park on 22 December 2026 and spread\nsouth under strong northerly winds, burning through public land, private\nproperty, farmland and pine plantation. The two fires have burnt approximately\n2,076 hectares.&nbsp;</div><div><br></div><div>Both fires are <b>Under Control.</b></div><div><br></div><div>There is now a 30-metre black edge within the perimeter of the burnt area. There is no running edge remaining inside the fire perimeter.</div><div><br></div><div>Crews continue to work on blacking out hotspots within the burnt area, treating hazardous trees, soil stabilisation works and public land road surfaces affected by the fire and heavy machinery.</div></div><div style=\"font-size: 120%; font-weight: bold; margin-bottom:20px\"><b>The fire affected areas are still closed to members of the public including prospectors. The burnt areas are still unsafe for general walking/hiking.</b><div><b><br></b></div><div><b>Drive carefully, obey speed restrictions and\ntraffic management signs with</b><span style=\"font-weight: 700;\">in the fire affected area.&nbsp;</span><div><b>&nbsp;</b><div><b>Fire crews continue to operate in the area, including using heavy\nmachinery.&nbsp;</b></div><div><b><br></b></div><div><b>Remain alert for personnel, emergency vehicles and heavy machinery.&nbsp; &nbsp;</b></div><div><b><br></b></div><div><b>Be aware of hot spots and falling trees.&nbsp;\n\n&nbsp;</b></div><div><b><br></b></div><div><b>Smoke may still be visible in the area. </b></div></div></div></div><div style=\"margin-bottom:20px\"><div>This message was issued\nby <span title=\"warning_issuing_agency\" class=\"param\" contenteditable=\"false\">Country Fire Authority</span>. </div><div><br></div><div><b>Unless the situation changes, this will be the last message issued for this fire</b></div><div><b><br></b></div><div>A link to the Community Newsletter dated 31 December 2026 which was distributed in and around the Deerel community.<b>&nbsp;</b></div><div><b><a href=\"https://files-em.em.vic.gov.au/public/CommNews/Fact-Sheets/Newsletter-DereelFires-2026-12-31.pdf?v=202701011346\" title=\"Community Newsletter\" target=\"_blank\">Community Newsletter</a></b></div><div><br></div><div style=\"\"><p class=\"MsoNormal\" style=\"font-weight: bold;\"><b>Roads<o:p></o:p></b></p>\n\n<p class=\"MsoNormal\" style=\"\">All roads have been assessed and hazardous trees have either been\nremoved or lopped.&nbsp;</p><p class=\"MsoNormal\"><b>Replacement of fire-damaged council bins</b>&nbsp;</p><p class=\"MsoNormal\">If your Council waste or recycling bin was damaged or destroyed in the fire, please email enquiries@gplains.vic.gov.au to request a replacement. Include your name, property address, contact number and which bin or bins need replacing.&nbsp;</p><p class=\"MsoNormal\"><span style=\"font-weight: bold;\">Water safety</span></p><p class=\"MsoNormal\">Ash, retardant, smoke and runoff may affect water sources. If ash or other fire related material has entered your household water tank and you would like your water replaced, contact Golden Plains Shire who will assess your situation and advise on possible replacement.</p><p class=\"MsoNormal\">Email: <u>emergencymanagement@gplains.vic.gov.au</u> or</p><p class=\"MsoNormal\">Phone: 5220 7111 and follow the prompts.</p><p class=\"MsoNormal\"><b>Free legal assistance&nbsp;</b></p><p class=\"MsoNormal\">Residents needing help with insurance claims, property damage, fencing\nissues, tenancy, debt or other fire-related legal concerns can contact Allied\nJustice (Ballarat) on 1800 466 488 (weekdays, 9 am to 5 pm). Disaster Legal\nHelp Victoria is also available on 1800 113 432 (weekdays, 8 am to 6 pm).&nbsp;</p><p class=\"MsoNormal\"><b>Other Useful information&nbsp;</b></p><p class=\"MsoNormal\">Wildlife Victoria: Report online or call (03) 8400 7300. Leaving water\ncontainers outside on your property.&nbsp;</p><p class=\"MsoNormal\">For advice regarding fire impacted domestic stock visit\nhttps://agriculture.vic.gov.au&nbsp;</p><p class=\"MsoNormal\">More information is provided on your local\ncouncil\u2019s website and social media channels https://knowyourcouncil.vic.gov.au </p><p class=\"MsoNormal\"><b>Mental health\ncontacts&nbsp;</b></p><p class=\"MsoNormal\">Lifeline on www.lifeline.org.au&nbsp;or call 13 11\n     14.&nbsp;</p><p class=\"MsoNormal\">Beyond Blue on www.beyondblue.org.au or call\n     1300 224 636.&nbsp;</p><p class=\"MsoNormal\">Kids Helpline on www.kidshelpline.com.au or call\n     1800 551 800.&nbsp;</p><p class=\"MsoNormal\">SANE Australia on www.sane.org or call 1800 187 263.&nbsp;</p><p class=\"MsoNormal\"><b>Financial\nsupport&nbsp;</b></p><p class=\"MsoNormal\">Financial support is available to help\n     Victorian\u2019s impacted by an emergency. You should visit Personal Hardship Assistance Program or call 1800 226\n     226 to find out if you are eligible.\n Financial support can reduce stress and\n     help your recovery faster from an emergency.</p></div><b><b><b><b>Use multiple sources to stay informed:&nbsp;</b><div><ul><li><a href=\"http://emergency.vic.gov.au/respond/\" title=\"\" target=\"_blank\">www.emergency.vic.gov.au</a></li><li><a href=\"https://vicemergency.zendesk.com/hc/en-gb/articles/115001055007-What-is-the-VicEmergency-Hotline-\" title=\"\" target=\"_blank\">VicEmergency Hotline</a>&nbsp;- freecall 1800 226 226</li><li><a href=\"https://vicemergency.zendesk.com/hc/en-gb/articles/230492607-What-is-the-VicEmergency-app-\" title=\"\" target=\"_blank\">VicEmergency app</a></li><li><a href=\"https://www.facebook.com/vicemergency\" title=\"\" target=\"_blank\"> Facebook</a></li><li>Tune in to ABC Local Radio, commercial and designated community radio stations, or News24 TV.</li></ul></div><div><b>Accessibility:</b></div><div>The following service can help you,&nbsp;or someone you know, access information during an emergency.</div><div><ul><li>To access this information in other&nbsp;languages, call the <a href=\"https://www.tisnational.gov.au/\" title=\"\" target=\"_blank\">Translating and Interpreting Services</a> on 131 450 (freecall) and ask them to&nbsp;call&nbsp;VicEmergency Hotline.</li><li>If you are&nbsp;deaf, hard of hearing, or have a speech/communication impairment , contact <a href=\"https://www.accesshub.gov.au/about-the-nrs/nrs-call-numbers-and-links\" title=\"\" target=\"_blank\">National Relay Service</a>&nbsp;for assistance\nand ask them to call the VicEmergency Hotline.</li></ul></div></b></b></b></div>",
+        "text": "COMMUNITY INFORMATION - GRASS FIRE - Stay Informed\nIncident Location: Browns Road\nIssue Date: Friday 01 January 2027, 02:42 pm\nNext Update: Friday 08 January 2027, 05:30 pm\n\nMore details at http://emergency.vic.gov.au/respond/#!/warning/44347/moreinfo\n\nThis Community Information is being issued for Corindhap, Dereel, Rokewood Junction.\n\nTwo fires started in Enfield State Park on 22 December 2026 and spread south under strong northerly winds, burning through public land, private property, farmland and pine plantation. The two fires have burnt approximately 2,076 hectares. \n\nBoth fires are Under Control.\n\nThere is now a 30-metre black edge within the perimeter of the burnt area. There is no running edge remaining inside the fire perimeter.\n\nCrews continue to work on blacking out hotspots within the burnt area, treating hazardous trees, soil stabilisation works and public land road surfaces affected by the fire and heavy machinery.\n\nThe fire affected areas are still closed to members of the public including prospectors. The burnt areas are still unsafe for general walking/hiking.\n\nDrive carefully, obey speed restrictions and traffic management signs within the fire affected area. \n \nFire crews continue to operate in the area, including using heavy machinery. \n\nRemain alert for personnel, emergency vehicles and heavy machinery.   \n\nBe aware of hot spots and falling trees.    \n\nSmoke may still be visible in the area. \n\n",
+        "sizeFmt": null,
+        "incidentFeatures": [
+          {
+            "properties": {
+              "feedType": "incident",
+              "sourceOrg": "EMV",
+              "sourceId": "44347",
+              "sourceFeed": "cop-cap",
+              "sourceTitle": "Community Information",
+              "id": "44347",
+              "category1": "Fire",
+              "category2": "Grass Fire",
+              "name": "Community Information",
+              "location": "Browns Road",
+              "created": "2027-01-01T14:42:48+11:00",
+              "updated": "2027-01-01T14:42:49+11:00",
+              "webHeadline": null,
+              "sizeFmt": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [
+          {
+            "type": "Point",
+            "coordinates": [
+              143.7827043955152,
+              -37.79419124003845
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  143.77939991400947,
+                  -37.76617956635784
+                ],
+                [
+                  143.76180462287658,
+                  -37.78110518947049
+                ],
+                [
+                  143.76163296150023,
+                  -37.79060174439072
+                ],
+                [
+                  143.76111797736226,
+                  -37.79589215277536
+                ],
+                [
+                  143.7705593530967,
+                  -37.80803152951093
+                ],
+                [
+                  143.7915020410816,
+                  -37.82220291371906
+                ],
+                [
+                  143.80429081366813,
+                  -37.813252882288836
+                ],
+                [
+                  143.79862598823104,
+                  -37.79955452127877
+                ],
+                [
+                  143.79519276068632,
+                  -37.784157786633365
+                ],
+                [
+                  143.7848930780702,
+                  -37.76617956635784
+                ],
+                [
+                  143.77939991400947,
+                  -37.76617956635784
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      "properties": {
+        "feedType": "warning",
+        "cap": {
+          "category": "Fire",
+          "event": "Bushfire",
+          "eventCode": "bushFire",
+          "urgency": "Unknown",
+          "severity": "Unknown",
+          "certainty": "Observed",
+          "contact": "carmel.henderson@delwp.vic.gov.au",
+          "senderName": "Country Fire Authority",
+          "responseType": "None"
+        },
+        "sourceOrg": "EMV",
+        "sourceId": "44349",
+        "sourceFeed": "cop-cap",
+        "sourceTitle": "Community Information",
+        "id": "44349",
+        "category1": "Community Update",
+        "category2": "Fire",
+        "status": "Unknown",
+        "name": "Community Information",
+        "action": "Stay Informed",
+        "statewide": "N",
+        "location": "Dereel, Enfield",
+        "created": "2027-01-01T14:46:13+11:00",
+        "updated": "2027-01-01T14:46:13+11:00",
+        "webHeadline": null,
+        "webBody": "<div style=\"margin-bottom:20px\">This <b>Community Information</b>&nbsp;is for <span title=\"warning_locality\" class=\"param\" contenteditable=\"false\">Dereel, Enfield</span>.&nbsp;<div><br><div><p class=\"MsoNormal\">Two fires started in Enfield State Park on 22 December 2026 and spread\nsouth under strong northerly winds, burning through public land, private\nproperty, farmland and pine plantation. The two fires have burnt approximately\n2,076 hectares.</p>\n\n<p class=\"MsoNormal\">Both fires are now <b>Under Control</b>.</p><p class=\"MsoNormal\">There is now a 30-metre black edge within the perimeter of the\nburnt area. There is no running edge remaining inside the perimeter of the fire.</p><p class=\"MsoNormal\">Crews continue to work on blacking out hotspots within the burnt area, treating hazardous trees, soil stabilisation works and public land road surfaces affected by the fire and heavy machinery.</p></div></div></div><div style=\"font-size: 120%; font-weight: bold; margin-bottom:20px\"><div><b>The fire affected areas are still closed to members of the public including prospectors. The burnt areas are still unsafe for general walking/hiking.</b></div><div><b><br></b></div><div><b>Drive carefully, obey speed restrictions and traffic management signs within the fire affected area</b></div><div><b><br></b></div><div><b>Fire crews continue to operate in the area, including using heavy machinery.</b></div><div><b><br></b></div><div><b>Remain alert for personnel, emergency vehicles and heavy machinery.</b></div></div><div style=\"margin-bottom:20px\"><b>Be aware of hot spots and falling trees.&nbsp;&nbsp;</b><div><b><br></b></div><div><b>Smoke may still be visible in the area.</b></div></div><div style=\"margin-bottom:20px\">This message was issued\nby <span title=\"warning_issuing_agency\" class=\"param\" contenteditable=\"false\">Country Fire Authority</span>.<div><br></div><div><span style=\"font-weight: 700;\">Unless the situation changes, this will be the last message issued for this fire.</span></div><div><div><span style=\"font-weight: 700;\"><br></span></div><div>A link to the Community Newsletter dated 31 December 2026</div></div><div><a href=\"https://files-em.em.vic.gov.au/public/CommNews/Fact-Sheets/Newsletter-DereelFires-2026-12-31.pdf?v=202701011346\" title=\"Community Newsletter \" target=\"_blank\">Community Newsletter </a><span style=\"font-weight: 700;\">&nbsp;&nbsp;</span></div><div><span style=\"font-weight: 700;\"><br></span></div><div><b>Roads&nbsp;</b></div><div><br></div><div>All roads have been assessed and hazardous trees have either been\nremoved or lopped.&nbsp;</div><div><br></div><div><b>Replacement of fire-damaged council bins&nbsp;</b>&nbsp;</div><div><br></div><div>If your Council waste or recycling bin was damaged or destroyed in the\nfire, please email enquiries@gplains.vic.gov.au to request a replacement.\nInclude your name, property address, contact number and which bin or bins need\nreplacing.&nbsp;&nbsp;</div><div><br></div><div><b>Water safety&nbsp;</b></div><div><br></div><div>Ash, retardant, smoke and runoff may affect water sources. If ash or\nother fire related material has entered your household water tank and you would\nlike your water replaced, contact Golden Plains Shire who will assess your situation and advise on possible replacement.&nbsp;</div><div>email: <u>emergencymanagement@gplains.vic.gov.au</u>&nbsp;</div><div>Phone: 5220 7111 and follow the prompts.</div><div><br></div><div><b>Free legal assistance</b>&nbsp;&nbsp;</div><div><br></div><div>Residents needing help with insurance claims, property damage, fencing\nissues, tenancy, debt or other fire-related legal concerns can contact Allied\nJustice (Ballarat) on 1800 466 488 (weekdays, 9 am to 5 pm). Disaster Legal\nHelp Victoria is also available on 1800 113 432 (weekdays, 8 am to 6 pm).&nbsp;&nbsp;</div><div><br></div><div><b>Other Useful information</b>&nbsp;&nbsp;</div><div><br></div><div>Wildlife Victoria: Report online or call (03) 8400 7300. Leaving water\ncontainers outside on your property.&nbsp;&nbsp;</div><div><br></div><div>For advice regarding fire impacted domestic stock visit\nhttps://agriculture.vic.gov.au&nbsp;\n\nMore information is provided on your local council\u2019s website and social\nmedia channels https://knowyourcouncil.vic.gov.au</div><div><br></div><div><b>Health information:</b>&nbsp;</div><div><br></div><div><a href=\"http://www.lifeline.org.au\" title=\"Lifeline\" target=\"_blank\">Lifeline</a> or call 13 11\n     14.&nbsp;</div><div><br></div><div><a href=\"http://www.beyondblue.org.au\" title=\"Beyond Blue\" target=\"_blank\">Beyond Blue</a> or call\n     1300 224 636.&nbsp;</div><div><br></div><div><a href=\"http://www.kidshelpline.com.au\" title=\"Kids Helpline\" target=\"_blank\">Kids Helpline</a> or call\n     1800 551 800.&nbsp;</div><div><br></div><div><a href=\"http://www.sane.org\" title=\"SANE Australia\" target=\"_blank\">SANE Australia</a> or call 1800 187 263.\n </div><div><br></div><div><b>Use multiple sources to stay informed:&nbsp;</b></div><div><ul><li><a href=\"http://emergency.vic.gov.au/respond/\" title=\"\" target=\"_blank\">www.emergency.vic.gov.au</a></li><li><a href=\"https://vicemergency.zendesk.com/hc/en-gb/articles/115001055007-What-is-the-VicEmergency-Hotline-\" title=\"\" target=\"_blank\">\n VicEmergency Hotline</a>&nbsp;- freecall 1800 226 226</li><li><a href=\"https://vicemergency.zendesk.com/hc/en-gb/articles/230492607-What-is-the-VicEmergency-app-\" title=\"\" target=\"_blank\" style=\"background-color: white;\">VicEmergency app</a></li><li><a href=\"https://www.facebook.com/vicemergency\" title=\"\" target=\"_blank\">\nFacebook</a></li><li>Tune in to ABC Local Radio, commercial and designated community radio stations, or News24 TV. </li></ul><div><b>Accessibility: </b></div></div><div>The following services can\nhelp you, or someone you know, access information during an emergency. </div><div><ul><li>\n To access this information\n     in other languages, call the <a href=\"https://www.tisnational.gov.au/\" title=\"Translating and Interpreting Service\" target=\"_blank\">Translating and Interpreting Service</a>&nbsp;on&nbsp;131 450&nbsp;(freecall) and ask\n     them to call VicEmergency Hotline. &nbsp;\n </li><li>If you are deaf, hard of\nhearing, or have a speech/communication impairment contact <a href=\"https://www.accesshub.gov.au/about-the-nrs/nrs-call-numbers-and-links\" title=\"\" target=\"_blank\">National Relay Service&nbsp;</a>for assistance\nand ask them to call the VicEmergency Hotline.&nbsp; </li></ul></div></div>",
+        "text": "COMMUNITY INFORMATION - BUSHFIRE - Stay Informed\nIncident Location: Browns Road\nIssue Date: Friday 01 January 2027, 02:46 pm\nNext Update: Friday 08 January 2027, 05:30 pm\n\nMore details at http://emergency.vic.gov.au/respond/#!/warning/44349/moreinfo\n\nThis Community Information is for Dereel, Enfield. \n\nTwo fires started in Enfield State Park on 22 December 2026 and spread south under strong northerly winds, burning through public land, private property, farmland and pine plantation. The two fires have burnt approximately 2,076 hectares.  Both fires are now Under Control.There is now a 30-metre black edge within the perimeter of the burnt area. There is no running edge remaining inside the perimeter of the fire.Crews continue to work on blacking out hotspots within the burnt area, treating hazardous trees, soil stabilisation works and public land road surfaces affected by the fire and heavy machinery.\n\n\nThe fire affected areas are still closed to members of the public including prospectors. The burnt areas are still unsafe for general walking/hiking.\n\nDrive carefully, obey speed restrictions and traffic management signs within the fire affected area\n\nFire crews continue to operate in the area, including using heavy machinery.\n\nRemain alert for personnel, emergency vehicles and heavy machinery.\n\n",
+        "sizeFmt": null,
+        "incidentFeatures": [
+          {
+            "properties": {
+              "feedType": "incident",
+              "sourceOrg": "EMV",
+              "sourceId": "44349",
+              "sourceFeed": "cop-cap",
+              "sourceTitle": "Community Information",
+              "id": "44349",
+              "category1": "Fire",
+              "category2": "Bushfire",
+              "name": "Community Information",
+              "location": "Browns Road",
+              "created": "2027-01-01T14:46:13+11:00",
+              "updated": "2027-01-01T14:46:13+11:00",
+              "webHeadline": null,
+              "sizeFmt": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [
+          {
+            "type": "Point",
+            "coordinates": [
+              145.53242839325452,
+              -36.297955479225905
+            ]
+          },
+          {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  145.52815831650355,
+                  -36.2945658963098
+                ],
+                [
+                  145.53626931656913,
+                  -36.29453130720276
+                ],
+                [
+                  145.5366984700055,
+                  -36.30124130681461
+                ],
+                [
+                  145.52828706253803,
+                  -36.30137965124905
+                ],
+                [
+                  145.52815831650355,
+                  -36.2945658963098
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      "properties": {
+        "feedType": "warning",
+        "cap": {
+          "category": "Fire",
+          "event": "Grass Fire",
+          "eventCode": "grassFire",
+          "urgency": "Unknown",
+          "severity": "Unknown",
+          "certainty": "Observed",
+          "contact": "ben.trevena@cfa.vic.gov.au",
+          "senderName": "Country Fire Authority",
+          "responseType": "None"
+        },
+        "sourceOrg": "EMV",
+        "sourceId": "44249",
+        "sourceFeed": "cop-cap",
+        "sourceTitle": "Community Information",
+        "id": "44249",
+        "category1": "Community Update",
+        "category2": "Fire",
+        "status": "Unknown",
+        "name": "Community Information",
+        "action": "Stay Informed",
+        "statewide": "N",
+        "location": "Congupna, Katandra West, Pine Lodge",
+        "created": "2026-12-28T11:13:25+11:00",
+        "updated": "2026-12-28T11:13:25+11:00",
+        "webHeadline": null,
+        "webBody": "<div style=\"margin-bottom:20px\">This <b>Community Information</b>&nbsp;is being issued for&nbsp;<span title=\"warning_locality\" class=\"param\" contenteditable=\"false\">Congupna, Katandra West, Pine Lodge</span>&nbsp;.<div><div><ul><li>There is a haystack fire at <span title=\"warning_incident_location\" class=\"param\" contenteditable=\"false\">Fire - Katandra West - Labuan Rd</span>.&nbsp;</li><li>Haystack fires are not likely to\nspread into grassland but do generate a lot of smoke.</li><li>Smoke may be visible from nearby roads and communities.</li><li>Firefighters are monitoring this fire.</li><li>This fire may continue to burn for a number of days.</li></ul></div></div></div><div style=\"font-size: 120%; font-weight: bold; margin-bottom:20px\">There is no immediate threat to the community and\nno action is required. </div><div style=\"margin-bottom:20px\">This message was issued\nby <span title=\"warning_issuing_agency\" class=\"param\" contenteditable=\"false\">Country Fire Authority</span>.<div><br></div><div><b>Unless the\nsituation changes, this will be the last message issued for this fire.</b></div><div><br></div><div><p class=\"MsoNormal\"><b>Use multiple sources to stay informed:&nbsp;</b></p></div><div><ul><li><a href=\"http://emergency.vic.gov.au/respond/\" title=\"\" target=\"_blank\">www.emergency.vic.gov.au</a></li><li><a href=\"https://vicemergency.zendesk.com/hc/en-gb/articles/115001055007-What-is-the-VicEmergency-Hotline-\" title=\"\" target=\"_blank\">VicEmergency Hotline</a>&nbsp;- freecall 1800 226 226</li><li><a href=\"https://vicemergency.zendesk.com/hc/en-gb/articles/230492607-What-is-the-VicEmergency-app-\" title=\"\" target=\"_blank\">VicEmergency app</a></li><li><a href=\"https://www.facebook.com/vicemergency\" title=\"\" target=\"_blank\">\nFacebook</a></li><li>Tune in to ABC Local Radio, commercial and designated community radio stations, or News24 TV.</li></ul></div><div><b>Accessibility:</b></div><div>The following services can help you, or someone you know, access information during an emergency.&nbsp; </div><div><ul><li>To access this information in other&nbsp;languages, call the <a href=\"https://www.tisnational.gov.au/\" title=\"\" target=\"_blank\">Translating and Interpreting Service</a> on 131 450 (freecall) and ask them to call VicEmergency</li><li>If you are&nbsp;deaf, hard of hearing, or have a speech/communication impairment , contact <a href=\"https://www.accesshub.gov.au/about-the-nrs/nrs-call-numbers-and-links\" title=\"\" target=\"_blank\">National Relay Service</a>&nbsp;for assistance\nand ask them to call the VicEmergency Hotline.</li></ul></div></div>",
+        "text": "COMMUNITY INFORMATION - GRASS FIRE - Stay Informed\nIncident Location: Fire - Katandra West - Labuan Rd\nIssue Date: Monday 28 December 2026, 11:13 am\nNext Update: Tuesday 05 January 2027, 11:20 am\n\nMore details at http://emergency.vic.gov.au/respond/#!/warning/44249/moreinfo\n\nThis Community Information is being issued for Congupna, Katandra West, Pine Lodge .\n- There is a haystack fire at Fire - Katandra West - Labuan Rd. \n- Haystack fires are not likely to spread into grassland but do generate a lot of smoke.\n- Smoke may be visible from nearby roads and communities.\n- Firefighters are monitoring this fire.\n- This fire may continue to burn for a number of days.\n\n\nThere is no immediate threat to the community and no action is required. \n\n",
+        "sizeFmt": null,
+        "incidentFeatures": [
+          {
+            "properties": {
+              "feedType": "incident",
+              "sourceOrg": "EMV",
+              "sourceId": "44249",
+              "sourceFeed": "cop-cap",
+              "sourceTitle": "Community Information",
+              "id": "44249",
+              "category1": "Fire",
+              "category2": "Grass Fire",
+              "name": "Community Information",
+              "location": "Fire - Katandra West - Labuan Rd",
+              "created": "2026-12-28T11:13:25+11:00",
+              "updated": "2026-12-28T11:13:25+11:00",
+              "webHeadline": null,
+              "sizeFmt": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Under Control",
+        "feedType": "incident",
+        "sourceOrg": "VIC/DEECA",
+        "sourceId": 102714014,
+        "sourceFeed": "deeca-incident",
+        "sourceTitle": "Cape Nelson - Devils Kitchen Road",
+        "id": 102714014,
+        "category1": "Fire",
+        "category2": "Bushfire",
+        "created": "2027-01-01T00:34:00Z",
+        "updated": "2027-01-02T04:28:33.7078482Z",
+        "resources": 0,
+        "size": 0.02,
+        "sizeFmt": "0.02 Ha.",
+        "location": "9.8Km Sw Of Portland"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.5562,
+          -38.4208
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Under Control",
+        "feedType": "incident",
+        "sourceOrg": "VIC/DEECA",
+        "sourceId": 102715018,
+        "sourceFeed": "deeca-incident",
+        "sourceTitle": "Enfield - Grubbed Rd",
+        "id": 102715018,
+        "category1": "Fire",
+        "category2": "Bushfire",
+        "created": "2026-12-22T01:40:00Z",
+        "updated": "2027-01-02T06:58:26.5211601Z",
+        "resources": 3,
+        "size": 2076,
+        "sizeFmt": "2076 Ha.",
+        "location": "1.9Km Sw Of Enfield"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.77988970811734,
+          -37.76803654316094
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Under Control",
+        "feedType": "incident",
+        "sourceOrg": "VIC/DEECA",
+        "sourceId": 102721056,
+        "sourceFeed": "deeca-incident",
+        "sourceTitle": "Gannawarra - Cohuna-Koondrook Rd",
+        "id": 102721056,
+        "category1": "Fire",
+        "category2": "Bushfire",
+        "created": "2027-01-02T06:57:00Z",
+        "updated": "2027-01-02T07:36:07.5108108Z",
+        "resources": 1,
+        "size": null,
+        "sizeFmt": "Unknown",
+        "location": "8.8Km Nw Of Cohuna"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.1749,
+          -35.7381
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "feedType": "incident",
+        "sourceOrg": "VIC/DEECA",
+        "sourceId": 102741010,
+        "sourceFeed": "deeca-incident",
+        "sourceTitle": "Benambra - Misery Spur",
+        "id": 102741010,
+        "category1": "Fire",
+        "category2": "Bushfire",
+        "created": "2026-12-30T02:04:00Z",
+        "updated": "2027-01-02T06:51:29.0027893Z",
+        "resources": 0,
+        "size": 5.97,
+        "sizeFmt": "5.97 Ha.",
+        "location": "31.2Km E Of Benambra"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.0268418815453,
+          -36.84572192932208
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127286447,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310862,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Cohuna Island Rd",
+        "eventId": 270101641,
+        "id": "ESTA:270101641",
+        "suppress": false,
+        "category1": "Accident / Rescue",
+        "category2": "Road Accident",
+        "created": "2027-01-02T07:30:00.000Z",
+        "updated": "2027-01-02T07:30:00.000Z",
+        "resources": 4,
+        "location": "Cohuna Island Rd, Cohuna",
+        "cfaId": 310862,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.23015588813956,
+          -35.800733992719906
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127286466,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630643,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 270150143,
+        "id": "ESTA:270150143",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2027-01-02T07:30:38.000Z",
+        "updated": "2027-01-02T07:39:14.000Z",
+        "resources": 3,
+        "location": "Long Forest",
+        "sesId": 630643
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.50777371734637,
+          -37.65047864943114
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "estaId": 127286333,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310859,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Casey Fields Bvd",
+        "eventId": 270101630,
+        "id": "ESTA:270101630",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Other",
+        "created": "2027-01-02T07:22:00.000Z",
+        "updated": "2027-01-02T07:32:00.000Z",
+        "resources": 0,
+        "location": "Casey Fields Bvd, Cranbourne East",
+        "cfaId": 310859,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.3104271320116,
+          -38.10569259504685
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127286531,
+        "feedType": "incident",
+        "source": "RADIO",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310867,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Inverleigh-Winchelsea Rd",
+        "eventId": 270101649,
+        "id": "ESTA:270101649",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Other",
+        "created": "2027-01-02T07:35:00.000Z",
+        "updated": "2027-01-02T07:35:00.000Z",
+        "resources": 1,
+        "location": "Inverleigh-Winchelsea Rd, Inverleigh",
+        "cfaId": 310867,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.06058421275097,
+          -38.11201081196567
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127286538,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310868,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Old Barnawartha Rd",
+        "eventId": 270101650,
+        "id": "ESTA:270101650",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Other",
+        "created": "2027-01-02T07:35:00.000Z",
+        "updated": "2027-01-02T07:35:00.000Z",
+        "resources": 1,
+        "location": "Old Barnawartha Rd, West Wodonga",
+        "cfaId": 310868,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.82547730119757,
+          -36.10221693910195
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Complete",
+        "estaId": 127285781,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630638,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 270150139,
+        "id": "ESTA:270150139",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2027-01-02T06:33:45.000Z",
+        "updated": "2027-01-02T07:38:57.000Z",
+        "resources": 0,
+        "location": "Corio",
+        "sesId": 630638
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.35063098378433,
+          -38.077349619196625
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "estaId": 127286051,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310856,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Cohuna-Koondrook Rd",
+        "eventId": 270101612,
+        "id": "ESTA:270101612",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Bushfire",
+        "created": "2027-01-02T06:59:00.000Z",
+        "updated": "2027-01-02T07:39:00.000Z",
+        "resources": 2,
+        "location": "Cohuna-Koondrook Rd, Gannawarra",
+        "cfaId": 310856,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.1746093758116,
+          -35.737856055772454
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Not Yet Under Control",
+        "estaId": 127286462,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310864,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "James St",
+        "eventId": 270101643,
+        "id": "ESTA:270101643",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Other",
+        "created": "2027-01-02T07:30:00.000Z",
+        "updated": "2027-01-02T07:30:00.000Z",
+        "resources": 2,
+        "location": "James St, Morwell",
+        "cfaId": 310864,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.4020760574856,
+          -38.23553833550644
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127286565,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310869,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Arthurs Seat Rd",
+        "eventId": 270101653,
+        "id": "ESTA:270101653",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Other",
+        "created": "2027-01-02T07:38:00.000Z",
+        "updated": "2027-01-02T07:38:00.000Z",
+        "resources": 5,
+        "location": "Arthurs Seat Rd, Arthurs Seat",
+        "cfaId": 310869,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9511563231725,
+          -38.35104518907101
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "estaId": 127286366,
+        "feedType": "incident",
+        "source": "RADIO",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310861,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Murray Valley Hwy",
+        "eventId": 270101636,
+        "id": "ESTA:270101636",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Building Fire",
+        "created": "2027-01-02T07:24:00.000Z",
+        "updated": "2027-01-02T07:40:00.000Z",
+        "resources": 4,
+        "location": "Murray Valley Hwy, Tyntynder South",
+        "cfaId": 310861,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.5356125519052,
+          -35.29062641400878
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Unknown",
+        "estaId": 127286469,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/ESTA",
+        "sourceId": 127286469,
+        "sourceFeed": "esta-cad-event",
+        "sourceTitle": "Cohuna",
+        "eventId": "F270101644",
+        "id": "ESTA:270101644",
+        "suppress": false,
+        "category1": "Accident / Rescue",
+        "category2": "Road Accident",
+        "created": "2027-01-02T07:30:45.000Z",
+        "updated": "2027-01-02T07:41:04.445Z",
+        "resources": 0,
+        "location": "Cohuna"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.22909397712667,
+          -35.80151638826469
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Request For Assistance",
+        "estaId": 127286621,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630645,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 270150145,
+        "id": "ESTA:270150145",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2027-01-02T07:41:55.000Z",
+        "updated": "2027-01-02T07:42:36.000Z",
+        "resources": 0,
+        "location": "Cranbourne East",
+        "sesId": 630645
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.29196967165197,
+          -38.12349424562966
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127286579,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310870,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Nelson St",
+        "eventId": 270101654,
+        "id": "ESTA:270101654",
+        "suppress": false,
+        "category1": "Accident / Rescue",
+        "category2": "Rescue",
+        "created": "2027-01-02T07:39:00.000Z",
+        "updated": "2027-01-02T07:39:00.000Z",
+        "resources": 1,
+        "location": "Nelson St, Nhill",
+        "cfaId": 310870,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.65257208127258,
+          -36.33285881814915
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Complete",
+        "estaId": 127285774,
+        "feedType": "incident",
+        "source": "SES STRM",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630637,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 270150138,
+        "id": "ESTA:270150138",
+        "suppress": false,
+        "category1": "Tree Down",
+        "category2": "Tree Down",
+        "created": "2027-01-02T06:33:04.000Z",
+        "updated": "2027-01-02T07:42:59.000Z",
+        "resources": 0,
+        "location": "Walhalla",
+        "sesId": 630637
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.43981476417423,
+          -37.97297914857429
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127286642,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/ESTA",
+        "sourceId": 127286642,
+        "sourceFeed": "esta-cad-event",
+        "sourceTitle": "Reservoir",
+        "eventId": "F270101659",
+        "id": "ESTA:270101659",
+        "suppress": false,
+        "category1": "Hazardous Material",
+        "category2": "Hazardous Material",
+        "created": "2027-01-02T07:39:54.000Z",
+        "updated": "2027-01-02T07:43:11.400Z",
+        "resources": 0,
+        "location": "Reservoir"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.0222650031653,
+          -37.69615630690542
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Responding",
+        "estaId": 127286626,
+        "feedType": "incident",
+        "source": "000",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310871,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Seafoam St",
+        "eventId": 270101656,
+        "id": "ESTA:270101656",
+        "suppress": false,
+        "category1": "Fire",
+        "category2": "Building Fire",
+        "created": "2027-01-02T07:42:00.000Z",
+        "updated": "2027-01-02T07:42:00.000Z",
+        "resources": 0,
+        "location": "Seafoam St, Surf Beach",
+        "cfaId": 310871,
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.30299426321503,
+          -38.51329273379231
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Under Control",
+        "cfaId": 308696,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 308696,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Jeffcott Rd",
+        "eventId": 261219268,
+        "id": "ESTA:261219268",
+        "category1": "Fire",
+        "category2": "Bushfire",
+        "created": "2026-12-23T00:13:00.000Z",
+        "updated": "2026-12-30T23:26:00.000Z",
+        "resources": 0,
+        "location": "Jeffcott Rd, Donald",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.0972294749718,
+          -36.366677869459885
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Under Control",
+        "cfaId": 308338,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 308338,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Browns Rd",
+        "eventId": 261218431,
+        "id": "ESTA:261218431",
+        "category1": "Fire",
+        "category2": "Bushfire",
+        "created": "2026-12-22T01:44:00.000Z",
+        "updated": "2026-12-31T01:37:00.000Z",
+        "resources": 1,
+        "location": "Browns Rd, Dereel",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.71303224330887,
+          -37.797777824715475
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "cfaId": 310848,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310848,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Fortitude Dr",
+        "eventId": 270101589,
+        "id": "ESTA:270101589",
+        "category1": "Other",
+        "category2": "Other",
+        "created": "2027-01-02T06:14:00.000Z",
+        "updated": "2027-01-02T06:49:00.000Z",
+        "resources": 0,
+        "location": "Fortitude Dr, Craigieburn",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.88901653082488,
+          -37.59188178866797
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "cfaId": 310850,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310850,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Arthurs Creek Rd",
+        "eventId": 270101594,
+        "id": "ESTA:270101594",
+        "category1": "Hazardous Material",
+        "category2": "Hazardous Material",
+        "created": "2027-01-02T06:28:00.000Z",
+        "updated": "2027-01-02T06:51:00.000Z",
+        "resources": 0,
+        "location": "Arthurs Creek Rd, Doreen",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.12900975606988,
+          -37.5700303805378
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "cfaId": 310824,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310824,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "High St",
+        "eventId": 270101489,
+        "id": "ESTA:270101489",
+        "category1": "Accident / Rescue",
+        "category2": "Rescue",
+        "created": "2027-01-02T04:17:00.000Z",
+        "updated": "2027-01-02T06:52:00.000Z",
+        "resources": 0,
+        "location": "High St, Mansfield",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.08739436768747,
+          -37.05169955516743
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Under Control",
+        "cfaId": 310853,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310853,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Jumbuk Rd",
+        "eventId": 270101601,
+        "id": "ESTA:270101601",
+        "category1": "Fire",
+        "category2": "Bushfire",
+        "created": "2027-01-02T06:34:00.000Z",
+        "updated": "2027-01-02T07:02:00.000Z",
+        "resources": 7,
+        "location": "Jumbuk Rd, Yinnar South",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.37785015731873,
+          -38.34961660825172
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "cfaId": 310855,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310855,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "",
+        "eventId": 270101609,
+        "id": "ESTA:270101609",
+        "category1": "Fire",
+        "category2": "Other",
+        "created": "2027-01-02T06:52:00.000Z",
+        "updated": "2027-01-02T07:03:00.000Z",
+        "resources": 0,
+        "location": "Benalla",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.98831519051566,
+          -36.55068166472536
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Under Control",
+        "cfaId": 310806,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310806,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Wingeel Rd",
+        "eventId": 270101419,
+        "id": "ESTA:270101419",
+        "category1": "Fire",
+        "category2": "Bushfire",
+        "created": "2027-01-02T02:53:00.000Z",
+        "updated": "2027-01-02T07:04:00.000Z",
+        "resources": 9,
+        "location": "Wingeel Rd, Shelford",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.86003798219514,
+          -37.96488114985939
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "cfaId": 310858,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310858,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Lockhart Ct",
+        "eventId": 270101628,
+        "id": "ESTA:270101628",
+        "category1": "Fire",
+        "category2": "Other",
+        "created": "2027-01-02T07:16:00.000Z",
+        "updated": "2027-01-02T07:16:00.000Z",
+        "resources": 0,
+        "location": "Lockhart Ct, Kilsyth",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.32268983443373,
+          -37.809886704269886
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "cfaId": 310838,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310838,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "Golf Course Rd",
+        "eventId": 270101547,
+        "id": "ESTA:270101547",
+        "category1": "Fire",
+        "category2": "Bushfire",
+        "created": "2027-01-02T05:40:00.000Z",
+        "updated": "2027-01-02T07:17:00.000Z",
+        "resources": 0,
+        "location": "Golf Course Rd, Landsborough",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.11198059314108,
+          -36.98804587823615
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "cfaId": 310852,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310852,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "River Dr",
+        "eventId": 270101597,
+        "id": "ESTA:270101597",
+        "category1": "Other",
+        "category2": "Other",
+        "created": "2027-01-02T06:32:00.000Z",
+        "updated": "2027-01-02T07:25:00.000Z",
+        "resources": 0,
+        "location": "River Dr, Tarwin Lower",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.86691591195824,
+          -38.69863641791403
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "On Scene",
+        "cfaId": 310860,
+        "feedType": "incident",
+        "sourceOrg": "VIC/SES",
+        "sourceId": 630642,
+        "sourceFeed": "ses-incident",
+        "sourceTitle": "Undefined",
+        "eventId": 270101633,
+        "id": "ESTA:270101633",
+        "category1": "Rescue",
+        "category2": "Rescue Road Trap Fire",
+        "created": "2027-01-02T07:23:03.000Z",
+        "updated": "2027-01-02T07:41:58.000Z",
+        "resources": 1,
+        "location": "Rosebud",
+        "size": "Small",
+        "sizeFmt": "Small",
+        "sesId": 630642
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.89155751732986,
+          -38.36736133274981
+        ]
+      }
+    },
+    {
+      "properties": {
+        "status": "Safe",
+        "cfaId": 310857,
+        "feedType": "incident",
+        "sourceOrg": "VIC/CFA",
+        "sourceId": 310857,
+        "sourceFeed": "cfa-incident",
+        "sourceTitle": "",
+        "eventId": 270101621,
+        "id": "ESTA:270101621",
+        "category1": "Other",
+        "category2": "Other",
+        "created": "2027-01-02T07:09:00.000Z",
+        "updated": "2027-01-02T07:43:00.000Z",
+        "resources": 2,
+        "location": "Humevale",
+        "size": "Small",
+        "sizeFmt": "Small"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.22478487475308,
+          -37.48660318480196
+        ]
+      }
+    }
+  ],
+  "properties": {
+    "conditions": {
+      "fdr": {
+        "East Gippsland": "MODERATE",
+        "West and South Gippsland": "MODERATE",
+        "North East": "MODERATE",
+        "Central": "MODERATE",
+        "North Central": "MODERATE",
+        "Northern Country": "MODERATE",
+        "South West": "MODERATE",
+        "Wimmera": "HIGH",
+        "Mallee": "HIGH"
+      },
+      "tfb": {
+        "East Gippsland": "NO - RESTRICTIONS MAY APPLY",
+        "West and South Gippsland": "NO - RESTRICTIONS MAY APPLY",
+        "North East": "NO - RESTRICTIONS MAY APPLY",
+        "Central": "NO - RESTRICTIONS MAY APPLY",
+        "North Central": "NO - RESTRICTIONS MAY APPLY",
+        "Northern Country": "NO - RESTRICTIONS MAY APPLY",
+        "South West": "NO - RESTRICTIONS MAY APPLY",
+        "Wimmera": "NO - RESTRICTIONS MAY APPLY",
+        "Mallee": "NO - RESTRICTIONS MAY APPLY"
+      },
+      "forecasts": [
+        {
+          "fdr": {
+            "East Gippsland": "MODERATE",
+            "West and South Gippsland": "MODERATE",
+            "North East": "MODERATE",
+            "Central": "MODERATE",
+            "North Central": "MODERATE",
+            "Northern Country": "MODERATE",
+            "South West": "MODERATE",
+            "Wimmera": "HIGH",
+            "Mallee": "HIGH"
+          },
+          "tfb": {
+            "East Gippsland": "NO - RESTRICTIONS MAY APPLY",
+            "West and South Gippsland": "NO - RESTRICTIONS MAY APPLY",
+            "North East": "NO - RESTRICTIONS MAY APPLY",
+            "Central": "NO - RESTRICTIONS MAY APPLY",
+            "North Central": "NO - RESTRICTIONS MAY APPLY",
+            "Northern Country": "NO - RESTRICTIONS MAY APPLY",
+            "South West": "NO - RESTRICTIONS MAY APPLY",
+            "Wimmera": "NO - RESTRICTIONS MAY APPLY",
+            "Mallee": "NO - RESTRICTIONS MAY APPLY"
+          },
+          "date": "2027-01-01T13:00:00.000Z",
+          "heat": {
+            "Mallee": "Not Declared",
+            "Wimmera": "Not Declared",
+            "Northern Country": "Not Declared",
+            "North East": "Not Declared",
+            "East Gippsland": "Not Declared",
+            "West and South Gippsland": "Not Declared",
+            "Central": "Not Declared",
+            "North Central": "Not Declared",
+            "South West": "Not Declared"
+          },
+          "asthma": {
+            "Mallee": "Not available",
+            "Wimmera": "Not available",
+            "Northern Country": "Not available",
+            "North East": "Not available",
+            "East Gippsland": "Not available",
+            "West and South Gippsland": "Not available",
+            "Central": "Not available",
+            "North Central": "Not available",
+            "South West": "Not available"
+          }
+        },
+        {
+          "fdr": {
+            "East Gippsland": "MODERATE",
+            "West and South Gippsland": "MODERATE",
+            "North East": "MODERATE",
+            "Central": "MODERATE",
+            "North Central": "MODERATE",
+            "Northern Country": "HIGH",
+            "South West": "MODERATE",
+            "Wimmera": "HIGH",
+            "Mallee": "HIGH"
+          },
+          "tfb": {
+            "East Gippsland": "NO - RESTRICTIONS MAY APPLY",
+            "West and South Gippsland": "NO - RESTRICTIONS MAY APPLY",
+            "North East": "NO - RESTRICTIONS MAY APPLY",
+            "Central": "NO - RESTRICTIONS MAY APPLY",
+            "North Central": "NO - RESTRICTIONS MAY APPLY",
+            "Northern Country": "NO - RESTRICTIONS MAY APPLY",
+            "South West": "NO - RESTRICTIONS MAY APPLY",
+            "Wimmera": "NO - RESTRICTIONS MAY APPLY",
+            "Mallee": "NO - RESTRICTIONS MAY APPLY"
+          },
+          "date": "2027-01-02T13:00:00.000Z",
+          "heat": {
+            "Mallee": "Not Declared",
+            "Wimmera": "Not Declared",
+            "Northern Country": "Not Declared",
+            "North East": "Not Declared",
+            "East Gippsland": "Not Declared",
+            "West and South Gippsland": "Not Declared",
+            "Central": "Not Declared",
+            "North Central": "Not Declared",
+            "South West": "Not Declared"
+          },
+          "asthma": {
+            "Mallee": "None",
+            "Wimmera": "None",
+            "Northern Country": "None",
+            "North East": "None",
+            "East Gippsland": "None",
+            "West and South Gippsland": "None",
+            "Central": "None",
+            "North Central": "None",
+            "South West": "None"
+          }
+        },
+        {
+          "fdr": {
+            "East Gippsland": "MODERATE",
+            "West and South Gippsland": "MODERATE",
+            "North East": "MODERATE",
+            "Central": "MODERATE",
+            "North Central": "MODERATE",
+            "Northern Country": "HIGH",
+            "South West": "MODERATE",
+            "Wimmera": "HIGH",
+            "Mallee": "HIGH"
+          },
+          "tfb": {
+            "East Gippsland": "NO - RESTRICTIONS MAY APPLY",
+            "West and South Gippsland": "NO - RESTRICTIONS MAY APPLY",
+            "North East": "NO - RESTRICTIONS MAY APPLY",
+            "Central": "NO - RESTRICTIONS MAY APPLY",
+            "North Central": "NO - RESTRICTIONS MAY APPLY",
+            "Northern Country": "NO - RESTRICTIONS MAY APPLY",
+            "South West": "NO - RESTRICTIONS MAY APPLY",
+            "Wimmera": "NO - RESTRICTIONS MAY APPLY",
+            "Mallee": "NO - RESTRICTIONS MAY APPLY"
+          },
+          "date": "2027-01-03T13:00:00.000Z",
+          "heat": {
+            "Mallee": "Not Declared",
+            "Wimmera": "Not Declared",
+            "Northern Country": "Not Declared",
+            "North East": "Not Declared",
+            "East Gippsland": "Not Declared",
+            "West and South Gippsland": "Not Declared",
+            "Central": "Not Declared",
+            "North Central": "Not Declared",
+            "South West": "Not Declared"
+          },
+          "asthma": {
+            "Mallee": "None",
+            "Wimmera": "None",
+            "Northern Country": "None",
+            "North East": "None",
+            "East Gippsland": "None",
+            "West and South Gippsland": "None",
+            "Central": "None",
+            "North Central": "None",
+            "South West": "None"
+          }
+        },
+        {
+          "fdr": {
+            "East Gippsland": "MODERATE",
+            "West and South Gippsland": "MODERATE",
+            "North East": "HIGH",
+            "Central": "MODERATE",
+            "North Central": "MODERATE",
+            "Northern Country": "MODERATE",
+            "South West": "MODERATE",
+            "Wimmera": "HIGH",
+            "Mallee": "HIGH"
+          },
+          "tfb": {
+            "East Gippsland": "NO - RESTRICTIONS MAY APPLY",
+            "West and South Gippsland": "NO - RESTRICTIONS MAY APPLY",
+            "North East": "NO - RESTRICTIONS MAY APPLY",
+            "Central": "NO - RESTRICTIONS MAY APPLY",
+            "North Central": "NO - RESTRICTIONS MAY APPLY",
+            "Northern Country": "NO - RESTRICTIONS MAY APPLY",
+            "South West": "NO - RESTRICTIONS MAY APPLY",
+            "Wimmera": "NO - RESTRICTIONS MAY APPLY",
+            "Mallee": "NO - RESTRICTIONS MAY APPLY"
+          },
+          "date": "2027-01-04T13:00:00.000Z",
+          "heat": {
+            "Mallee": "Not Declared",
+            "Wimmera": "Not Declared",
+            "Northern Country": "Not Declared",
+            "North East": "Not Declared",
+            "East Gippsland": "Not Declared",
+            "West and South Gippsland": "Not Declared",
+            "Central": "Not Declared",
+            "North Central": "Not Declared",
+            "South West": "Not Declared"
+          }
+        }
+      ],
+      "heat": {
+        "Mallee": "Not Declared",
+        "Wimmera": "Not Declared",
+        "Northern Country": "Not Declared",
+        "North East": "Not Declared",
+        "East Gippsland": "Not Declared",
+        "West and South Gippsland": "Not Declared",
+        "Central": "Not Declared",
+        "North Central": "Not Declared",
+        "South West": "Not Declared"
+      },
+      "asthma": {
+        "Mallee": "Not available",
+        "Wimmera": "Not available",
+        "Northern Country": "Not available",
+        "North East": "Not available",
+        "East Gippsland": "Not available",
+        "West and South Gippsland": "Not available",
+        "Central": "Not available",
+        "North Central": "Not available",
+        "South West": "Not available"
+      }
+    },
+    "notices": [],
+    "lastUpdated": "2027-01-02T07:45:40.730Z",
+    "featureCount": 229
+  }
+}
