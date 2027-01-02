@@ -1,0 +1,165 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1084090,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.613292,
+          -34.906994999999995
+        ]
+      },
+      "properties": {
+        "objectid": 1084090,
+        "ident": "F2701020096",
+        "atom_id": "F2701020096-2027-01-02T17:55:35+10:30",
+        "title": "STRUCTURE FIRE : GILBERTON",
+        "sent": 1798874735000,
+        "updated": 1798874735000,
+        "effective": 1798874735000,
+        "expires": null,
+        "inc_name": "GILBERTON",
+        "location": "PARK, GILBERTON",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Structure Fire",
+        "cat": "Fire",
+        "sub_cat": "Structure Fire",
+        "authority": "South Australian Metropolitan Fire Service",
+        "fbd": "ADELAIDE METROPOLITAN",
+        "cta": null,
+        "headline": "GILBERTON : STRUCTURE FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Metropolitan Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.906995,
+        "long": 138.613292,
+        "incs": "F-270102-0096 GILBERTON, PARK TCE (STRUCTURE FIRE)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1084091,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.93641423199995,
+          -33.677608454999984
+        ]
+      },
+      "properties": {
+        "objectid": 1084091,
+        "ident": "F2701020076",
+        "atom_id": "F2701020076-2027-01-02T15:49:38+10:30-20270102162109",
+        "title": "GRASS FIRE : BURRA",
+        "sent": 1798869185000,
+        "updated": 1798869185000,
+        "effective": 1798869185000,
+        "expires": 1798889940000,
+        "inc_name": "BURRA",
+        "location": "MCBRIDE STOCK, BURRA",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Advice",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MID NORTH",
+        "cta": "Avoid Smoke",
+        "headline": "Advice:Smoke BURRA - Avoid Smoke",
+        "instruct": "Avoid Smoke",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Prepare",
+        "web": "https://data.eso.sa.gov.au/notifications/prod/CFS-Smoke-Advice-Avoid-Smoke-Burra-20270102162109.html",
+        "lat": -33.677608459999995,
+        "long": 138.93641423,
+        "incs": "F-270102-0076 Burra, Mcbride Stock Rd (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1084092,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.61992599999996,
+          -34.557140000000004
+        ]
+      },
+      "properties": {
+        "objectid": 1084092,
+        "ident": "F2612290118",
+        "atom_id": "F2612290118-2026-12-29T13:57:36+10:30",
+        "title": "GRASS FIRE : SWAN REACH",
+        "sent": 1798514856000,
+        "updated": 1798514856000,
+        "effective": 1798514856000,
+        "expires": null,
+        "inc_name": "SWAN REACH",
+        "location": "STOTT, SWAN REACH",
+        "inc_level": 2,
+        "inc_status": "Safe",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "MURRAYLANDS",
+        "cta": null,
+        "headline": "SWAN REACH : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -34.55714,
+        "long": 139.619926,
+        "incs": "F-261229-0118 Swan Reach, Stott Hwy (Grass Fire)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1084093,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.33489999999995,
+          -29.916600000000017
+        ]
+      },
+      "properties": {
+        "objectid": 1084093,
+        "ident": "F2612160173",
+        "atom_id": "F2612160173-2026-12-16T20:58:28+10:30",
+        "title": "GRASS FIRE : OOLDEA",
+        "sent": 1797416908000,
+        "updated": 1797416908000,
+        "effective": 1797416908000,
+        "expires": null,
+        "inc_name": null,
+        "location": ",",
+        "inc_level": 1,
+        "inc_status": "Going",
+        "warn_level": "Incident",
+        "event": "Grass Fire",
+        "cat": "Fire",
+        "sub_cat": "Grass Fire",
+        "authority": "South Australian Country Fire Service",
+        "fbd": "NORTH WEST PASTORAL",
+        "cta": null,
+        "headline": "OOLDEA : GRASS FIRE",
+        "instruct": "An incident has occurred. Stay up to date in case the situation changes",
+        "sender_name": "South Australian Country Fire Service",
+        "response_type": "Monitor",
+        "web": "https://www.cfs.sa.gov.au/incidents",
+        "lat": -29.9166,
+        "long": 131.3349,
+        "incs": "F-261216-0173 Ooldea,   (Grass Fire)"
+      }
+    }
+  ]
+}
